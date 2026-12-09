@@ -1,0 +1,76 @@
+{
+  "count": 3,
+  "weights": [
+    "thin",
+    "light",
+    "regular",
+    "bold",
+    "fill",
+    "duotone"
+  ],
+  "icons": [
+    {
+      "name": "CaretDownIcon",
+      "id": "caret-down",
+      "category": "Samples",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "A downward chevron (placeholder sample, 24 grid)",
+      "keywords": [
+        "caret",
+        "chevron",
+        "arrow",
+        "down",
+        "expand"
+      ],
+      "aliases": [
+        "chevron-down"
+      ]
+    },
+    {
+      "name": "CheckCircleIcon",
+      "id": "check-circle",
+      "category": "Samples",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "A tick inside a circle (placeholder sample)",
+      "keywords": [
+        "check",
+        "tick",
+        "success",
+        "done",
+        "confirm"
+      ],
+      "aliases": [
+        "tick-circle",
+        "success"
+      ]
+    },
+    {
+      "name": "CircleIcon",
+      "id": "circle",
+      "category": "Samples",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "A plain circle (placeholder sample)",
+      "keywords": [
+        "circle",
+        "dot",
+        "round",
+        "radio"
+      ],
+      "aliases": [
+        "ellipse"
+      ]
+    }
+  ]
+}

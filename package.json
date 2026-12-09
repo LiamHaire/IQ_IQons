@@ -1,0 +1,30 @@
+{
+  "name": "iq-iqons",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "IQ icon library: SVG source, Phosphor-compatible React package, and icon browser",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "build": "npm run generate && npm run build -w @iq/iqons",
+    "typecheck": "npm run generate && tsc -p packages/iqons/tsconfig.json",
+    "test": "npm run generate && vitest run",
+    "check": "npm run typecheck && vitest run",
+    "check:coverage": "node scripts/coverage.mjs",
+    "dev": "npm run build && npm run dev -w @iq/browser",
+    "build:browser": "npm run build && npm run build -w @iq/browser",
+    "pack": "npm run build && node scripts/pack.mjs"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "jsdom": "^26",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "typescript": "^5",
+    "vitest": "^3"
+  }
+}

@@ -1,0 +1,1577 @@
+{
+  "source": "ix-icon-checklist.md (IX repo scan, 2026-12-09, Phosphor 2.1.10). Regenerate from the IX repo for the authoritative list.",
+  "icons": [
+    {
+      "name": "XIcon",
+      "phosphor": "X",
+      "uses": 95,
+      "scope": "product"
+    },
+    {
+      "name": "CheckIcon",
+      "phosphor": "Check",
+      "uses": 84,
+      "scope": "product"
+    },
+    {
+      "name": "WarningCircleIcon",
+      "phosphor": "WarningCircle",
+      "uses": 66,
+      "scope": "product"
+    },
+    {
+      "name": "MagnifyingGlassIcon",
+      "phosphor": "MagnifyingGlass",
+      "uses": 51,
+      "scope": "product"
+    },
+    {
+      "name": "CaretDownIcon",
+      "phosphor": "CaretDown",
+      "uses": 48,
+      "scope": "product"
+    },
+    {
+      "name": "WarningIcon",
+      "phosphor": "Warning",
+      "uses": 46,
+      "scope": "product"
+    },
+    {
+      "name": "CircleNotchIcon",
+      "phosphor": "CircleNotch",
+      "uses": 44,
+      "scope": "product"
+    },
+    {
+      "name": "CheckCircleIcon",
+      "phosphor": "CheckCircle",
+      "uses": 43,
+      "scope": "product"
+    },
+    {
+      "name": "PlusIcon",
+      "phosphor": "Plus",
+      "uses": 40,
+      "scope": "product"
+    },
+    {
+      "name": "CaretRightIcon",
+      "phosphor": "CaretRight",
+      "uses": 39,
+      "scope": "product"
+    },
+    {
+      "name": "TrashIcon",
+      "phosphor": "Trash",
+      "uses": 39,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowLeftIcon",
+      "phosphor": "ArrowLeft",
+      "uses": 38,
+      "scope": "product"
+    },
+    {
+      "name": "InfoIcon",
+      "phosphor": "Info",
+      "uses": 35,
+      "scope": "product"
+    },
+    {
+      "name": "CaretUpIcon",
+      "phosphor": "CaretUp",
+      "uses": 27,
+      "scope": "product"
+    },
+    {
+      "name": "DownloadSimpleIcon",
+      "phosphor": "DownloadSimple",
+      "uses": 21,
+      "scope": "product"
+    },
+    {
+      "name": "PencilSimpleIcon",
+      "phosphor": "PencilSimple",
+      "uses": 21,
+      "scope": "product"
+    },
+    {
+      "name": "DotsThreeVerticalIcon",
+      "phosphor": "DotsThreeVertical",
+      "uses": 20,
+      "scope": "product"
+    },
+    {
+      "name": "EyeIcon",
+      "phosphor": "Eye",
+      "uses": 19,
+      "scope": "product"
+    },
+    {
+      "name": "CaretLeftIcon",
+      "phosphor": "CaretLeft",
+      "uses": 18,
+      "scope": "product"
+    },
+    {
+      "name": "XCircleIcon",
+      "phosphor": "XCircle",
+      "uses": 16,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowClockwiseIcon",
+      "phosphor": "ArrowClockwise",
+      "uses": 15,
+      "scope": "product"
+    },
+    {
+      "name": "FileTextIcon",
+      "phosphor": "FileText",
+      "uses": 14,
+      "scope": "product"
+    },
+    {
+      "name": "DotsThreeIcon",
+      "phosphor": "DotsThree",
+      "uses": 12,
+      "scope": "product"
+    },
+    {
+      "name": "UploadSimpleIcon",
+      "phosphor": "UploadSimple",
+      "uses": 12,
+      "scope": "product"
+    },
+    {
+      "name": "UserIcon",
+      "phosphor": "User",
+      "uses": 12,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowsDownUpIcon",
+      "phosphor": "ArrowsDownUp",
+      "uses": 11,
+      "scope": "product"
+    },
+    {
+      "name": "CopyIcon",
+      "phosphor": "Copy",
+      "uses": 10,
+      "scope": "product"
+    },
+    {
+      "name": "SparkleIcon",
+      "phosphor": "Sparkle",
+      "uses": 10,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowRightIcon",
+      "phosphor": "ArrowRight",
+      "uses": 9,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowsClockwiseIcon",
+      "phosphor": "ArrowsClockwise",
+      "uses": 9,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowSquareOutIcon",
+      "phosphor": "ArrowSquareOut",
+      "uses": 9,
+      "scope": "product"
+    },
+    {
+      "name": "MinusIcon",
+      "phosphor": "Minus",
+      "uses": 9,
+      "scope": "product"
+    },
+    {
+      "name": "PlayIcon",
+      "phosphor": "Play",
+      "uses": 9,
+      "scope": "product"
+    },
+    {
+      "name": "SortAscendingIcon",
+      "phosphor": "SortAscending",
+      "uses": 9,
+      "scope": "product"
+    },
+    {
+      "name": "SortDescendingIcon",
+      "phosphor": "SortDescending",
+      "uses": 9,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowDownIcon",
+      "phosphor": "ArrowDown",
+      "uses": 8,
+      "scope": "product"
+    },
+    {
+      "name": "FlowArrowIcon",
+      "phosphor": "FlowArrow",
+      "uses": 8,
+      "scope": "product"
+    },
+    {
+      "name": "LockSimpleIcon",
+      "phosphor": "LockSimple",
+      "uses": 8,
+      "scope": "product"
+    },
+    {
+      "name": "MinusCircleIcon",
+      "phosphor": "MinusCircle",
+      "uses": 8,
+      "scope": "product"
+    },
+    {
+      "name": "CaretUpDownIcon",
+      "phosphor": "CaretUpDown",
+      "uses": 7,
+      "scope": "product"
+    },
+    {
+      "name": "LightningIcon",
+      "phosphor": "Lightning",
+      "uses": 7,
+      "scope": "product"
+    },
+    {
+      "name": "PlusCircleIcon",
+      "phosphor": "PlusCircle",
+      "uses": 7,
+      "scope": "product"
+    },
+    {
+      "name": "SquaresFourIcon",
+      "phosphor": "SquaresFour",
+      "uses": 7,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowUpIcon",
+      "phosphor": "ArrowUp",
+      "uses": 6,
+      "scope": "product"
+    },
+    {
+      "name": "BuildingsIcon",
+      "phosphor": "Buildings",
+      "uses": 6,
+      "scope": "product"
+    },
+    {
+      "name": "ClockIcon",
+      "phosphor": "Clock",
+      "uses": 6,
+      "scope": "product"
+    },
+    {
+      "name": "ImageIcon",
+      "phosphor": "Image",
+      "uses": 6,
+      "scope": "product"
+    },
+    {
+      "name": "ListMagnifyingGlassIcon",
+      "phosphor": "ListMagnifyingGlass",
+      "uses": 6,
+      "scope": "product"
+    },
+    {
+      "name": "ShieldCheckIcon",
+      "phosphor": "ShieldCheck",
+      "uses": 6,
+      "scope": "product"
+    },
+    {
+      "name": "UsersIcon",
+      "phosphor": "Users",
+      "uses": 6,
+      "scope": "product"
+    },
+    {
+      "name": "CircleIcon",
+      "phosphor": "Circle",
+      "uses": 5,
+      "scope": "product"
+    },
+    {
+      "name": "ClipboardTextIcon",
+      "phosphor": "ClipboardText",
+      "uses": 5,
+      "scope": "product"
+    },
+    {
+      "name": "FileArchiveIcon",
+      "phosphor": "FileArchive",
+      "uses": 5,
+      "scope": "product"
+    },
+    {
+      "name": "FilePdfIcon",
+      "phosphor": "FilePdf",
+      "uses": 5,
+      "scope": "product"
+    },
+    {
+      "name": "FilesIcon",
+      "phosphor": "Files",
+      "uses": 5,
+      "scope": "product"
+    },
+    {
+      "name": "GearIcon",
+      "phosphor": "Gear",
+      "uses": 5,
+      "scope": "product"
+    },
+    {
+      "name": "PaperclipIcon",
+      "phosphor": "Paperclip",
+      "uses": 5,
+      "scope": "product"
+    },
+    {
+      "name": "PlugsConnectedIcon",
+      "phosphor": "PlugsConnected",
+      "uses": 5,
+      "scope": "product"
+    },
+    {
+      "name": "TableIcon",
+      "phosphor": "Table",
+      "uses": 5,
+      "scope": "product"
+    },
+    {
+      "name": "BellIcon",
+      "phosphor": "Bell",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "CaretDoubleLeftIcon",
+      "phosphor": "CaretDoubleLeft",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "CaretDoubleRightIcon",
+      "phosphor": "CaretDoubleRight",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "ChartBarIcon",
+      "phosphor": "ChartBar",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "ChatCircleIcon",
+      "phosphor": "ChatCircle",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "ClockCounterClockwiseIcon",
+      "phosphor": "ClockCounterClockwise",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "CodeBlockIcon",
+      "phosphor": "CodeBlock",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "ListIcon",
+      "phosphor": "List",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "LockKeyIcon",
+      "phosphor": "LockKey",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "PresentationChartIcon",
+      "phosphor": "PresentationChart",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "QuestionIcon",
+      "phosphor": "Question",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "SlidersHorizontalIcon",
+      "phosphor": "SlidersHorizontal",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "TrayIcon",
+      "phosphor": "Tray",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "VideoCameraIcon",
+      "phosphor": "VideoCamera",
+      "uses": 4,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowCounterClockwiseIcon",
+      "phosphor": "ArrowCounterClockwise",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowLineDownIcon",
+      "phosphor": "ArrowLineDown",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "CalendarBlankIcon",
+      "phosphor": "CalendarBlank",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "ChartLineIcon",
+      "phosphor": "ChartLine",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "CloudSlashIcon",
+      "phosphor": "CloudSlash",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "DatabaseIcon",
+      "phosphor": "Database",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "EnvelopeSimpleIcon",
+      "phosphor": "EnvelopeSimple",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "EyeSlashIcon",
+      "phosphor": "EyeSlash",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "FolderIcon",
+      "phosphor": "Folder",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "FunnelIcon",
+      "phosphor": "Funnel",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "GearSixIcon",
+      "phosphor": "GearSix",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "GlobeIcon",
+      "phosphor": "Globe",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "MapPinIcon",
+      "phosphor": "MapPin",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "MicrophoneIcon",
+      "phosphor": "Microphone",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "NotePencilIcon",
+      "phosphor": "NotePencil",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "ShieldWarningIcon",
+      "phosphor": "ShieldWarning",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "SidebarIcon",
+      "phosphor": "Sidebar",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "SignOutIcon",
+      "phosphor": "SignOut",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "SpeakerHighIcon",
+      "phosphor": "SpeakerHigh",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "SpinnerIcon",
+      "phosphor": "Spinner",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "StackIcon",
+      "phosphor": "Stack",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "VideoIcon",
+      "phosphor": "Video",
+      "uses": 3,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowsInSimpleIcon",
+      "phosphor": "ArrowsInSimple",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowsLeftRightIcon",
+      "phosphor": "ArrowsLeftRight",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowsOutIcon",
+      "phosphor": "ArrowsOut",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowsOutSimpleIcon",
+      "phosphor": "ArrowsOutSimple",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowUUpLeftIcon",
+      "phosphor": "ArrowUUpLeft",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "BrainIcon",
+      "phosphor": "Brain",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "ChatCircleTextIcon",
+      "phosphor": "ChatCircleText",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "CrosshairIcon",
+      "phosphor": "Crosshair",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "DotsSixVerticalIcon",
+      "phosphor": "DotsSixVertical",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "FileXIcon",
+      "phosphor": "FileX",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "FlagIcon",
+      "phosphor": "Flag",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "HeadsetIcon",
+      "phosphor": "Headset",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "KeyIcon",
+      "phosphor": "Key",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "ListChecksIcon",
+      "phosphor": "ListChecks",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "LockIcon",
+      "phosphor": "Lock",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "MonitorIcon",
+      "phosphor": "Monitor",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "PackageIcon",
+      "phosphor": "Package",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "PaletteIcon",
+      "phosphor": "Palette",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "PrinterIcon",
+      "phosphor": "Printer",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "ProhibitIcon",
+      "phosphor": "Prohibit",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "RobotIcon",
+      "phosphor": "Robot",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "SealCheckIcon",
+      "phosphor": "SealCheck",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "SidebarSimpleIcon",
+      "phosphor": "SidebarSimple",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "SignInIcon",
+      "phosphor": "SignIn",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "StopCircleIcon",
+      "phosphor": "StopCircle",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "UserCircleIcon",
+      "phosphor": "UserCircle",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "UserListIcon",
+      "phosphor": "UserList",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "UsersThreeIcon",
+      "phosphor": "UsersThree",
+      "uses": 2,
+      "scope": "product"
+    },
+    {
+      "name": "AddressBookIcon",
+      "phosphor": "AddressBook",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "AppleLogoIcon",
+      "phosphor": "AppleLogo",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ArchiveIcon",
+      "phosphor": "Archive",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowBendDownRightIcon",
+      "phosphor": "ArrowBendDownRight",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowCircleDownIcon",
+      "phosphor": "ArrowCircleDown",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowCircleRightIcon",
+      "phosphor": "ArrowCircleRight",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowCircleUpIcon",
+      "phosphor": "ArrowCircleUp",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowLineUpIcon",
+      "phosphor": "ArrowLineUp",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowsCounterClockwiseIcon",
+      "phosphor": "ArrowsCounterClockwise",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowsInIcon",
+      "phosphor": "ArrowsIn",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "BackspaceIcon",
+      "phosphor": "Backspace",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "BellRingingIcon",
+      "phosphor": "BellRinging",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "BookIcon",
+      "phosphor": "Book",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "BriefcaseIcon",
+      "phosphor": "Briefcase",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "BugIcon",
+      "phosphor": "Bug",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "CaretCircleUpIcon",
+      "phosphor": "CaretCircleUp",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "CertificateIcon",
+      "phosphor": "Certificate",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ChatIcon",
+      "phosphor": "Chat",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ChatsTeardropIcon",
+      "phosphor": "ChatsTeardrop",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ChatTeardropDotsIcon",
+      "phosphor": "ChatTeardropDots",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ChatTeardropIcon",
+      "phosphor": "ChatTeardrop",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ClockCountdownIcon",
+      "phosphor": "ClockCountdown",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "CloudIcon",
+      "phosphor": "Cloud",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "CodeIcon",
+      "phosphor": "Code",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "CrosshairSimpleIcon",
+      "phosphor": "CrosshairSimple",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "CubeIcon",
+      "phosphor": "Cube",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "DesktopIcon",
+      "phosphor": "Desktop",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "DeviceMobileIcon",
+      "phosphor": "DeviceMobile",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "DoorOpenIcon",
+      "phosphor": "DoorOpen",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ExportIcon",
+      "phosphor": "Export",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FeatherIcon",
+      "phosphor": "Feather",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FileArrowUpIcon",
+      "phosphor": "FileArrowUp",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FileDashedIcon",
+      "phosphor": "FileDashed",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FileDocIcon",
+      "phosphor": "FileDoc",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FileIcon",
+      "phosphor": "File",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FileMagnifyingGlassIcon",
+      "phosphor": "FileMagnifyingGlass",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FilePptIcon",
+      "phosphor": "FilePpt",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FlagBannerIcon",
+      "phosphor": "FlagBanner",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FlagCheckeredIcon",
+      "phosphor": "FlagCheckered",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FolderOpenIcon",
+      "phosphor": "FolderOpen",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "FunnelXIcon",
+      "phosphor": "FunnelX",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "GitDiffIcon",
+      "phosphor": "GitDiff",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "GithubLogoIcon",
+      "phosphor": "GithubLogo",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "GoogleLogoIcon",
+      "phosphor": "GoogleLogo",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "HourglassIcon",
+      "phosphor": "Hourglass",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "HouseIcon",
+      "phosphor": "House",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "IdentificationCardIcon",
+      "phosphor": "IdentificationCard",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "KanbanIcon",
+      "phosphor": "Kanban",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "LayoutIcon",
+      "phosphor": "Layout",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "LightbulbIcon",
+      "phosphor": "Lightbulb",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "LinkBreakIcon",
+      "phosphor": "LinkBreak",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "LinkedinLogoIcon",
+      "phosphor": "LinkedinLogo",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "LinkIcon",
+      "phosphor": "Link",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "LinkSimpleIcon",
+      "phosphor": "LinkSimple",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "LockOpenIcon",
+      "phosphor": "LockOpen",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "MagnifyingGlassMinusIcon",
+      "phosphor": "MagnifyingGlassMinus",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "MagnifyingGlassPlusIcon",
+      "phosphor": "MagnifyingGlassPlus",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "MoonIcon",
+      "phosphor": "Moon",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "NetworkXIcon",
+      "phosphor": "NetworkX",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "PauseIcon",
+      "phosphor": "Pause",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "PhoneIcon",
+      "phosphor": "Phone",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "PlayCircleIcon",
+      "phosphor": "PlayCircle",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "PlugsIcon",
+      "phosphor": "Plugs",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "PlusSquareIcon",
+      "phosphor": "PlusSquare",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "PowerIcon",
+      "phosphor": "Power",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "PushPinIcon",
+      "phosphor": "PushPin",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "PushPinSlashIcon",
+      "phosphor": "PushPinSlash",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ReceiptIcon",
+      "phosphor": "Receipt",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "RowsIcon",
+      "phosphor": "Rows",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ScanIcon",
+      "phosphor": "Scan",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ScrollIcon",
+      "phosphor": "Scroll",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "SelectionSlashIcon",
+      "phosphor": "SelectionSlash",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ShoppingCartIcon",
+      "phosphor": "ShoppingCart",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "SpeakerSlashIcon",
+      "phosphor": "SpeakerSlash",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "SquareIcon",
+      "phosphor": "Square",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "StackSimpleIcon",
+      "phosphor": "StackSimple",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "SunIcon",
+      "phosphor": "Sun",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "TranslateIcon",
+      "phosphor": "Translate",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "TrayArrowDownIcon",
+      "phosphor": "TrayArrowDown",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "TreeStructureIcon",
+      "phosphor": "TreeStructure",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "UploadIcon",
+      "phosphor": "Upload",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "UserCircleDashedIcon",
+      "phosphor": "UserCircleDashed",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "UserCircleMinusIcon",
+      "phosphor": "UserCircleMinus",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "UserGearIcon",
+      "phosphor": "UserGear",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "UserMinusIcon",
+      "phosphor": "UserMinus",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "UserPlusIcon",
+      "phosphor": "UserPlus",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "WheelchairIcon",
+      "phosphor": "Wheelchair",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "WindowsLogoIcon",
+      "phosphor": "WindowsLogo",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "WrenchIcon",
+      "phosphor": "Wrench",
+      "uses": 1,
+      "scope": "product"
+    },
+    {
+      "name": "ArrowBendDownLeftIcon",
+      "phosphor": "ArrowBendDownLeft",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "ArrowDownRightIcon",
+      "phosphor": "ArrowDownRight",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "ArrowUpRightIcon",
+      "phosphor": "ArrowUpRight",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "AtIcon",
+      "phosphor": "At",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "BasketIcon",
+      "phosphor": "Basket",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "BookOpenIcon",
+      "phosphor": "BookOpen",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "BookmarkSimpleIcon",
+      "phosphor": "BookmarkSimple",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "CalculatorIcon",
+      "phosphor": "Calculator",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "CircleDashedIcon",
+      "phosphor": "CircleDashed",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "CloudArrowUpIcon",
+      "phosphor": "CloudArrowUp",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "CopySimpleIcon",
+      "phosphor": "CopySimple",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "CreditCardIcon",
+      "phosphor": "CreditCard",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "CurrencyDollarIcon",
+      "phosphor": "CurrencyDollar",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "CursorIcon",
+      "phosphor": "Cursor",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "DownloadIcon",
+      "phosphor": "Download",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "FloppyDiskIcon",
+      "phosphor": "FloppyDisk",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "FolderSimpleIcon",
+      "phosphor": "FolderSimple",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "FoldersIcon",
+      "phosphor": "Folders",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "GhostIcon",
+      "phosphor": "Ghost",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "HandPalmIcon",
+      "phosphor": "HandPalm",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "HardDrivesIcon",
+      "phosphor": "HardDrives",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "HeartIcon",
+      "phosphor": "Heart",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "KeyboardIcon",
+      "phosphor": "Keyboard",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "ListBulletsIcon",
+      "phosphor": "ListBullets",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "MapTrifoldIcon",
+      "phosphor": "MapTrifold",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "MountainsIcon",
+      "phosphor": "Mountains",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "NetworkSlashIcon",
+      "phosphor": "NetworkSlash",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "ParachuteIcon",
+      "phosphor": "Parachute",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "PencilIcon",
+      "phosphor": "Pencil",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "PlanetIcon",
+      "phosphor": "Planet",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "PlugIcon",
+      "phosphor": "Plug",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "ScissorsIcon",
+      "phosphor": "Scissors",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "SealQuestionIcon",
+      "phosphor": "SealQuestion",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "SealWarningIcon",
+      "phosphor": "SealWarning",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "ShareIcon",
+      "phosphor": "Share",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "SmileyIcon",
+      "phosphor": "Smiley",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "StarIcon",
+      "phosphor": "Star",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "StorefrontIcon",
+      "phosphor": "Storefront",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "TabsIcon",
+      "phosphor": "Tabs",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "TagIcon",
+      "phosphor": "Tag",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "TerminalIcon",
+      "phosphor": "Terminal",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "TextAlignCenterIcon",
+      "phosphor": "TextAlignCenter",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "TextAlignLeftIcon",
+      "phosphor": "TextAlignLeft",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "TextAlignRightIcon",
+      "phosphor": "TextAlignRight",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "TextBIcon",
+      "phosphor": "TextB",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "TextItalicIcon",
+      "phosphor": "TextItalic",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "TextUnderlineIcon",
+      "phosphor": "TextUnderline",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "ToggleLeftIcon",
+      "phosphor": "ToggleLeft",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "ToggleRightIcon",
+      "phosphor": "ToggleRight",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    },
+    {
+      "name": "WifiXIcon",
+      "phosphor": "WifiX",
+      "uses": 0,
+      "scope": "lab-and-demos"
+    }
+  ]
+}
