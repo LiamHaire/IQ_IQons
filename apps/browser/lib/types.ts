@@ -6,6 +6,7 @@ export type ManifestIcon = {
   description: string;
   keywords: string[];
   aliases: string[];
+  replaces: string[];
 };
 
 export type RequiredIcon = { name: string; phosphor: string; uses: number; scope: string };

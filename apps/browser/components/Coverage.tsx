@@ -11,12 +11,16 @@ export function Coverage({ manifest, required }: { manifest: ManifestIcon[]; req
   const [productOnly, setProductOnly] = useState(true);
 
   const rows = useMemo(() => {
-    const have = new Map(manifest.map((i) => [i.name, i]));
+    const have = new Map<string, { icon: ManifestIcon; asName: string }>();
+    for (const i of manifest) {
+      have.set(i.name, { icon: i, asName: i.name });
+      for (const r of i.replaces) have.set(r, { icon: i, asName: i.name });
+    }
     return required
       .filter((r) => !productOnly || r.scope === "product")
       .map((r) => {
-        const icon = have.get(r.name);
-        return { ...r, built: !!icon, weights: icon?.weights ?? [] };
+        const hit = have.get(r.name);
+        return { ...r, built: !!hit, weights: hit?.icon.weights ?? [], builtAs: hit && hit.asName !== r.name ? hit.asName : null };
       });
   }, [manifest, required, productOnly]);
 
@@ -57,7 +61,7 @@ export function Coverage({ manifest, required }: { manifest: ManifestIcon[]; req
             <span className="flex-1 truncate" style={{ color: "var(--text-primary)", fontFamily: "var(--font-geist-mono), monospace" }}>{r.name}</span>
             <span className="tabular-nums text-xs" style={{ color: "var(--text-muted)", width: 80 }}>{r.uses ? `${r.uses} uses` : "lab/demos"}</span>
             <span className="text-xs" style={{ color: "var(--text-secondary)", width: 220 }}>
-              {r.built ? r.weights.join(" · ") : "not built"}
+              {r.built ? (r.builtAs ? `as ${r.builtAs}` : r.weights.join(" · ")) : "not built"}
             </span>
           </div>
         ))}

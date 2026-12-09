@@ -1,0 +1,15 @@
+{
+  "description": "Align selected objects to their top edge",
+  "keywords": [
+    "align",
+    "top",
+    "upper",
+    "edge",
+    "distribute"
+  ],
+  "aliases": [
+    "align-top-edge",
+    "align-to-top",
+    "align-start-vertical"
+  ]
+}

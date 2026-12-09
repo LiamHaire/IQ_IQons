@@ -1,0 +1,20 @@
+{
+  "description": "Rotate clockwise",
+  "keywords": [
+    "rotate",
+    "right",
+    "clockwise",
+    "turn",
+    "spin",
+    "orientation",
+    "redo"
+  ],
+  "aliases": [
+    "rotate-clockwise",
+    "turn-right",
+    "arrow-clockwise"
+  ],
+  "replaces": [
+    "ArrowClockwiseIcon"
+  ]
+}

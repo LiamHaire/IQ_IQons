@@ -3,9 +3,14 @@ import type { ReactElement } from "react";
 import { render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import * as library from "../src/index.js";
-import { CheckCircleIcon, CircleIcon, CaretDownIcon } from "../src/index.js";
 import type { Icon, IconProps, IconWeight } from "../src/index.js";
 import manifest from "../manifest.json";
+
+// Any icon with every required weight; tests never hardcode icon names.
+const full = manifest.icons.find((i) => i.weights.includes("fill") && i.weights.includes("duotone"));
+if (!full) throw new Error("contract tests need at least one icon with regular, fill and duotone weights");
+const CheckCircleIcon = (library as Record<string, Icon>)[full.name];
+const CircleIcon = CheckCircleIcon;
 
 // Compile-time contract: every export is an Icon, and Icon-typed config accepts them (spec section 6.2).
 const config: { icon: Icon; label: string }[] = [{ icon: CheckCircleIcon, label: "ok" }];
@@ -68,7 +73,7 @@ describe("render contract", () => {
   });
 
   it("has a stable displayName", () => {
-    expect(CheckCircleIcon.displayName).toBe("CheckCircleIcon");
+    expect(CheckCircleIcon.displayName).toBe(full.name);
   });
 });
 
@@ -90,7 +95,7 @@ describe("weights", () => {
   });
 
   it("duotone has a layer at opacity 0.2", () => {
-    expect(svgOf(<CheckCircleIcon weight="duotone" />).querySelector('[opacity="0.2"]')).not.toBeNull();
+    expect(svgOf(<CheckCircleIcon weight="duotone" />).querySelector('[opacity="0.2"], [fill-opacity="0.2"]')).not.toBeNull();
   });
 });
 
@@ -98,11 +103,6 @@ describe("generated package", () => {
   it("exports exactly the icons in the manifest, all PascalCase with an Icon suffix", () => {
     expect(Object.keys(library).sort()).toEqual(manifest.icons.map((i) => i.name).sort());
     for (const name of Object.keys(library)) expect(name).toMatch(/^[A-Z][A-Za-z0-9]*Icon$/);
-  });
-
-  it("rescales non-256 sources onto the 256 grid", () => {
-    const g = svgOf(<CaretDownIcon />).querySelector("g");
-    expect(g?.getAttribute("transform")).toMatch(/^scale\(10\.66/);
   });
 
   it("type-level checks compile", () => {

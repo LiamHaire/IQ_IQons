@@ -1,0 +1,22 @@
+{
+  "description": "Rotate anticlockwise (counter-clockwise)",
+  "keywords": [
+    "rotate",
+    "left",
+    "anticlockwise",
+    "counter-clockwise",
+    "turn",
+    "spin",
+    "orientation",
+    "undo"
+  ],
+  "aliases": [
+    "rotate-anticlockwise",
+    "rotate-counterclockwise",
+    "turn-left",
+    "arrow-counter-clockwise"
+  ],
+  "replaces": [
+    "ArrowCounterClockwiseIcon"
+  ]
+}

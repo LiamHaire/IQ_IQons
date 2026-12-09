@@ -25,10 +25,23 @@ releases/               Versioned tarballs (npm run pack)
 
 ## Adding icons
 
+**From a Figma-style export** (`<Category>/<IconName>/{Outline,Fill,Duotone}.svg`):
+
+```
+npm run import -- "C:path	oLayout"      # one category; category = folder name
+npm run import -- "C:path	oIcons"       # a folder of category folders
+```
+
+The importer converts names to kebab-case (`AlignLeftIcon` becomes `align-left`), copies the SVGs into `icons/<Category>/`, and creates a starter `<name>.json` sidecar. Then add synonyms to the sidecar and run `npm run generate`.
+
+The category is **only used to group and search icons in the browser**. It never affects icon names or exports.
+
+**Or by hand:**
+
 1. Drop SVGs in `icons/<Category>/` named `<name>-<variant>.svg`.
    - `name` is kebab-case and **should be the Phosphor name** for any icon that replaces one: `check-circle` becomes `CheckCircleIcon`.
    - `variant` is `outline` (becomes the `regular` weight), `fill` or `duotone`. `thin`, `light` and `bold` are also accepted if you ever draw them.
-2. Optionally add `<name>.json` with `description`, `keywords` and `aliases` (used by the browser search).
+2. Add `<name>.json` with `description`, `keywords` (related words) and `aliases` (other names for the same thing, including the Phosphor name if it differs). The browser searches name, aliases, keywords, category and description; every word in the query must match, and name matches rank first.
 3. `npm run generate` (or `npm run dev`). Errors fail the run; warnings are printed.
 
 What the generator does to each SVG: strips colours so shapes inherit `currentColor`, drops a full-canvas clip-path (Figma exports), flattens empty groups, converts attributes to JSX, and rescales non-256 viewBoxes onto the 256 grid with a `scale()` wrapper. It rejects gradients, masks, text, images and partial clips. It warns about strokes, multiple colours, a duotone with no `opacity` layer, and missing fill/duotone weights.

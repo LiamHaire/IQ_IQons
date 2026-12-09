@@ -1,0 +1,16 @@
+{
+  "description": "Align selected objects to their bottom edge",
+  "keywords": [
+    "align",
+    "bottom",
+    "base",
+    "lower",
+    "edge",
+    "distribute"
+  ],
+  "aliases": [
+    "align-bottom-edge",
+    "align-to-bottom",
+    "align-end-vertical"
+  ]
+}

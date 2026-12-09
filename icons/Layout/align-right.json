@@ -1,0 +1,15 @@
+{
+  "description": "Align selected objects to their right edge",
+  "keywords": [
+    "align",
+    "right",
+    "end",
+    "edge",
+    "distribute"
+  ],
+  "aliases": [
+    "align-right-edge",
+    "align-to-right",
+    "align-end"
+  ]
+}

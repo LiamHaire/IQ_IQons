@@ -1,5 +1,5 @@
 {
-  "count": 3,
+  "count": 8,
   "weights": [
     "thin",
     "light",
@@ -10,66 +10,218 @@
   ],
   "icons": [
     {
-      "name": "CaretDownIcon",
-      "id": "caret-down",
-      "category": "Samples",
+      "name": "AlignBottomIcon",
+      "id": "align-bottom",
+      "category": "Layout",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "A downward chevron (placeholder sample, 24 grid)",
+      "description": "Align selected objects to their bottom edge",
       "keywords": [
-        "caret",
-        "chevron",
-        "arrow",
-        "down",
-        "expand"
+        "align",
+        "bottom",
+        "base",
+        "lower",
+        "edge",
+        "distribute"
       ],
       "aliases": [
-        "chevron-down"
+        "align-bottom-edge",
+        "align-to-bottom",
+        "align-end-vertical"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "AlignLeftIcon",
+      "id": "align-left",
+      "category": "Layout",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Align selected objects to their left edge",
+      "keywords": [
+        "align",
+        "left",
+        "start",
+        "edge",
+        "distribute"
+      ],
+      "aliases": [
+        "align-left-edge",
+        "align-to-left",
+        "align-start"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "AlignRightIcon",
+      "id": "align-right",
+      "category": "Layout",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Align selected objects to their right edge",
+      "keywords": [
+        "align",
+        "right",
+        "end",
+        "edge",
+        "distribute"
+      ],
+      "aliases": [
+        "align-right-edge",
+        "align-to-right",
+        "align-end"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "AlignTopIcon",
+      "id": "align-top",
+      "category": "Layout",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Align selected objects to their top edge",
+      "keywords": [
+        "align",
+        "top",
+        "upper",
+        "edge",
+        "distribute"
+      ],
+      "aliases": [
+        "align-top-edge",
+        "align-to-top",
+        "align-start-vertical"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MagnifyingGlassMinusIcon",
+      "id": "magnifying-glass-minus",
+      "category": "Layout",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Zoom out or reduce the view",
+      "keywords": [
+        "magnifying",
+        "glass",
+        "minus",
+        "zoom",
+        "out",
+        "shrink",
+        "smaller",
+        "scale",
+        "further",
+        "search"
+      ],
+      "aliases": [
+        "zoom-out",
+        "zoom-minus",
+        "reduce"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MagnifyingGlassPlusIcon",
+      "id": "magnifying-glass-plus",
+      "category": "Layout",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Zoom in or magnify the view",
+      "keywords": [
+        "magnifying",
+        "glass",
+        "plus",
+        "zoom",
+        "in",
+        "magnify",
+        "enlarge",
+        "bigger",
+        "scale",
+        "closer",
+        "search"
+      ],
+      "aliases": [
+        "zoom-in",
+        "zoom-plus",
+        "magnify",
+        "enlarge"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "RotateLeftIcon",
+      "id": "rotate-left",
+      "category": "Layout",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Rotate anticlockwise (counter-clockwise)",
+      "keywords": [
+        "rotate",
+        "left",
+        "anticlockwise",
+        "counter-clockwise",
+        "turn",
+        "spin",
+        "orientation",
+        "undo"
+      ],
+      "aliases": [
+        "rotate-anticlockwise",
+        "rotate-counterclockwise",
+        "turn-left",
+        "arrow-counter-clockwise"
+      ],
+      "replaces": [
+        "ArrowCounterClockwiseIcon"
       ]
     },
     {
-      "name": "CheckCircleIcon",
-      "id": "check-circle",
-      "category": "Samples",
+      "name": "RotateRightIcon",
+      "id": "rotate-right",
+      "category": "Layout",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "A tick inside a circle (placeholder sample)",
+      "description": "Rotate clockwise",
       "keywords": [
-        "check",
-        "tick",
-        "success",
-        "done",
-        "confirm"
+        "rotate",
+        "right",
+        "clockwise",
+        "turn",
+        "spin",
+        "orientation",
+        "redo"
       ],
       "aliases": [
-        "tick-circle",
-        "success"
-      ]
-    },
-    {
-      "name": "CircleIcon",
-      "id": "circle",
-      "category": "Samples",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "rotate-clockwise",
+        "turn-right",
+        "arrow-clockwise"
       ],
-      "description": "A plain circle (placeholder sample)",
-      "keywords": [
-        "circle",
-        "dot",
-        "round",
-        "radio"
-      ],
-      "aliases": [
-        "ellipse"
+      "replaces": [
+        "ArrowClockwiseIcon"
       ]
     }
   ]

@@ -7,6 +7,7 @@ import { IconDetail } from "./IconDetail";
 import { Coverage } from "./Coverage";
 import { Chip } from "./Chip";
 import { icons } from "../lib/icons";
+import { searchIcons } from "../lib/search";
 
 const ALL = "all";
 const SIZE_STEPS = [14, 16, 18, 20, 24, 28, 32, 40, 48, 56];
@@ -24,14 +25,7 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
 
   const categories = useMemo(() => [...new Set(manifest.map((i) => i.category))].sort(), [manifest]);
 
-  const filtered = useMemo(() => {
-    const q = query.toLowerCase().trim();
-    return manifest.filter((i) => {
-      if (category !== ALL && i.category !== category) return false;
-      if (!q) return true;
-      return [i.name, i.id, i.category, ...i.keywords, ...i.aliases].some((t) => t.toLowerCase().includes(q));
-    });
-  }, [manifest, query, category]);
+  const filtered = useMemo(() => searchIcons(manifest, query, category === ALL ? null : category), [manifest, query, category]);
 
   function toggleTheme() {
     const next = !dark;
@@ -90,6 +84,9 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
                   }}
                 >
                   {c === ALL ? "All" : c}
+                  <span className="ml-2 text-xs tabular-nums" style={{ color: "var(--text-muted)" }}>
+                    {c === ALL ? manifest.length : manifest.filter((i) => i.category === c).length}
+                  </span>
                 </button>
               ))}
             </div>
@@ -104,7 +101,7 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search icons by name, keyword or alias…"
+                placeholder="Search by name, synonym or category (e.g. zoom, health)…"
                 className="flex-1 text-base bg-transparent"
                 style={{ color: "var(--text-primary)", outline: "none", border: "none" }}
                 autoFocus

@@ -13,6 +13,7 @@ const ICONS_DIR = join(ROOT, "icons");
 const OUT_DIR = join(ROOT, "packages/iqons/src/generated");
 const MANIFEST = join(ROOT, "packages/iqons/manifest.json");
 
+const PHOSPHOR = new Set(JSON.parse(readFileSync(join(ROOT, "coverage/phosphor-names.json"), "utf8")).names);
 const errors = [];
 const warnings = [];
 const err = (file, msg) => errors.push(`${file}: ${msg}`);
@@ -64,6 +65,11 @@ for (const entry of icons.values()) {
   if (names.has(entry.name)) err(entry.id, `component name ${entry.name} also produced by ${names.get(entry.name)}`);
   names.set(entry.name, entry.id);
   const label = `${entry.category}/${entry.id}`;
+  const replaces = entry.sidecar.replaces ?? [];
+  for (const r of replaces) if (!PHOSPHOR.has(r)) err(label, `replaces "${r}", which is not a Phosphor 2.1.10 name`);
+  if (!PHOSPHOR.has(entry.name) && !entry.name.startsWith("Iqon") && !replaces.length) {
+    warn(label, `${entry.name} is not a Phosphor 2.1.10 name. Add "replaces": ["<PhosphorName>Icon"] to its sidecar if it stands in for a Phosphor icon, or use an Iqon prefix for a new glyph (spec section 4)`);
+  }
   if (!entry.weights.regular) err(label, "missing regular weight (add <name>-outline.svg or <name>-regular.svg)");
   if (!entry.weights.fill) warn(label, "no fill weight (falls back to regular)");
   if (!entry.weights.duotone) warn(label, "no duotone weight (falls back to regular)");
@@ -111,6 +117,7 @@ const manifest = {
     description: i.sidecar.description ?? "",
     keywords: i.sidecar.keywords ?? [],
     aliases: i.sidecar.aliases ?? [],
+    replaces: i.sidecar.replaces ?? [],
   })),
 };
 writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + "\n");
