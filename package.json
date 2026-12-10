@@ -18,7 +18,10 @@
     "dev": "npm run build && npm run dev -w @iq/browser",
     "build:browser": "npm run build && npm run build -w @iq/browser",
     "pack": "npm run build && node scripts/pack.mjs",
-    "import": "node scripts/import.mjs"
+    "import": "node scripts/import.mjs",
+    "naming": "node scripts/naming.mjs",
+    "naming:visual": "node scripts/naming-visual.mjs",
+    "naming:apply": "node scripts/naming-apply.mjs"
   },
   "devDependencies": {
     "@testing-library/react": "^16",

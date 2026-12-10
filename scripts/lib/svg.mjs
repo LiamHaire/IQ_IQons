@@ -51,6 +51,72 @@ function parseTree(markup, errors) {
 
 const near = (a, b) => Math.abs(parseFloat(a) - b) < 0.01;
 
+const DUOTONE_OPACITY = "0.2";
+const TAG_RE = /<(path|circle|rect|ellipse|line|polygon|polyline|g)\b((?:"[^"]*"|'[^']*'|[^'">])*?)(\/?)>/g;
+
+const hexLuma = (v) => {
+  const m = /^#([0-9a-f]{3}|[0-9a-f]{6}|[0-9a-f]{8})$/i.exec(v ?? "");
+  if (!m) return null;
+  const h = m[1].length === 3 ? [...m[1]].map((c) => c + c).join("") : m[1];
+  const [r, g, b] = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+};
+
+// Rewrites source colours so icons are committed with currentColor, not Figma's hardcoded hex.
+// Duotone backing shapes (anything at <1 opacity, or drawn in a lighter second colour such as Figma's default
+// #D9D9D9) get fill currentColor at 20%; if they also have a stroke it is currentColor at full opacity,
+// so stroke and fill share one colour.
+export function normaliseColours(source, variant) {
+  const changes = [];
+  const lumas = [];
+  if (variant === "duotone") {
+    for (const m of source.matchAll(TAG_RE)) {
+      const fill = /\sfill\s*=\s*"(#[0-9a-f]+)"/i.exec(m[2])?.[1];
+      const l = hexLuma(fill);
+      if (l !== null) lumas.push(l);
+    }
+  }
+  const darkest = lumas.length ? Math.min(...lumas) : null;
+  const svg = source.replace(TAG_RE, (match, tag, rawAttrs, selfClose) => {
+    let attrs = rawAttrs;
+    const re = (name) => new RegExp(`\\s${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`);
+    const get = (name) => { const m = attrs.match(re(name)); return m ? (m[1] ?? m[2]) : undefined; };
+    const set = (name, value) => {
+      if (get(name) === undefined) attrs += ` ${name}="${value}"`;
+      else attrs = attrs.replace(re(name), ` ${name}="${value}"`);
+    };
+    const drop = (name) => { attrs = attrs.replace(re(name), ""); };
+    const change = (note) => changes.push(note);
+    const isPaint = (v) => v !== undefined && v !== "none" && !/^url\(/i.test(v);
+
+    const lumaOfFill = hexLuma(get("fill"));
+    const lighterBacking = darkest !== null && lumaOfFill !== null && lumaOfFill > darkest + 20;
+
+    for (const name of ["fill", "stroke"]) {
+      const v = get(name);
+      if (isPaint(v) && v !== "currentColor") { set(name, "currentColor"); change(`${name} ${v} -> currentColor`); }
+    }
+
+    if (variant === "duotone") {
+      const hasOpacity = ["fill-opacity", "opacity"].some((a) => get(a) !== undefined && parseFloat(get(a)) < 1);
+      if (lighterBacking && !hasOpacity) { set("fill-opacity", DUOTONE_OPACITY); change(`lighter backing colour -> fill-opacity ${DUOTONE_OPACITY}`); }
+      const opacityAttr = ["fill-opacity", "opacity"].find((a) => get(a) !== undefined && parseFloat(get(a)) < 1);
+      if (opacityAttr) {
+        if (parseFloat(get(opacityAttr)) !== parseFloat(DUOTONE_OPACITY)) {
+          change(`${opacityAttr} ${get(opacityAttr)} -> ${DUOTONE_OPACITY}`);
+          set(opacityAttr, DUOTONE_OPACITY);
+        }
+        if (isPaint(get("stroke"))) {
+          if (!isPaint(get("fill"))) { set("fill", "currentColor"); change("fill added to match stroke"); }
+          if (get("stroke-opacity") !== undefined) { drop("stroke-opacity"); change("stroke-opacity removed"); }
+        }
+      }
+    }
+    return attrs === rawAttrs ? match : `<${tag}${attrs}${selfClose}>`;
+  });
+  return { svg, changes };
+}
+
 export function parseIconSvg(source) {
   const errors = [];
   const warnings = [];

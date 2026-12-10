@@ -1,5 +1,38 @@
 import { describe, expect, it } from "vitest";
-import { parseIconSvg, serializeNodes, toComponentName } from "../lib/svg.mjs";
+import { normaliseColours, parseIconSvg, serializeNodes, toComponentName } from "../lib/svg.mjs";
+
+describe("normaliseColours", () => {
+  it("rewrites hex fills and strokes to currentColor and leaves none alone", () => {
+    const { svg, changes } = normaliseColours('<svg fill="none"><path d="M0 0" fill="#0A0A0A"/><path d="M1 1" stroke="#fff" fill="none"/></svg>', "outline");
+    expect(svg).toBe('<svg fill="none"><path d="M0 0" fill="currentColor"/><path d="M1 1" stroke="currentColor" fill="none"/></svg>');
+    expect(changes).toHaveLength(2);
+  });
+
+  it("duotone backing shape: fill currentColor at 20%, stroke matching at full opacity", () => {
+    const { svg } = normaliseColours('<path d="M0 0" fill="#111" fill-opacity="0.35" stroke="#111" stroke-opacity="0.5"/>', "duotone");
+    expect(svg).toBe('<path d="M0 0" fill="currentColor" fill-opacity="0.2" stroke="currentColor"/>');
+  });
+
+  it("adds the missing fill on a stroked duotone backing shape", () => {
+    const { svg } = normaliseColours('<path d="M0 0" opacity="0.2" stroke="#111" fill="none"/>', "duotone");
+    expect(svg).toBe('<path d="M0 0" opacity="0.2" stroke="currentColor" fill="currentColor"/>');
+  });
+
+  it("does not touch opacity outside duotone, or full-opacity duotone layers", () => {
+    expect(normaliseColours('<path fill="currentColor" fill-opacity="0.5"/>', "fill").changes).toEqual([]);
+    expect(normaliseColours('<path fill="#000" stroke="#000"/>', "duotone").svg).toBe('<path fill="currentColor" stroke="currentColor"/>');
+  });
+
+  it("treats a lighter second colour in a duotone as the 20% backing layer (Figma's default #D9D9D9)", () => {
+    const { svg } = normaliseColours('<path d="A" fill="#D9D9D9"/><path d="B" fill="#0A0A0A"/>', "duotone");
+    expect(svg).toBe('<path d="A" fill="currentColor" fill-opacity="0.2"/><path d="B" fill="currentColor"/>');
+  });
+
+  it("leaves a single-colour duotone and non-duotone variants at full opacity", () => {
+    expect(normaliseColours('<path fill="#0A0A0A"/><path fill="#0A0A0A"/>', "duotone").svg).not.toContain("opacity");
+    expect(normaliseColours('<path fill="#D9D9D9"/><path fill="#0A0A0A"/>', "fill").svg).not.toContain("opacity");
+  });
+});
 
 const wrap = (inner, attrs = 'viewBox="0 0 256 256"') => `<svg xmlns="http://www.w3.org/2000/svg" ${attrs}>${inner}</svg>`;
 

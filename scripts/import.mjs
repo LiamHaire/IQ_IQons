@@ -5,11 +5,14 @@
 //   npm run import -- "C:\path\to\Icons"             a folder of category folders
 //   npm run import -- "C:\path\to\Layout" --category "Layout"   override the category name
 //   add --dry-run to preview
+//
+// Colours are rewritten on import: every fill/stroke becomes currentColor, and duotone backing shapes get fill
+// currentColor at 20% opacity (with any stroke currentColor at full opacity).
 
-import { existsSync, mkdirSync, readdirSync, copyFileSync, writeFileSync, statSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, statSync } from "node:fs";
 import { basename, join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { WEIGHT_FILES } from "./lib/svg.mjs";
+import { WEIGHT_FILES, normaliseColours } from "./lib/svg.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ICONS_DIR = join(ROOT, "icons");
@@ -47,6 +50,7 @@ if (!categories.length) { console.error(`No icon folders (containing .svg files)
 const errors = [];
 let copied = 0;
 let stubs = 0;
+let recoloured = 0;
 
 for (const { name: category, dir } of categories) {
   const seen = new Map();
@@ -64,7 +68,9 @@ for (const { name: category, dir } of categories) {
     for (const file of files) {
       const variant = file.slice(0, -4).toLowerCase();
       if (!(variant in WEIGHT_FILES)) { console.warn(`  ! ${category}/${iconDir}/${file}: unknown variant "${variant}", skipped`); continue; }
-      if (!dryRun) { mkdirSync(target, { recursive: true }); copyFileSync(join(dir, iconDir, file), join(target, `${id}-${variant}.svg`)); }
+      const { svg, changes } = normaliseColours(readFileSync(join(dir, iconDir, file), "utf8"), variant);
+      if (changes.length) recoloured++;
+      if (!dryRun) { mkdirSync(target, { recursive: true }); writeFileSync(join(target, `${id}-${variant}.svg`), svg); }
       copied++;
     }
     const sidecar = join(target, `${id}.json`);
@@ -78,5 +84,5 @@ for (const { name: category, dir } of categories) {
 }
 
 if (errors.length) { console.error(`\n${errors.length} error(s):\n` + errors.map((e) => `  ✗ ${e}`).join("\n")); process.exit(1); }
-console.log(`\n${dryRun ? "[dry run] Would copy" : "Copied"} ${copied} SVG(s) across ${categories.length} categor${categories.length === 1 ? "y" : "ies"}; ${stubs} new sidecar stub(s).`);
+console.log(`\n${dryRun ? "[dry run] Would copy" : "Copied"} ${copied} SVG(s) across ${categories.length} categor${categories.length === 1 ? "y" : "ies"}; ${stubs} new sidecar stub(s); ${recoloured} recoloured to currentColor.`);
 if (!dryRun) console.log("Next: add aliases/synonyms to the new <name>.json sidecars, then run npm run generate.");

@@ -6,10 +6,10 @@ import type { DisplayWeight, ManifestIcon, RequiredIcon } from "../lib/types";
 import { IconDetail } from "./IconDetail";
 import { Coverage } from "./Coverage";
 import { Chip } from "./Chip";
+import { ALL_CATEGORIES as ALL, CategorySelect } from "./CategorySelect";
 import { icons } from "../lib/icons";
 import { searchIcons } from "../lib/search";
 
-const ALL = "all";
 const SIZE_STEPS = [14, 16, 18, 20, 24, 28, 32, 40, 48, 56];
 const WEIGHTS: DisplayWeight[] = ["regular", "duotone", "fill"];
 
@@ -25,6 +25,12 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
 
   const categories = useMemo(() => [...new Set(manifest.map((i) => i.category))].sort(), [manifest]);
 
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const i of manifest) counts[i.category] = (counts[i.category] ?? 0) + 1;
+    return counts;
+  }, [manifest]);
+
   const filtered = useMemo(() => searchIcons(manifest, query, category === ALL ? null : category), [manifest, query, category]);
 
   function toggleTheme() {
@@ -37,9 +43,13 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
     <div className="flex flex-col flex-1 min-h-0">
       <header className="flex items-center justify-between shrink-0" style={{ height: 72 }}>
         <div className="flex items-center gap-6">
-          <span className="text-lg font-semibold" style={{ color: "var(--text-primary)" }}>
-            IQ <span style={{ color: "var(--brand-primary)" }}>IQons</span>
-          </span>
+          <img
+            src="/iqons-logo.svg"
+            alt="IQons"
+            width={108}
+            height={24}
+            style={{ height: 24, width: "auto", filter: dark ? "invert(1) hue-rotate(180deg)" : undefined }}
+          />
           <nav className="flex gap-1.5">
             <Chip active={tab === "icons"} onClick={() => setTab("icons")}>Icons ({manifest.length})</Chip>
             <Chip active={tab === "coverage"} onClick={() => setTab("coverage")}>IX coverage</Chip>
@@ -61,38 +71,7 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
         <div className="flex flex-1 min-h-0">
           <IconDetail icon={selected} initialWeight={weight} onClose={() => setSelected(null)} />
 
-          <aside
-            className="flex flex-col shrink-0 overflow-y-auto custom-scroll"
-            style={{ width: 220, borderRight: "1px solid var(--border-default)", paddingTop: 24, paddingBottom: 32, paddingRight: 16 }}
-          >
-            <p className="text-xs font-semibold uppercase tracking-widest px-3 mb-3" style={{ color: "var(--text-muted)" }}>
-              Category
-            </p>
-            <div className="flex flex-col gap-0.5">
-              {[ALL, ...categories].map((c) => (
-                <button
-                  key={c}
-                  onClick={() => setCategory(c)}
-                  className="px-3 rounded-lg text-sm text-left"
-                  style={{
-                    height: 34,
-                    background: category === c ? "var(--surface-active)" : "transparent",
-                    color: category === c ? "var(--text-primary)" : "var(--text-secondary)",
-                    fontWeight: category === c ? 500 : 400,
-                    border: "none",
-                    cursor: "pointer",
-                  }}
-                >
-                  {c === ALL ? "All" : c}
-                  <span className="ml-2 text-xs tabular-nums" style={{ color: "var(--text-muted)" }}>
-                    {c === ALL ? manifest.length : manifest.filter((i) => i.category === c).length}
-                  </span>
-                </button>
-              ))}
-            </div>
-          </aside>
-
-          <div className="flex flex-col flex-1 min-w-0 min-h-0" style={{ paddingLeft: 32, paddingTop: 24 }}>
+          <div className="flex flex-col flex-1 min-w-0 min-h-0" style={{ paddingTop: 24 }}>
             <div
               className="flex items-center px-4 shrink-0"
               style={{ height: 48, border: "1px solid var(--border-default)", borderRadius: 12, background: "var(--surface)" }}
@@ -118,6 +97,13 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
                     {WEIGHT_LABELS[w]}
                   </Chip>
                 ))}
+                <CategorySelect
+                  value={category}
+                  categories={categories}
+                  counts={categoryCounts}
+                  total={manifest.length}
+                  onChange={setCategory}
+                />
               </div>
               <div className="flex items-center gap-2.5">
                 <span className="text-xs font-medium" style={{ color: "var(--text-muted)" }}>Size</span>
