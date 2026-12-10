@@ -17,7 +17,7 @@ releases/               Versioned tarballs (npm run pack)
 | Command | What it does |
 |---|---|
 | `npm install` | Install everything |
-| `npm run dev` | Generate, build the package, start the browser on http://localhost:3000 |
+| `npm run dev` | Generate, build the package, start the browser on http://localhost:3001 |
 | `npm run check` | Generate, typecheck, run contract and generator tests |
 | `npm run check:coverage` | Report IX names still missing (exits 1 until all are built) |
 | `npm run build` | Generate and build `packages/iqons/dist` |

@@ -14,6 +14,7 @@
     "rotate-anticlockwise",
     "rotate-counterclockwise",
     "turn-left",
-    "arrow-counter-clockwise"
+    "arrow-counter-clockwise",
+    "arrow-arc-left"
   ]
 }

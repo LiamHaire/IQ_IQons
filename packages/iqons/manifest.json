@@ -1,5 +1,5 @@
 {
-  "count": 94,
+  "count": 234,
   "weights": [
     "thin",
     "light",
@@ -9,6 +9,90 @@
     "duotone"
   ],
   "icons": [
+    {
+      "name": "AcbsIcon",
+      "id": "acbs",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "acbs"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "AccessibilityIcon",
+      "id": "accessibility",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "accessibility"
+      ],
+      "aliases": [
+        "person-simple-circle"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "AddressBookIcon",
+      "id": "address-book",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "address",
+        "book"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "AgentIcon",
+      "id": "agent",
+      "category": "AI",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "agent"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "AgentNewIcon",
+      "id": "agent-new",
+      "category": "AI",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "agent",
+        "new"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
     {
       "name": "AlarmIcon",
       "id": "alarm",
@@ -33,6 +117,24 @@
         "alert",
         "nudge",
         "reminder"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "AlertIcon",
+      "id": "alert",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "alert"
+      ],
+      "aliases": [
+        "warning-circle"
       ],
       "replaces": []
     },
@@ -134,6 +236,73 @@
       "replaces": []
     },
     {
+      "name": "AllergiesIcon",
+      "id": "allergies",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "allergies"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "AllergiesNoneIcon",
+      "id": "allergies-none",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "allergies",
+        "none"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "AmbulanceIcon",
+      "id": "ambulance",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "ambulance"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "AnalyticsIcon",
+      "id": "analytics",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "analytics"
+      ],
+      "aliases": [
+        "line-segments"
+      ],
+      "replaces": []
+    },
+    {
       "name": "AppsIcon",
       "id": "apps",
       "category": "Navigation",
@@ -155,7 +324,8 @@
         "app-launcher",
         "app-switcher",
         "waffle",
-        "grid-menu"
+        "grid-menu",
+        "squares-four"
       ],
       "replaces": []
     },
@@ -453,6 +623,79 @@
       "replaces": []
     },
     {
+      "name": "AttachIcon",
+      "id": "attach",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "attach"
+      ],
+      "aliases": [
+        "paperclip"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "AuditIcon",
+      "id": "audit",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "audit"
+      ],
+      "aliases": [
+        "file-magnifying-glass",
+        "file-search"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "AuthenticationIcon",
+      "id": "authentication",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "authentication"
+      ],
+      "aliases": [
+        "key"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "AutomationIcon",
+      "id": "automation",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "automation"
+      ],
+      "aliases": [
+        "tree-structure"
+      ],
+      "replaces": []
+    },
+    {
       "name": "BellIcon",
       "id": "bell",
       "category": "Communications",
@@ -505,6 +748,22 @@
       "replaces": []
     },
     {
+      "name": "BookmarkIcon",
+      "id": "bookmark",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "bookmark"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "BriefcaseIcon",
       "id": "briefcase",
       "category": "Data Actions",
@@ -529,6 +788,40 @@
         "business",
         "suitcase"
       ],
+      "replaces": []
+    },
+    {
+      "name": "BullseyeIcon",
+      "id": "bullseye",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "bullseye"
+      ],
+      "aliases": [
+        "target"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CalculatorIcon",
+      "id": "calculator",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "calculator"
+      ],
+      "aliases": [],
       "replaces": []
     },
     {
@@ -737,6 +1030,90 @@
       "replaces": []
     },
     {
+      "name": "CertificateIcon",
+      "id": "certificate",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "certificate"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ChartBarIcon",
+      "id": "chart-bar",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "chart",
+        "bar"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ChartDonutIcon",
+      "id": "chart-donut",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "chart",
+        "donut"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ChartLineIcon",
+      "id": "chart-line",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "chart",
+        "line"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ChartPieIcon",
+      "id": "chart-pie",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "chart",
+        "pie"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "ChatCloseIcon",
       "id": "chat-close",
       "category": "Communications",
@@ -872,6 +1249,107 @@
       "replaces": []
     },
     {
+      "name": "CheckIcon",
+      "id": "check",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "check"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ChecklistIcon",
+      "id": "checklist",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "checklist"
+      ],
+      "aliases": [
+        "list-checks"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CheckSquareIcon",
+      "id": "check-square",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "check",
+        "square"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "CircleDashedIcon",
+      "id": "circle-dashed",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "circle",
+        "dashed"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "CircleNotchIcon",
+      "id": "circle-notch",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "circle",
+        "notch"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ClipboardIcon",
+      "id": "clipboard",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "clipboard"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "ClockIcon",
       "id": "clock",
       "category": "Calendar & scheduling",
@@ -949,6 +1427,22 @@
       "replaces": []
     },
     {
+      "name": "ConsultationIcon",
+      "id": "consultation",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "consultation"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "CopyIcon",
       "id": "copy",
       "category": "Data Actions",
@@ -975,6 +1469,95 @@
       "replaces": []
     },
     {
+      "name": "CoreIcon",
+      "id": "core",
+      "category": "AI",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "core"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "CrossIcon",
+      "id": "cross",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "cross"
+      ],
+      "aliases": [
+        "x"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CrossSquareIcon",
+      "id": "cross-square",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "cross",
+        "square"
+      ],
+      "aliases": [
+        "x-square"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CustomiseIcon",
+      "id": "customise",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "customise"
+      ],
+      "aliases": [
+        "sliders"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DarkIcon",
+      "id": "dark",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "dark"
+      ],
+      "aliases": [
+        "moon"
+      ],
+      "replaces": []
+    },
+    {
       "name": "DashboardIcon",
       "id": "dashboard",
       "category": "Navigation",
@@ -997,6 +1580,22 @@
         "panels",
         "widgets"
       ],
+      "replaces": []
+    },
+    {
+      "name": "DatabaseIcon",
+      "id": "database",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "database"
+      ],
+      "aliases": [],
       "replaces": []
     },
     {
@@ -1027,6 +1626,24 @@
       "replaces": []
     },
     {
+      "name": "DeployIcon",
+      "id": "deploy",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "deploy"
+      ],
+      "aliases": [
+        "rocket"
+      ],
+      "replaces": []
+    },
+    {
       "name": "DeviceMobileIcon",
       "id": "device-mobile",
       "category": "Communications",
@@ -1049,6 +1666,59 @@
         "mobile",
         "cell-phone",
         "phone"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DiagnosisIcon",
+      "id": "diagnosis",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "diagnosis"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "DocumentIcon",
+      "id": "document",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "document"
+      ],
+      "aliases": [
+        "file"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DocumentNewIcon",
+      "id": "document-new",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "document",
+        "new"
+      ],
+      "aliases": [
+        "file-plus"
       ],
       "replaces": []
     },
@@ -1110,6 +1780,39 @@
       "replaces": []
     },
     {
+      "name": "DownloadIcon",
+      "id": "download",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "download"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "DrugDoublingIcon",
+      "id": "drug-doubling",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "drug",
+        "doubling"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "DuplicateIcon",
       "id": "duplicate",
       "category": "Data Actions",
@@ -1162,6 +1865,24 @@
       "replaces": []
     },
     {
+      "name": "ErrorIcon",
+      "id": "error",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "error"
+      ],
+      "aliases": [
+        "x-circle"
+      ],
+      "replaces": []
+    },
+    {
       "name": "ExportIcon",
       "id": "export",
       "category": "Sharing",
@@ -1185,6 +1906,132 @@
         "send-out",
         "tray-arrow-up"
       ],
+      "replaces": []
+    },
+    {
+      "name": "EyeIcon",
+      "id": "eye",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "eye"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "FileAudioIcon",
+      "id": "file-audio",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "audio",
+        "file"
+      ],
+      "aliases": [
+        "audio-file"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FileImageIcon",
+      "id": "file-image",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "image",
+        "file"
+      ],
+      "aliases": [
+        "image-file"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FileVideoIcon",
+      "id": "file-video",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "video",
+        "file"
+      ],
+      "aliases": [
+        "video-file"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FilterIcon",
+      "id": "filter",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "filter"
+      ],
+      "aliases": [
+        "funnel-simple",
+        "funnel"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FindIcon",
+      "id": "find",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "find"
+      ],
+      "aliases": [
+        "list-magnifying-glass"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FlagIcon",
+      "id": "flag",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "flag"
+      ],
+      "aliases": [],
       "replaces": []
     },
     {
@@ -1215,6 +2062,60 @@
       "replaces": []
     },
     {
+      "name": "FolderIcon",
+      "id": "folder",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "folder"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "FolderNewIcon",
+      "id": "folder-new",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "folder",
+        "new"
+      ],
+      "aliases": [
+        "folder-plus",
+        "folder-simple-plus"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ForecastIcon",
+      "id": "forecast",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "forecast"
+      ],
+      "aliases": [
+        "chart-line-up"
+      ],
+      "replaces": []
+    },
+    {
       "name": "FullscreenIcon",
       "id": "fullscreen",
       "category": "Navigation",
@@ -1235,36 +2136,43 @@
         "maximise",
         "maximize",
         "expand-screen",
-        "enter-fullscreen"
+        "enter-fullscreen",
+        "corners-out"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "GearIcon",
+      "id": "gear",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "settings"
+      ],
+      "aliases": [
+        "settings"
       ],
       "replaces": []
     },
     {
       "name": "GlobeIcon",
       "id": "globe",
-      "category": "Communications",
+      "category": "Systems & utility",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Globe with meridians, for the web or internet",
+      "description": "",
       "keywords": [
-        "web",
-        "globe",
-        "internet",
-        "world",
-        "website",
-        "language",
-        "online"
+        "globe"
       ],
-      "aliases": [
-        "internet",
-        "world",
-        "website",
-        "browser",
-        "web"
-      ],
+      "aliases": [],
       "replaces": []
     },
     {
@@ -1290,7 +2198,79 @@
         "grid-view",
         "squares-four",
         "tile-view",
-        "gallery-view"
+        "gallery-view",
+        "hash",
+        "hash-straight"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "GroupIcon",
+      "id": "group",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "group"
+      ],
+      "aliases": [
+        "users-three"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "HealthcareIcon",
+      "id": "healthcare",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "healthcare"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "HelpIcon",
+      "id": "help",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "help"
+      ],
+      "aliases": [
+        "question"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "HistoryIcon",
+      "id": "history",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "history"
+      ],
+      "aliases": [
+        "clock-counter-clockwise"
       ],
       "replaces": []
     },
@@ -1321,7 +2301,8 @@
         "leave",
         "annual-leave",
         "out-of-office",
-        "luggage"
+        "luggage",
+        "suitcase-simple"
       ],
       "replaces": []
     },
@@ -1351,6 +2332,41 @@
       "replaces": []
     },
     {
+      "name": "IdBadgeIcon",
+      "id": "id-badge",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "id",
+        "badge"
+      ],
+      "aliases": [
+        "identification-card"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ImmunisationIcon",
+      "id": "immunisation",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "immunisation"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "ImportIcon",
       "id": "import",
       "category": "Sharing",
@@ -1373,6 +2389,60 @@
         "download-simple",
         "bring-in",
         "tray-arrow-down"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "IncognitoIcon",
+      "id": "incognito",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "incognito"
+      ],
+      "aliases": [
+        "detective"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "InfoIcon",
+      "id": "info",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "info"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "InProgressIcon",
+      "id": "in-progress",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "in",
+        "progress"
+      ],
+      "aliases": [
+        "circle-dashed",
+        "check-circle"
       ],
       "replaces": []
     },
@@ -1400,6 +2470,56 @@
         "template",
         "panels"
       ],
+      "replaces": []
+    },
+    {
+      "name": "LightbulbIcon",
+      "id": "lightbulb",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "lightbulb"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "LightIcon",
+      "id": "light",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "light"
+      ],
+      "aliases": [
+        "sun"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "LightningIcon",
+      "id": "lightning",
+      "category": "AI",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "lightning"
+      ],
+      "aliases": [],
       "replaces": []
     },
     {
@@ -1480,6 +2600,75 @@
       "replaces": []
     },
     {
+      "name": "LocationIcon",
+      "id": "location",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "location"
+      ],
+      "aliases": [
+        "map-pin"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "LockIcon",
+      "id": "lock",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "lock"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "LogsIcon",
+      "id": "logs",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "logs"
+      ],
+      "aliases": [
+        "list-bullets"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MagicWandIcon",
+      "id": "magic-wand",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "magic",
+        "wand"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "MagnifyingGlassMinusIcon",
       "id": "magnifying-glass-minus",
       "category": "Layout",
@@ -1540,6 +2729,125 @@
       "replaces": []
     },
     {
+      "name": "MapTrifoldIcon",
+      "id": "map-trifold",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "map"
+      ],
+      "aliases": [
+        "map"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MedicationAddIcon",
+      "id": "medication-add",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "medication",
+        "add"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "MedicationBrandedIcon",
+      "id": "medication-branded",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "medication",
+        "branded"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "MedicationControlledIcon",
+      "id": "medication-controlled",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "medication",
+        "controlled"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "MedicationDiscontinuedIcon",
+      "id": "medication-discontinued",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "medication",
+        "discontinued"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "MedicationIcon",
+      "id": "medication",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "medication"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "MedicationUnlicensedIcon",
+      "id": "medication-unlicensed",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "medication",
+        "unlicensed"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "MeetingIcon",
       "id": "meeting",
       "category": "Calendar & scheduling",
@@ -1563,7 +2871,9 @@
         "discussion",
         "team-meeting",
         "chat-bubbles",
-        "huddle"
+        "huddle",
+        "chats-circle",
+        "chats-teardrop"
       ],
       "replaces": []
     },
@@ -1596,6 +2906,25 @@
       "replaces": []
     },
     {
+      "name": "MemoryIcon",
+      "id": "memory",
+      "category": "AI",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "ai",
+        "memory"
+      ],
+      "aliases": [
+        "ai-memory"
+      ],
+      "replaces": []
+    },
+    {
       "name": "MenuIcon",
       "id": "menu",
       "category": "Navigation",
@@ -1617,7 +2946,8 @@
         "hamburger",
         "hamburger-menu",
         "nav-menu",
-        "bars"
+        "bars",
+        "list"
       ],
       "replaces": []
     },
@@ -1694,7 +3024,8 @@
       "aliases": [
         "minimize",
         "collapse-window",
-        "window-minimise"
+        "window-minimise",
+        "minus"
       ],
       "replaces": []
     },
@@ -1831,6 +3162,59 @@
       "replaces": []
     },
     {
+      "name": "NotesIcon",
+      "id": "notes",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "notes"
+      ],
+      "aliases": [
+        "note"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "OrganisationIcon",
+      "id": "organisation",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "organisation"
+      ],
+      "aliases": [
+        "tree-view",
+        "tree-structure"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PaletteIcon",
+      "id": "palette",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "palette"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "PaperPlaneIcon",
       "id": "paper-plane",
       "category": "Communications",
@@ -1854,6 +3238,38 @@
         "delivered",
         "sent"
       ],
+      "replaces": []
+    },
+    {
+      "name": "ParagraphIcon",
+      "id": "paragraph",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "paragraph"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "PasswordIcon",
+      "id": "password",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "password"
+      ],
+      "aliases": [],
       "replaces": []
     },
     {
@@ -1881,6 +3297,22 @@
       "replaces": []
     },
     {
+      "name": "PauseIcon",
+      "id": "pause",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "pause"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "PencilIcon",
       "id": "pencil",
       "category": "Data Actions",
@@ -1905,6 +3337,59 @@
         "modify",
         "rename",
         "edit"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PermissionsIcon",
+      "id": "permissions",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "permissions"
+      ],
+      "aliases": [
+        "user-circle-check"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PlayIcon",
+      "id": "play",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "play"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "PlugIcon",
+      "id": "plug",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "plug",
+        "in"
+      ],
+      "aliases": [
+        "plug-in"
       ],
       "replaces": []
     },
@@ -1987,6 +3472,149 @@
       "replaces": []
     },
     {
+      "name": "PolicyIcon",
+      "id": "policy",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "policy"
+      ],
+      "aliases": [
+        "gavel"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PrintIcon",
+      "id": "print",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "print"
+      ],
+      "aliases": [
+        "printer"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PriorityHighIcon",
+      "id": "priority-high",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "priority",
+        "high"
+      ],
+      "aliases": [
+        "caret-circle-double-up"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PriorityLowIcon",
+      "id": "priority-low",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "priority",
+        "low"
+      ],
+      "aliases": [
+        "caret-circle-down"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PriorityMediumIcon",
+      "id": "priority-medium",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "priority",
+        "medium"
+      ],
+      "aliases": [
+        "caret-circle-up"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PrivacyIcon",
+      "id": "privacy",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "privacy"
+      ],
+      "aliases": [
+        "eye-slash"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "QueueIcon",
+      "id": "queue",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "queue"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ReceiptIcon",
+      "id": "receipt",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "receipt"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "RepeatIcon",
       "id": "repeat",
       "category": "Calendar & scheduling",
@@ -2015,6 +3643,24 @@
       "replaces": []
     },
     {
+      "name": "ReportIcon",
+      "id": "report",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "report"
+      ],
+      "aliases": [
+        "chart-line"
+      ],
+      "replaces": []
+    },
+    {
       "name": "RestoreDownIcon",
       "id": "restore-down",
       "category": "Navigation",
@@ -2036,7 +3682,9 @@
         "exit-fullscreen",
         "unmaximise",
         "unmaximize",
-        "window-restore"
+        "window-restore",
+        "copy",
+        "copy-simple"
       ],
       "replaces": []
     },
@@ -2092,7 +3740,8 @@
         "rotate-anticlockwise",
         "rotate-counterclockwise",
         "turn-left",
-        "arrow-counter-clockwise"
+        "arrow-counter-clockwise",
+        "arrow-arc-left"
       ],
       "replaces": []
     },
@@ -2118,7 +3767,8 @@
       "aliases": [
         "rotate-clockwise",
         "turn-right",
-        "arrow-clockwise"
+        "arrow-clockwise",
+        "arrow-arc-right"
       ],
       "replaces": []
     },
@@ -2144,6 +3794,42 @@
         "trim",
         "snip",
         "cut"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SearchIcon",
+      "id": "search",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "search"
+      ],
+      "aliases": [
+        "magnifying-glass"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ServerIcon",
+      "id": "server",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "server"
+      ],
+      "aliases": [
+        "hard-drives"
       ],
       "replaces": []
     },
@@ -2175,6 +3861,58 @@
       "replaces": []
     },
     {
+      "name": "ShieldAlertIcon",
+      "id": "shield-alert",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "shield",
+        "alert"
+      ],
+      "aliases": [
+        "shield-warning"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ShieldIcon",
+      "id": "shield",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "shield"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ShootingStarIcon",
+      "id": "shooting-star",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "shooting",
+        "star"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "SidebarLeftIcon",
       "id": "sidebar-left",
       "category": "Navigation",
@@ -2197,7 +3935,8 @@
         "left-sidebar",
         "sidebar",
         "panel-left",
-        "toggle-sidebar"
+        "toggle-sidebar",
+        "sidebar-simple"
       ],
       "replaces": []
     },
@@ -2224,7 +3963,65 @@
         "right-sidebar",
         "panel-right",
         "details-panel",
-        "inspector"
+        "inspector",
+        "sidebar-simple"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SignalHighIcon",
+      "id": "signal-high",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "signal",
+        "high"
+      ],
+      "aliases": [
+        "cell-signal-high"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SignalLowIcon",
+      "id": "signal-low",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "signal",
+        "low"
+      ],
+      "aliases": [
+        "cell-signal-low"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SignalMediumIcon",
+      "id": "signal-medium",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "signal",
+        "medium"
+      ],
+      "aliases": [
+        "cell-signal-medium"
       ],
       "replaces": []
     },
@@ -2251,6 +4048,96 @@
         "logout",
         "sign-off",
         "exit"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SlsIcon",
+      "id": "sls",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "sls"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "SortAscendingIcon",
+      "id": "sort-ascending",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "sort",
+        "ascending"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "SortDescendingIcon",
+      "id": "sort-descending",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "sort",
+        "descending"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "SoundOffIcon",
+      "id": "sound-off",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "sound",
+        "off"
+      ],
+      "aliases": [
+        "speaker-slash",
+        "speaker-simple-slash"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SoundOnIcon",
+      "id": "sound-on",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "sound",
+        "on"
+      ],
+      "aliases": [
+        "speaker-high",
+        "speaker-simple-high"
       ],
       "replaces": []
     },
@@ -2284,6 +4171,73 @@
       "replaces": []
     },
     {
+      "name": "SpeechIcon",
+      "id": "speech",
+      "category": "AI",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "speech"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "StarIcon",
+      "id": "star",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "star"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "StopIcon",
+      "id": "stop",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "stop"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "StorageIcon",
+      "id": "storage",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "storage"
+      ],
+      "aliases": [
+        "memory",
+        "cpu"
+      ],
+      "replaces": []
+    },
+    {
       "name": "StorefrontIcon",
       "id": "storefront",
       "category": "Navigation",
@@ -2306,6 +4260,24 @@
         "shop",
         "app-store",
         "marketplace"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SuccessIcon",
+      "id": "success",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "success"
+      ],
+      "aliases": [
+        "check-circle"
       ],
       "replaces": []
     },
@@ -2337,6 +4309,198 @@
       "replaces": []
     },
     {
+      "name": "TableIcon",
+      "id": "table",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "data",
+        "table"
+      ],
+      "aliases": [
+        "data-table"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TagIcon",
+      "id": "tag",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "tag"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "TargetIcon",
+      "id": "target",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "target"
+      ],
+      "aliases": [
+        "crosshair"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TaskIcon",
+      "id": "task",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "task"
+      ],
+      "aliases": [
+        "clipboard-text",
+        "clipboard"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TaskNewIcon",
+      "id": "task-new",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "task",
+        "new"
+      ],
+      "aliases": [
+        "clipboard-text",
+        "clipboard"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TeamIcon",
+      "id": "team",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "team"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ThemeIcon",
+      "id": "theme",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "theme"
+      ],
+      "aliases": [
+        "paint-brush-broad"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ThumbsDownIcon",
+      "id": "thumbs-down",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "thumbs",
+        "down"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ThumbsUpIcon",
+      "id": "thumbs-up",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "thumbs",
+        "up"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "TicketIcon",
+      "id": "ticket",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "ticket"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "TimelineIcon",
+      "id": "timeline",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "timeline"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "TimerIcon",
       "id": "timer",
       "category": "Calendar & scheduling",
@@ -2360,6 +4524,56 @@
         "chronometer",
         "time-tracking",
         "stopwatch"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TokenIcon",
+      "id": "token",
+      "category": "AI",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "token"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ToolboxIcon",
+      "id": "toolbox",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "toolbox"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "ToolsIcon",
+      "id": "tools",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "tools"
+      ],
+      "aliases": [
+        "wrench"
       ],
       "replaces": []
     },
@@ -2446,6 +4660,181 @@
       "replaces": []
     },
     {
+      "name": "TrendDownIcon",
+      "id": "trend-down",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "trend",
+        "down"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "TrendUpIcon",
+      "id": "trend-up",
+      "category": "Analytics & reports",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "trend",
+        "up"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "UnlockIcon",
+      "id": "unlock",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "unlock"
+      ],
+      "aliases": [
+        "lock-open",
+        "lock-simple-open",
+        "lock-key-open"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "UploadIcon",
+      "id": "upload",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "upload"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "UserAddIcon",
+      "id": "user-add",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "user",
+        "add"
+      ],
+      "aliases": [
+        "user-plus"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "UserCircleIcon",
+      "id": "user-circle",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "user",
+        "circle"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "UserEditIcon",
+      "id": "user-edit",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "user",
+        "edit"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "UserIcon",
+      "id": "user",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "user"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "UserRemoveIcon",
+      "id": "user-remove",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "user",
+        "remove"
+      ],
+      "aliases": [
+        "user-minus"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "UserSquareIcon",
+      "id": "user-square",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "user",
+        "square"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
       "name": "VideoCameraIcon",
       "id": "video-camera",
       "category": "Communications",
@@ -2471,6 +4860,67 @@
         "video-conference",
         "video-call"
       ],
+      "replaces": []
+    },
+    {
+      "name": "WarningIcon",
+      "id": "warning",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "warning"
+      ],
+      "aliases": [],
+      "replaces": []
+    },
+    {
+      "name": "WebIcon",
+      "id": "web",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Globe with meridians, for the web or internet",
+      "keywords": [
+        "web",
+        "globe",
+        "internet",
+        "world",
+        "website",
+        "language",
+        "online"
+      ],
+      "aliases": [
+        "internet",
+        "world",
+        "website",
+        "browser",
+        "web",
+        "globe-simple"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "WorkflowIcon",
+      "id": "workflow",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "",
+      "keywords": [
+        "workflow"
+      ],
+      "aliases": [],
       "replaces": []
     }
   ]

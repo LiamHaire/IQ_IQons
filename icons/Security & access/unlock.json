@@ -1,0 +1,11 @@
+{
+  "description": "",
+  "keywords": [
+    "unlock"
+  ],
+  "aliases": [
+    "lock-open",
+    "lock-simple-open",
+    "lock-key-open"
+  ]
+}

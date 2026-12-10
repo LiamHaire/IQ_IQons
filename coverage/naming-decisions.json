@@ -513,14 +513,12 @@
       "category": "Communications",
       "kind": "same-name"
     },
-    "globe": {
-      "decision": "accept",
-      "phosphor": [
-        "GlobeIcon"
-      ],
-      "iqons": "GlobeIcon",
+    "web": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "WebIcon",
       "category": "Communications",
-      "kind": "same-name"
+      "kind": "decide"
     },
     "device-mobile": {
       "decision": "accept",
@@ -735,6 +733,1078 @@
       ],
       "iqons": "LinkBreakIcon",
       "category": "Sharing",
+      "kind": "same-name"
+    },
+    "notes": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "NotesIcon",
+      "category": "Documents & content",
+      "kind": "decide"
+    },
+    "clipboard": {
+      "decision": "accept",
+      "phosphor": [
+        "ClipboardIcon"
+      ],
+      "iqons": "ClipboardIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "download": {
+      "decision": "accept",
+      "phosphor": [
+        "DownloadIcon"
+      ],
+      "iqons": "DownloadIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "folder": {
+      "decision": "accept",
+      "phosphor": [
+        "FolderIcon"
+      ],
+      "iqons": "FolderIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "paragraph": {
+      "decision": "accept",
+      "phosphor": [
+        "ParagraphIcon"
+      ],
+      "iqons": "ParagraphIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "ticket": {
+      "decision": "accept",
+      "phosphor": [
+        "TicketIcon"
+      ],
+      "iqons": "TicketIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "upload": {
+      "decision": "accept",
+      "phosphor": [
+        "UploadIcon"
+      ],
+      "iqons": "UploadIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-audio": {
+      "decision": "accept",
+      "phosphor": [
+        "FileAudioIcon"
+      ],
+      "iqons": "FileAudioIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-image": {
+      "decision": "accept",
+      "phosphor": [
+        "FileImageIcon"
+      ],
+      "iqons": "FileImageIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-video": {
+      "decision": "accept",
+      "phosphor": [
+        "FileVideoIcon"
+      ],
+      "iqons": "FileVideoIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "group": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "GroupIcon",
+      "category": "User & ID",
+      "kind": "decide"
+    },
+    "id-badge": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "IdBadgeIcon",
+      "category": "User & ID",
+      "kind": "decide"
+    },
+    "organisation": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "OrganisationIcon",
+      "category": "User & ID",
+      "kind": "decide"
+    },
+    "permissions": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PermissionsIcon",
+      "category": "User & ID",
+      "kind": "decide"
+    },
+    "team": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "TeamIcon",
+      "category": "User & ID",
+      "kind": "decide"
+    },
+    "user-add": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "UserAddIcon",
+      "category": "User & ID",
+      "kind": "decide"
+    },
+    "user-edit": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "UserEditIcon",
+      "category": "User & ID",
+      "kind": "decide"
+    },
+    "user-remove": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "UserRemoveIcon",
+      "category": "User & ID",
+      "kind": "decide"
+    },
+    "address-book": {
+      "decision": "accept",
+      "phosphor": [
+        "AddressBookIcon"
+      ],
+      "iqons": "AddressBookIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "user-circle": {
+      "decision": "accept",
+      "phosphor": [
+        "UserCircleIcon"
+      ],
+      "iqons": "UserCircleIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "user": {
+      "decision": "accept",
+      "phosphor": [
+        "UserIcon"
+      ],
+      "iqons": "UserIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "user-square": {
+      "decision": "accept",
+      "phosphor": [
+        "UserSquareIcon"
+      ],
+      "iqons": "UserSquareIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "alert": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AlertIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "error": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ErrorIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "help": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "HelpIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "priority-high": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PriorityHighIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "priority-low": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PriorityLowIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "priority-medium": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PriorityMediumIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "signal-high": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SignalHighIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "signal-low": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SignalLowIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "signal-medium": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SignalMediumIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "success": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SuccessIcon",
+      "category": "Status & feedback",
+      "kind": "decide"
+    },
+    "circle-dashed": {
+      "decision": "accept",
+      "phosphor": [
+        "CircleDashedIcon"
+      ],
+      "iqons": "CircleDashedIcon",
+      "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "circle-notch": {
+      "decision": "accept",
+      "phosphor": [
+        "CircleNotchIcon"
+      ],
+      "iqons": "CircleNotchIcon",
+      "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "info": {
+      "decision": "accept",
+      "phosphor": [
+        "InfoIcon"
+      ],
+      "iqons": "InfoIcon",
+      "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "shooting-star": {
+      "decision": "accept",
+      "phosphor": [
+        "ShootingStarIcon"
+      ],
+      "iqons": "ShootingStarIcon",
+      "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "thumbs-up": {
+      "decision": "accept",
+      "phosphor": [
+        "ThumbsUpIcon"
+      ],
+      "iqons": "ThumbsUpIcon",
+      "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "thumbs-down": {
+      "decision": "accept",
+      "phosphor": [
+        "ThumbsDownIcon"
+      ],
+      "iqons": "ThumbsDownIcon",
+      "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "warning": {
+      "decision": "accept",
+      "phosphor": [
+        "WarningIcon"
+      ],
+      "iqons": "WarningIcon",
+      "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "audit": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AuditIcon",
+      "category": "Security & access",
+      "kind": "decide"
+    },
+    "authentication": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AuthenticationIcon",
+      "category": "Security & access",
+      "kind": "decide"
+    },
+    "incognito": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "IncognitoIcon",
+      "category": "Security & access",
+      "kind": "decide"
+    },
+    "privacy": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PrivacyIcon",
+      "category": "Security & access",
+      "kind": "decide"
+    },
+    "shield-alert": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ShieldAlertIcon",
+      "category": "Security & access",
+      "kind": "decide"
+    },
+    "unlock": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "UnlockIcon",
+      "category": "Security & access",
+      "kind": "decide"
+    },
+    "certificate": {
+      "decision": "accept",
+      "phosphor": [
+        "CertificateIcon"
+      ],
+      "iqons": "CertificateIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "eye": {
+      "decision": "accept",
+      "phosphor": [
+        "EyeIcon"
+      ],
+      "iqons": "EyeIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "lock": {
+      "decision": "accept",
+      "phosphor": [
+        "LockIcon"
+      ],
+      "iqons": "LockIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "password": {
+      "decision": "accept",
+      "phosphor": [
+        "PasswordIcon"
+      ],
+      "iqons": "PasswordIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "shield": {
+      "decision": "accept",
+      "phosphor": [
+        "ShieldIcon"
+      ],
+      "iqons": "ShieldIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "analytics": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AnalyticsIcon",
+      "category": "Analytics & reports",
+      "kind": "decide"
+    },
+    "forecast": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ForecastIcon",
+      "category": "Analytics & reports",
+      "kind": "decide"
+    },
+    "report": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ReportIcon",
+      "category": "Analytics & reports",
+      "kind": "decide"
+    },
+    "chart-bar": {
+      "decision": "accept",
+      "phosphor": [
+        "ChartBarIcon"
+      ],
+      "iqons": "ChartBarIcon",
+      "category": "Analytics & reports",
+      "kind": "same-name"
+    },
+    "chart-donut": {
+      "decision": "accept",
+      "phosphor": [
+        "ChartDonutIcon"
+      ],
+      "iqons": "ChartDonutIcon",
+      "category": "Analytics & reports",
+      "kind": "same-name"
+    },
+    "chart-line": {
+      "decision": "accept",
+      "phosphor": [
+        "ChartLineIcon"
+      ],
+      "iqons": "ChartLineIcon",
+      "category": "Analytics & reports",
+      "kind": "same-name"
+    },
+    "chart-pie": {
+      "decision": "accept",
+      "phosphor": [
+        "ChartPieIcon"
+      ],
+      "iqons": "ChartPieIcon",
+      "category": "Analytics & reports",
+      "kind": "same-name"
+    },
+    "lightbulb": {
+      "decision": "accept",
+      "phosphor": [
+        "LightbulbIcon"
+      ],
+      "iqons": "LightbulbIcon",
+      "category": "Analytics & reports",
+      "kind": "same-name"
+    },
+    "receipt": {
+      "decision": "accept",
+      "phosphor": [
+        "ReceiptIcon"
+      ],
+      "iqons": "ReceiptIcon",
+      "category": "Analytics & reports",
+      "kind": "same-name"
+    },
+    "trend-down": {
+      "decision": "accept",
+      "phosphor": [
+        "TrendDownIcon"
+      ],
+      "iqons": "TrendDownIcon",
+      "category": "Analytics & reports",
+      "kind": "same-name"
+    },
+    "trend-up": {
+      "decision": "accept",
+      "phosphor": [
+        "TrendUpIcon"
+      ],
+      "iqons": "TrendUpIcon",
+      "category": "Analytics & reports",
+      "kind": "same-name"
+    },
+    "table": {
+      "decision": "accept",
+      "phosphor": [
+        "TableIcon"
+      ],
+      "iqons": "TableIcon",
+      "category": "Analytics & reports",
+      "kind": "same-name"
+    },
+    "filter": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "FilterIcon",
+      "category": "Search & discovery",
+      "kind": "decide"
+    },
+    "find": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "FindIcon",
+      "category": "Search & discovery",
+      "kind": "decide"
+    },
+    "history": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "HistoryIcon",
+      "category": "Search & discovery",
+      "kind": "decide"
+    },
+    "location": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "LocationIcon",
+      "category": "Search & discovery",
+      "kind": "decide"
+    },
+    "search": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SearchIcon",
+      "category": "Search & discovery",
+      "kind": "decide"
+    },
+    "bookmark": {
+      "decision": "accept",
+      "phosphor": [
+        "BookmarkIcon"
+      ],
+      "iqons": "BookmarkIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "sort-ascending": {
+      "decision": "accept",
+      "phosphor": [
+        "SortAscendingIcon"
+      ],
+      "iqons": "SortAscendingIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "sort-descending": {
+      "decision": "accept",
+      "phosphor": [
+        "SortDescendingIcon"
+      ],
+      "iqons": "SortDescendingIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "star": {
+      "decision": "accept",
+      "phosphor": [
+        "StarIcon"
+      ],
+      "iqons": "StarIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "tag": {
+      "decision": "accept",
+      "phosphor": [
+        "TagIcon"
+      ],
+      "iqons": "TagIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "target": {
+      "decision": "accept",
+      "phosphor": [
+        "TargetIcon"
+      ],
+      "iqons": "TargetIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "accessibility": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AccessibilityIcon",
+      "category": "Systems & utility",
+      "kind": "decide"
+    },
+    "print": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PrintIcon",
+      "category": "Systems & utility",
+      "kind": "decide"
+    },
+    "sound-off": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SoundOffIcon",
+      "category": "Systems & utility",
+      "kind": "decide"
+    },
+    "sound-on": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SoundOnIcon",
+      "category": "Systems & utility",
+      "kind": "decide"
+    },
+    "storage": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "StorageIcon",
+      "category": "Systems & utility",
+      "kind": "decide"
+    },
+    "theme": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ThemeIcon",
+      "category": "Systems & utility",
+      "kind": "decide"
+    },
+    "calculator": {
+      "decision": "accept",
+      "phosphor": [
+        "CalculatorIcon"
+      ],
+      "iqons": "CalculatorIcon",
+      "category": "Systems & utility",
+      "kind": "same-name"
+    },
+    "globe": {
+      "decision": "accept",
+      "phosphor": [
+        "GlobeIcon"
+      ],
+      "iqons": "GlobeIcon",
+      "category": "Systems & utility",
+      "kind": "same-name"
+    },
+    "toolbox": {
+      "decision": "accept",
+      "phosphor": [
+        "ToolboxIcon"
+      ],
+      "iqons": "ToolboxIcon",
+      "category": "Systems & utility",
+      "kind": "same-name"
+    },
+    "map-trifold": {
+      "decision": "accept",
+      "phosphor": [
+        "MapTrifoldIcon"
+      ],
+      "iqons": "MapTrifoldIcon",
+      "category": "Systems & utility",
+      "kind": "same-name"
+    },
+    "deploy": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "DeployIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "dark": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "DarkIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "customise": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "CustomiseIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "light": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "LightIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "logs": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "LogsIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "policy": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PolicyIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "server": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ServerIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "tools": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ToolsIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "database": {
+      "decision": "accept",
+      "phosphor": [
+        "DatabaseIcon"
+      ],
+      "iqons": "DatabaseIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "flag": {
+      "decision": "accept",
+      "phosphor": [
+        "FlagIcon"
+      ],
+      "iqons": "FlagIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "plug": {
+      "decision": "accept",
+      "phosphor": [
+        "PlugIcon"
+      ],
+      "iqons": "PlugIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "gear": {
+      "decision": "accept",
+      "phosphor": [
+        "GearIcon"
+      ],
+      "iqons": "GearIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "automation": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AutomationIcon",
+      "category": "Workflow & productivity",
+      "kind": "decide"
+    },
+    "checklist": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ChecklistIcon",
+      "category": "Workflow & productivity",
+      "kind": "decide"
+    },
+    "cross-square": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "CrossSquareIcon",
+      "category": "Workflow & productivity",
+      "kind": "decide"
+    },
+    "in-progress": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "InProgressIcon",
+      "category": "Workflow & productivity",
+      "kind": "decide"
+    },
+    "task": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "TaskIcon",
+      "category": "Workflow & productivity",
+      "kind": "decide"
+    },
+    "task-new": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "TaskNewIcon",
+      "category": "Workflow & productivity",
+      "kind": "decide"
+    },
+    "timeline": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "TimelineIcon",
+      "category": "Workflow & productivity",
+      "kind": "decide"
+    },
+    "workflow": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "WorkflowIcon",
+      "category": "Workflow & productivity",
+      "kind": "decide"
+    },
+    "check": {
+      "decision": "accept",
+      "phosphor": [
+        "CheckIcon"
+      ],
+      "iqons": "CheckIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "check-square": {
+      "decision": "accept",
+      "phosphor": [
+        "CheckSquareIcon"
+      ],
+      "iqons": "CheckSquareIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "cross": {
+      "decision": "accept",
+      "phosphor": [
+        "CrossIcon"
+      ],
+      "iqons": "CrossIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "magic-wand": {
+      "decision": "accept",
+      "phosphor": [
+        "MagicWandIcon"
+      ],
+      "iqons": "MagicWandIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "palette": {
+      "decision": "accept",
+      "phosphor": [
+        "PaletteIcon"
+      ],
+      "iqons": "PaletteIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "pause": {
+      "decision": "accept",
+      "phosphor": [
+        "PauseIcon"
+      ],
+      "iqons": "PauseIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "play": {
+      "decision": "accept",
+      "phosphor": [
+        "PlayIcon"
+      ],
+      "iqons": "PlayIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "queue": {
+      "decision": "accept",
+      "phosphor": [
+        "QueueIcon"
+      ],
+      "iqons": "QueueIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "stop": {
+      "decision": "accept",
+      "phosphor": [
+        "StopIcon"
+      ],
+      "iqons": "StopIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "bullseye": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "BullseyeIcon",
+      "category": "Workflow & productivity",
+      "kind": "decide"
+    },
+    "acbs": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AcbsIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "allergies": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AllergiesIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "allergies-none": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AllergiesNoneIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "consultation": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ConsultationIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "diagnosis": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "DiagnosisIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "drug-doubling": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "DrugDoublingIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "healthcare": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "HealthcareIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "immunisation": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ImmunisationIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "medication-add": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "MedicationAddIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "medication-branded": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "MedicationBrandedIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "medication-controlled": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "MedicationControlledIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "medication-discontinued": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "MedicationDiscontinuedIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "medication": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "MedicationIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "medication-unlicensed": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "MedicationUnlicensedIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "sls": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SlsIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "ambulance": {
+      "decision": "accept",
+      "phosphor": [
+        "AmbulanceIcon"
+      ],
+      "iqons": "AmbulanceIcon",
+      "category": "Health",
+      "kind": "same-name"
+    },
+    "agent": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AgentIcon",
+      "category": "AI",
+      "kind": "decide"
+    },
+    "agent-new": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AgentNewIcon",
+      "category": "AI",
+      "kind": "decide"
+    },
+    "core": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "CoreIcon",
+      "category": "AI",
+      "kind": "decide"
+    },
+    "speech": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SpeechIcon",
+      "category": "AI",
+      "kind": "decide"
+    },
+    "token": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "TokenIcon",
+      "category": "AI",
+      "kind": "decide"
+    },
+    "lightning": {
+      "decision": "accept",
+      "phosphor": [
+        "LightningIcon"
+      ],
+      "iqons": "LightningIcon",
+      "category": "AI",
+      "kind": "same-name"
+    },
+    "memory": {
+      "decision": "accept",
+      "phosphor": [
+        "MemoryIcon"
+      ],
+      "iqons": "MemoryIcon",
+      "category": "AI",
       "kind": "same-name"
     }
   }

@@ -12,6 +12,7 @@
     "app-launcher",
     "app-switcher",
     "waffle",
-    "grid-menu"
+    "grid-menu",
+    "squares-four"
   ]
 }

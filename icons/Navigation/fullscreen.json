@@ -11,6 +11,7 @@
     "maximise",
     "maximize",
     "expand-screen",
-    "enter-fullscreen"
+    "enter-fullscreen",
+    "corners-out"
   ]
 }

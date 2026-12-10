@@ -9,6 +9,7 @@ import { Chip } from "./Chip";
 import { ALL_CATEGORIES as ALL, CategorySelect } from "./CategorySelect";
 import { icons } from "../lib/icons";
 import { searchIcons } from "../lib/search";
+import { displayName } from "../lib/display-name";
 
 const SIZE_STEPS = [14, 16, 18, 20, 24, 28, 32, 40, 48, 56];
 const WEIGHTS: DisplayWeight[] = ["regular", "duotone", "fill"];
@@ -69,7 +70,7 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
         <Coverage manifest={manifest} required={required} />
       ) : (
         <div className="flex flex-1 min-h-0">
-          <IconDetail icon={selected} initialWeight={weight} onClose={() => setSelected(null)} />
+          <IconDetail icon={selected} initialWeight={weight} dark={dark} onToggleTheme={toggleTheme} onClose={() => setSelected(null)} />
 
           <div className="flex flex-col flex-1 min-w-0 min-h-0" style={{ paddingTop: 24 }}>
             <div
@@ -150,13 +151,13 @@ function IconCard({ icon, weight, size, onClick }: { icon: ManifestIcon; weight:
       style={{ height: 120, border: "1px solid transparent", background: "transparent", cursor: "pointer", color: "var(--icon-fill)" }}
       onMouseEnter={(e) => (e.currentTarget.style.background = "var(--surface-hover)")}
       onMouseLeave={(e) => (e.currentTarget.style.background = "transparent")}
-      title={fallback ? `${icon.name} has no ${weight} artwork, showing regular` : icon.name}
+      title={fallback ? `${displayName(icon.name)} has no ${weight} artwork, showing regular` : displayName(icon.name)}
     >
       <span className="flex items-center justify-center" style={{ height: 56, opacity: fallback ? 0.45 : 1 }}>
         <Cmp weight={weight} size={size} aria-hidden />
       </span>
       <span className="text-xs truncate max-w-full px-2" style={{ color: "var(--text-secondary)" }}>
-        {icon.name}
+        {displayName(icon.name)}
       </span>
     </button>
   );

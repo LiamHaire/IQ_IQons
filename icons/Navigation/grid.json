@@ -13,6 +13,8 @@
     "grid-view",
     "squares-four",
     "tile-view",
-    "gallery-view"
+    "gallery-view",
+    "hash",
+    "hash-straight"
   ]
 }

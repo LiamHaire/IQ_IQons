@@ -12,6 +12,8 @@
     "exit-fullscreen",
     "unmaximise",
     "unmaximize",
-    "window-restore"
+    "window-restore",
+    "copy",
+    "copy-simple"
   ]
 }

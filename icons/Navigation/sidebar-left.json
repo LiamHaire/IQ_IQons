@@ -13,6 +13,7 @@
     "left-sidebar",
     "sidebar",
     "panel-left",
-    "toggle-sidebar"
+    "toggle-sidebar",
+    "sidebar-simple"
   ]
 }

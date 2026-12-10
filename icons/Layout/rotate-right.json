@@ -12,6 +12,7 @@
   "aliases": [
     "rotate-clockwise",
     "turn-right",
-    "arrow-clockwise"
+    "arrow-clockwise",
+    "arrow-arc-right"
   ]
 }
