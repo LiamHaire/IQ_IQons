@@ -1,0 +1,20 @@
+{
+  "description": "Square with a pencil, to compose a new message or conversation",
+  "keywords": [
+    "compose",
+    "new",
+    "write",
+    "message",
+    "edit",
+    "draft",
+    "conversation",
+    "pencil"
+  ],
+  "aliases": [
+    "compose",
+    "new-message",
+    "pencil-square",
+    "write-message",
+    "conversation-new"
+  ]
+}

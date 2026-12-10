@@ -1,0 +1,17 @@
+{
+  "description": "Clock face showing the time",
+  "keywords": [
+    "clock",
+    "time",
+    "hours",
+    "minutes",
+    "watch",
+    "duration",
+    "schedule"
+  ],
+  "aliases": [
+    "time",
+    "watch",
+    "timer-clock"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Stopwatch for timing something",
+  "keywords": [
+    "stopwatch",
+    "timer",
+    "timing",
+    "countdown",
+    "elapsed",
+    "duration",
+    "lap"
+  ],
+  "aliases": [
+    "countdown",
+    "chronometer",
+    "time-tracking",
+    "stopwatch"
+  ]
+}

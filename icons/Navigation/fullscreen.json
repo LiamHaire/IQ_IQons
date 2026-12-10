@@ -1,0 +1,16 @@
+{
+  "description": "Corner brackets pointing outwards, to enter full screen",
+  "keywords": [
+    "fullscreen",
+    "expand",
+    "maximise",
+    "enlarge",
+    "full screen"
+  ],
+  "aliases": [
+    "maximise",
+    "maximize",
+    "expand-screen",
+    "enter-fullscreen"
+  ]
+}

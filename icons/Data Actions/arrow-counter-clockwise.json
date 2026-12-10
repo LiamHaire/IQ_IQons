@@ -1,0 +1,19 @@
+{
+  "description": "Circular arrow turning anticlockwise, to refresh or reload",
+  "keywords": [
+    "refresh",
+    "reload",
+    "retry",
+    "reset",
+    "update",
+    "redo",
+    "circular arrow"
+  ],
+  "aliases": [
+    "reload",
+    "retry",
+    "reset",
+    "redo-circular",
+    "refresh"
+  ]
+}

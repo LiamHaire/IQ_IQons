@@ -1,0 +1,18 @@
+{
+  "description": "Layout with a sidebar on the left",
+  "keywords": [
+    "sidebar",
+    "left",
+    "panel",
+    "navigation",
+    "rail",
+    "drawer",
+    "toggle"
+  ],
+  "aliases": [
+    "left-sidebar",
+    "sidebar",
+    "panel-left",
+    "toggle-sidebar"
+  ]
+}

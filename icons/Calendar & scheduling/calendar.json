@@ -1,0 +1,19 @@
+{
+  "description": "Calendar page showing a month of days",
+  "keywords": [
+    "calendar",
+    "date",
+    "month",
+    "schedule",
+    "day",
+    "diary",
+    "planner"
+  ],
+  "aliases": [
+    "date",
+    "schedule",
+    "planner",
+    "diary",
+    "calendar-blank"
+  ]
+}

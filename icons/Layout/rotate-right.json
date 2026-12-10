@@ -13,8 +13,5 @@
     "rotate-clockwise",
     "turn-right",
     "arrow-clockwise"
-  ],
-  "replaces": [
-    "ArrowClockwiseIcon"
   ]
 }

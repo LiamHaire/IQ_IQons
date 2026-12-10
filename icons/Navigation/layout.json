@@ -1,0 +1,17 @@
+{
+  "description": "Page layout split into regions",
+  "keywords": [
+    "layout",
+    "page",
+    "template",
+    "regions",
+    "panels",
+    "structure",
+    "split"
+  ],
+  "aliases": [
+    "page-layout",
+    "template",
+    "panels"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Horizontal line to minimise a window or panel",
+  "keywords": [
+    "minimise",
+    "minimize",
+    "collapse",
+    "shrink",
+    "reduce",
+    "hide"
+  ],
+  "aliases": [
+    "minimize",
+    "collapse-window",
+    "window-minimise"
+  ]
+}

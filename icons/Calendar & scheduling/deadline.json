@@ -1,0 +1,18 @@
+{
+  "description": "Calendar page with an exclamation mark, for a due date or deadline",
+  "keywords": [
+    "deadline",
+    "due",
+    "due date",
+    "cut-off",
+    "overdue",
+    "urgent",
+    "calendar"
+  ],
+  "aliases": [
+    "due-date",
+    "cut-off",
+    "overdue",
+    "calendar-warning"
+  ]
+}

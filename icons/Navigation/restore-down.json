@@ -1,0 +1,17 @@
+{
+  "description": "Restore a maximised window or panel to its previous size",
+  "keywords": [
+    "restore",
+    "restore down",
+    "unmaximise",
+    "windowed",
+    "exit fullscreen",
+    "shrink"
+  ],
+  "aliases": [
+    "exit-fullscreen",
+    "unmaximise",
+    "unmaximize",
+    "window-restore"
+  ]
+}

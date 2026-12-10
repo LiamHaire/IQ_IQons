@@ -1,0 +1,18 @@
+{
+  "description": "Layout with a sidebar on the right",
+  "keywords": [
+    "sidebar",
+    "right",
+    "panel",
+    "details",
+    "inspector",
+    "drawer",
+    "toggle"
+  ],
+  "aliases": [
+    "right-sidebar",
+    "panel-right",
+    "details-panel",
+    "inspector"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "description": "Envelope, for mail or email",
+  "keywords": [
+    "mail",
+    "email",
+    "envelope",
+    "message",
+    "letter",
+    "post"
+  ],
+  "aliases": [
+    "email",
+    "letter",
+    "message",
+    "mail"
+  ]
+}

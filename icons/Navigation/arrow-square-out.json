@@ -1,0 +1,17 @@
+{
+  "description": "Arrow leaving a box, to open something in a new tab or window",
+  "keywords": [
+    "open",
+    "external",
+    "new tab",
+    "new window",
+    "link out",
+    "launch"
+  ],
+  "aliases": [
+    "external-link",
+    "open-in-new",
+    "new-window",
+    "open-external"
+  ]
+}

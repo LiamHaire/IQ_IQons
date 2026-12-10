@@ -1,0 +1,21 @@
+{
+  "description": "Waste bin, to delete or discard",
+  "keywords": [
+    "bin",
+    "trash",
+    "delete",
+    "remove",
+    "discard",
+    "waste",
+    "rubbish",
+    "garbage"
+  ],
+  "aliases": [
+    "trash-simple",
+    "delete",
+    "remove",
+    "rubbish",
+    "garbage",
+    "bin"
+  ]
+}

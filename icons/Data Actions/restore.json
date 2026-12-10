@@ -1,0 +1,19 @@
+{
+  "description": "Waste bin with an upward arrow, to restore a deleted item",
+  "keywords": [
+    "restore",
+    "recover",
+    "undelete",
+    "bin",
+    "trash",
+    "undo",
+    "bring back"
+  ],
+  "aliases": [
+    "recover",
+    "undelete",
+    "restore-from-bin",
+    "trash-restore",
+    "undo-delete"
+  ]
+}

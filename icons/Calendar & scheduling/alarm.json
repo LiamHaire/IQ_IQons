@@ -1,0 +1,18 @@
+{
+  "description": "Alarm clock, for a reminder or alert at a set time",
+  "keywords": [
+    "reminder",
+    "alarm",
+    "alarm clock",
+    "alert",
+    "wake",
+    "nudge",
+    "timer"
+  ],
+  "aliases": [
+    "alarm-clock",
+    "alert",
+    "nudge",
+    "reminder"
+  ]
+}

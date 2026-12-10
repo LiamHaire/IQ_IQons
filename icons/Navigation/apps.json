@@ -1,0 +1,17 @@
+{
+  "description": "Grid of app tiles for an app launcher",
+  "keywords": [
+    "apps",
+    "launcher",
+    "app switcher",
+    "tiles",
+    "waffle",
+    "modules"
+  ],
+  "aliases": [
+    "app-launcher",
+    "app-switcher",
+    "waffle",
+    "grid-menu"
+  ]
+}

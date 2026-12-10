@@ -1,0 +1,19 @@
+{
+  "description": "Round speech bubble with lines of text, for a comment",
+  "keywords": [
+    "comment",
+    "note",
+    "feedback",
+    "message",
+    "text",
+    "annotation",
+    "remark"
+  ],
+  "aliases": [
+    "chat-circle-text",
+    "message-text",
+    "feedback",
+    "annotation",
+    "comment"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "description": "Three dots in a row, for a more-actions menu",
+  "keywords": [
+    "ellipsis",
+    "more",
+    "dots",
+    "overflow",
+    "actions",
+    "menu",
+    "horizontal"
+  ],
+  "aliases": [
+    "more",
+    "more-horizontal",
+    "dots-three",
+    "kebab-horizontal",
+    "meatballs",
+    "ellipsis-horizontal"
+  ],
+  "replaces": [
+    "DotsThreeIcon"
+  ]
+}

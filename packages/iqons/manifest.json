@@ -1,5 +1,5 @@
 {
-  "count": 8,
+  "count": 94,
   "weights": [
     "thin",
     "light",
@@ -9,6 +9,33 @@
     "duotone"
   ],
   "icons": [
+    {
+      "name": "AlarmIcon",
+      "id": "alarm",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Alarm clock, for a reminder or alert at a set time",
+      "keywords": [
+        "reminder",
+        "alarm",
+        "alarm clock",
+        "alert",
+        "wake",
+        "nudge",
+        "timer"
+      ],
+      "aliases": [
+        "alarm-clock",
+        "alert",
+        "nudge",
+        "reminder"
+      ],
+      "replaces": []
+    },
     {
       "name": "AlignBottomIcon",
       "id": "align-bottom",
@@ -107,6 +134,1352 @@
       "replaces": []
     },
     {
+      "name": "AppsIcon",
+      "id": "apps",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Grid of app tiles for an app launcher",
+      "keywords": [
+        "apps",
+        "launcher",
+        "app switcher",
+        "tiles",
+        "waffle",
+        "modules"
+      ],
+      "aliases": [
+        "app-launcher",
+        "app-switcher",
+        "waffle",
+        "grid-menu"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArchiveIcon",
+      "id": "archive",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Archive box with a lid, to archive items",
+      "keywords": [
+        "archive",
+        "box",
+        "store",
+        "storage",
+        "file away",
+        "retire"
+      ],
+      "aliases": [
+        "archive-box",
+        "archive-tray",
+        "storage-box"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowCounterClockwiseIcon",
+      "id": "arrow-counter-clockwise",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Circular arrow turning anticlockwise, to refresh or reload",
+      "keywords": [
+        "refresh",
+        "reload",
+        "retry",
+        "reset",
+        "update",
+        "redo",
+        "circular arrow"
+      ],
+      "aliases": [
+        "reload",
+        "retry",
+        "reset",
+        "redo-circular",
+        "refresh"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowDownIcon",
+      "id": "arrow-down",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow pointing down",
+      "keywords": [
+        "arrow",
+        "down",
+        "south",
+        "decrease",
+        "download direction"
+      ],
+      "aliases": [
+        "arrow-south",
+        "down-arrow"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowDownLeftIcon",
+      "id": "arrow-down-left",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow pointing down and to the left",
+      "keywords": [
+        "arrow",
+        "down",
+        "left",
+        "diagonal",
+        "south west"
+      ],
+      "aliases": [
+        "arrow-south-west",
+        "arrow-bottom-left"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowDownRightIcon",
+      "id": "arrow-down-right",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow pointing down and to the right",
+      "keywords": [
+        "arrow",
+        "down",
+        "right",
+        "diagonal",
+        "south east"
+      ],
+      "aliases": [
+        "arrow-south-east",
+        "arrow-bottom-right"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowLeftIcon",
+      "id": "arrow-left",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow pointing left",
+      "keywords": [
+        "arrow",
+        "left",
+        "west",
+        "back",
+        "previous"
+      ],
+      "aliases": [
+        "arrow-west",
+        "left-arrow",
+        "back-arrow"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowRightIcon",
+      "id": "arrow-right",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow pointing right",
+      "keywords": [
+        "arrow",
+        "right",
+        "east",
+        "forward",
+        "next"
+      ],
+      "aliases": [
+        "arrow-east",
+        "right-arrow",
+        "forward-arrow"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowsCounterClockwiseIcon",
+      "id": "arrows-counter-clockwise",
+      "category": "Sharing",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two circular arrows chasing each other, to synchronise",
+      "keywords": [
+        "sync",
+        "synchronise",
+        "synchronize",
+        "refresh",
+        "update",
+        "cycle",
+        "keep in step"
+      ],
+      "aliases": [
+        "arrows-clockwise",
+        "synchronise",
+        "update",
+        "sync"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowSquareOutIcon",
+      "id": "arrow-square-out",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow leaving a box, to open something in a new tab or window",
+      "keywords": [
+        "open",
+        "external",
+        "new tab",
+        "new window",
+        "link out",
+        "launch"
+      ],
+      "aliases": [
+        "external-link",
+        "open-in-new",
+        "new-window",
+        "open-external"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowUpIcon",
+      "id": "arrow-up",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow pointing up",
+      "keywords": [
+        "arrow",
+        "up",
+        "north",
+        "increase",
+        "upload direction"
+      ],
+      "aliases": [
+        "arrow-north",
+        "up-arrow"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowUpLeftIcon",
+      "id": "arrow-up-left",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow pointing up and to the left",
+      "keywords": [
+        "arrow",
+        "up",
+        "left",
+        "diagonal",
+        "north west"
+      ],
+      "aliases": [
+        "arrow-north-west",
+        "arrow-top-left"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowUpRightIcon",
+      "id": "arrow-up-right",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow pointing up and to the right",
+      "keywords": [
+        "arrow",
+        "up",
+        "right",
+        "diagonal",
+        "north east",
+        "external"
+      ],
+      "aliases": [
+        "arrow-north-east",
+        "arrow-top-right"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "BellIcon",
+      "id": "bell",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Bell, for notifications and alerts",
+      "keywords": [
+        "notifications",
+        "bell",
+        "alert",
+        "alerts",
+        "updates",
+        "ring"
+      ],
+      "aliases": [
+        "alert",
+        "notification",
+        "alerts",
+        "notifications"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "BoardroomIcon",
+      "id": "boardroom",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Meeting table with seats, for a boardroom or meeting room",
+      "keywords": [
+        "boardroom",
+        "meeting room",
+        "conference room",
+        "table",
+        "board",
+        "room",
+        "seats"
+      ],
+      "aliases": [
+        "meeting-room",
+        "conference-room",
+        "board-room"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "BriefcaseIcon",
+      "id": "briefcase",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Briefcase, for work, jobs or business",
+      "keywords": [
+        "briefcase",
+        "work",
+        "business",
+        "job",
+        "case",
+        "portfolio",
+        "career"
+      ],
+      "aliases": [
+        "case",
+        "work",
+        "business",
+        "suitcase"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CalendarDotIcon",
+      "id": "calendar-dot",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Calendar page with a marked slot, for a booked appointment",
+      "keywords": [
+        "appointment",
+        "booked",
+        "slot",
+        "calendar",
+        "scheduled",
+        "booking"
+      ],
+      "aliases": [
+        "booking",
+        "booked-slot",
+        "appointment"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CalendarIcon",
+      "id": "calendar",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Calendar page showing a month of days",
+      "keywords": [
+        "calendar",
+        "date",
+        "month",
+        "schedule",
+        "day",
+        "diary",
+        "planner"
+      ],
+      "aliases": [
+        "date",
+        "schedule",
+        "planner",
+        "diary",
+        "calendar-blank"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CalendarPlusIcon",
+      "id": "calendar-plus",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Calendar page with a plus, to book a new appointment",
+      "keywords": [
+        "appointment",
+        "new",
+        "add",
+        "book",
+        "create",
+        "calendar",
+        "schedule"
+      ],
+      "aliases": [
+        "new-appointment",
+        "book-appointment",
+        "add-appointment",
+        "appointment-new"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CalendarStarIcon",
+      "id": "calendar-star",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Calendar page with a star, for a one-off event",
+      "keywords": [
+        "event",
+        "occasion",
+        "special",
+        "calendar",
+        "date",
+        "highlight",
+        "happening"
+      ],
+      "aliases": [
+        "special-event",
+        "occasion",
+        "event"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CaretDownIcon",
+      "id": "caret-down",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Chevron pointing down, for expanding or opening a dropdown",
+      "keywords": [
+        "chevron",
+        "down",
+        "caret",
+        "expand",
+        "dropdown",
+        "disclosure",
+        "open"
+      ],
+      "aliases": [
+        "angle-down",
+        "arrow-down-small",
+        "chevron-down"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CaretLeftIcon",
+      "id": "caret-left",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Chevron pointing left, for going back or previous",
+      "keywords": [
+        "chevron",
+        "left",
+        "caret",
+        "back",
+        "previous",
+        "collapse"
+      ],
+      "aliases": [
+        "angle-left",
+        "chevron-left"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CaretRightIcon",
+      "id": "caret-right",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Chevron pointing right, for going forward, next or drilling in",
+      "keywords": [
+        "chevron",
+        "right",
+        "caret",
+        "forward",
+        "next",
+        "drill in",
+        "disclosure"
+      ],
+      "aliases": [
+        "angle-right",
+        "chevron-right"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CaretUpIcon",
+      "id": "caret-up",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Chevron pointing up, for collapsing or closing a dropdown",
+      "keywords": [
+        "chevron",
+        "up",
+        "caret",
+        "collapse",
+        "close",
+        "disclosure"
+      ],
+      "aliases": [
+        "angle-up",
+        "chevron-up"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ChatCloseIcon",
+      "id": "chat-close",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Speech bubble with a cross, to close or end a chat",
+      "keywords": [
+        "chat",
+        "close",
+        "end",
+        "cross",
+        "dismiss",
+        "conversation"
+      ],
+      "aliases": [
+        "close-chat",
+        "end-chat",
+        "chat-x",
+        "chat-circle-x"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ChatHistoryIcon",
+      "id": "chat-history",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Speech bubble with a clock, for past chats",
+      "keywords": [
+        "chat",
+        "history",
+        "clock",
+        "past",
+        "previous",
+        "conversations",
+        "recent"
+      ],
+      "aliases": [
+        "chat-clock",
+        "conversation-history",
+        "past-chats",
+        "chat-circle-clock"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ChatIcon",
+      "id": "chat",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Round speech bubble with three dots, for chat",
+      "keywords": [
+        "chat",
+        "message",
+        "speech bubble",
+        "conversation",
+        "dots",
+        "talk"
+      ],
+      "aliases": [
+        "chat-circle-dots",
+        "chat-dots",
+        "message",
+        "speech-bubble",
+        "chat-circle"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ChatNewIcon",
+      "id": "chat-new",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Speech bubble with a plus, to start a new chat",
+      "keywords": [
+        "chat",
+        "new",
+        "add",
+        "plus",
+        "start",
+        "conversation",
+        "create"
+      ],
+      "aliases": [
+        "new-chat",
+        "start-chat",
+        "add-chat",
+        "chat-circle-plus"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ChatTextIcon",
+      "id": "chat-text",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Round speech bubble with lines of text, for a comment",
+      "keywords": [
+        "comment",
+        "note",
+        "feedback",
+        "message",
+        "text",
+        "annotation",
+        "remark"
+      ],
+      "aliases": [
+        "chat-circle-text",
+        "message-text",
+        "feedback",
+        "annotation",
+        "comment"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ClockIcon",
+      "id": "clock",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Clock face showing the time",
+      "keywords": [
+        "clock",
+        "time",
+        "hours",
+        "minutes",
+        "watch",
+        "duration",
+        "schedule"
+      ],
+      "aliases": [
+        "time",
+        "watch",
+        "timer-clock"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CloudIcon",
+      "id": "cloud",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Cloud outline, for cloud storage or online services",
+      "keywords": [
+        "cloud",
+        "storage",
+        "online",
+        "hosting",
+        "sync",
+        "weather"
+      ],
+      "aliases": [
+        "cloud-storage",
+        "online-storage"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CoffeeIcon",
+      "id": "coffee",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Cup of coffee, for a break in the schedule",
+      "keywords": [
+        "coffee",
+        "break",
+        "cup",
+        "rest",
+        "pause",
+        "tea",
+        "drink"
+      ],
+      "aliases": [
+        "break",
+        "tea-break",
+        "coffee-cup",
+        "coffee-break"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CopyIcon",
+      "id": "copy",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two stacked documents with text lines, to copy",
+      "keywords": [
+        "copy",
+        "documents",
+        "duplicate",
+        "stack",
+        "files",
+        "clipboard"
+      ],
+      "aliases": [
+        "files",
+        "documents",
+        "copy-document",
+        "file-copy"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DashboardIcon",
+      "id": "dashboard",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Dashboard overview with a mix of panels",
+      "keywords": [
+        "dashboard",
+        "overview",
+        "panels",
+        "widgets",
+        "summary",
+        "home screen"
+      ],
+      "aliases": [
+        "overview",
+        "panels",
+        "widgets"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DeadlineIcon",
+      "id": "deadline",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Calendar page with an exclamation mark, for a due date or deadline",
+      "keywords": [
+        "deadline",
+        "due",
+        "due date",
+        "cut-off",
+        "overdue",
+        "urgent",
+        "calendar"
+      ],
+      "aliases": [
+        "due-date",
+        "cut-off",
+        "overdue",
+        "calendar-warning"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DeviceMobileIcon",
+      "id": "device-mobile",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Smartphone, for mobile or phone",
+      "keywords": [
+        "phone",
+        "smartphone",
+        "mobile",
+        "device",
+        "handset",
+        "cell"
+      ],
+      "aliases": [
+        "smartphone",
+        "mobile",
+        "cell-phone",
+        "phone"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DotsThreeHorizontalIcon",
+      "id": "dots-three-horizontal",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Three dots in a row, for a more-actions menu",
+      "keywords": [
+        "ellipsis",
+        "more",
+        "dots",
+        "overflow",
+        "actions",
+        "menu",
+        "horizontal"
+      ],
+      "aliases": [
+        "more",
+        "more-horizontal",
+        "dots-three",
+        "kebab-horizontal",
+        "meatballs",
+        "ellipsis-horizontal"
+      ],
+      "replaces": [
+        "DotsThreeIcon"
+      ]
+    },
+    {
+      "name": "DotsThreeVerticalIcon",
+      "id": "dots-three-vertical",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Three dots in a column, for a more-actions menu",
+      "keywords": [
+        "ellipsis",
+        "more",
+        "dots",
+        "overflow",
+        "actions",
+        "menu",
+        "vertical"
+      ],
+      "aliases": [
+        "more-vertical",
+        "kebab",
+        "ellipsis-vertical"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DuplicateIcon",
+      "id": "duplicate",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two overlapping rounded squares, to duplicate or clone",
+      "keywords": [
+        "duplicate",
+        "clone",
+        "copy",
+        "double",
+        "overlap",
+        "layers"
+      ],
+      "aliases": [
+        "copy-simple",
+        "clone",
+        "copy-shapes",
+        "overlap"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "EnvelopeIcon",
+      "id": "envelope",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Envelope, for mail or email",
+      "keywords": [
+        "mail",
+        "email",
+        "envelope",
+        "message",
+        "letter",
+        "post"
+      ],
+      "aliases": [
+        "email",
+        "letter",
+        "message",
+        "mail"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ExportIcon",
+      "id": "export",
+      "category": "Sharing",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Tray with an upward arrow, to export or send data out",
+      "keywords": [
+        "export",
+        "upload",
+        "send out",
+        "output",
+        "share out",
+        "tray"
+      ],
+      "aliases": [
+        "upload",
+        "upload-simple",
+        "send-out",
+        "tray-arrow-up"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FloppyDiskIcon",
+      "id": "floppy-disk",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Floppy disk, to save",
+      "keywords": [
+        "save",
+        "floppy",
+        "disk",
+        "store",
+        "keep",
+        "persist",
+        "write"
+      ],
+      "aliases": [
+        "floppy-disk-back",
+        "save-disk",
+        "store",
+        "save"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FullscreenIcon",
+      "id": "fullscreen",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Corner brackets pointing outwards, to enter full screen",
+      "keywords": [
+        "fullscreen",
+        "expand",
+        "maximise",
+        "enlarge",
+        "full screen"
+      ],
+      "aliases": [
+        "maximise",
+        "maximize",
+        "expand-screen",
+        "enter-fullscreen"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "GlobeIcon",
+      "id": "globe",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Globe with meridians, for the web or internet",
+      "keywords": [
+        "web",
+        "globe",
+        "internet",
+        "world",
+        "website",
+        "language",
+        "online"
+      ],
+      "aliases": [
+        "internet",
+        "world",
+        "website",
+        "browser",
+        "web"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "GridIcon",
+      "id": "grid",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Grid of equal squares",
+      "keywords": [
+        "grid",
+        "squares",
+        "tiles",
+        "gallery",
+        "layout",
+        "thumbnails",
+        "view"
+      ],
+      "aliases": [
+        "grid-view",
+        "squares-four",
+        "tile-view",
+        "gallery-view"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "HolidayIcon",
+      "id": "holiday",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Suitcase, for holiday, travel or time off",
+      "keywords": [
+        "holiday",
+        "vacation",
+        "leave",
+        "time off",
+        "travel",
+        "suitcase",
+        "luggage",
+        "annual leave",
+        "away"
+      ],
+      "aliases": [
+        "vacation",
+        "time-off",
+        "leave",
+        "annual-leave",
+        "out-of-office",
+        "luggage"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "HouseIcon",
+      "id": "house",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "House, for the home or start page",
+      "keywords": [
+        "home",
+        "house",
+        "start",
+        "main",
+        "landing",
+        "dashboard"
+      ],
+      "aliases": [
+        "home-page",
+        "go-home",
+        "home"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ImportIcon",
+      "id": "import",
+      "category": "Sharing",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Tray with a downward arrow, to import or bring data in",
+      "keywords": [
+        "import",
+        "download",
+        "bring in",
+        "input",
+        "receive",
+        "tray"
+      ],
+      "aliases": [
+        "download",
+        "download-simple",
+        "bring-in",
+        "tray-arrow-down"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "LayoutIcon",
+      "id": "layout",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Page layout split into regions",
+      "keywords": [
+        "layout",
+        "page",
+        "template",
+        "regions",
+        "panels",
+        "structure",
+        "split"
+      ],
+      "aliases": [
+        "page-layout",
+        "template",
+        "panels"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "LinkBreakIcon",
+      "id": "link-break",
+      "category": "Sharing",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Broken chain link, to remove or break a link",
+      "keywords": [
+        "unlink",
+        "break link",
+        "detach",
+        "disconnect",
+        "remove link",
+        "broken"
+      ],
+      "aliases": [
+        "link-simple-break",
+        "broken-link",
+        "detach",
+        "disconnect",
+        "unlink"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "LinkIcon",
+      "id": "link",
+      "category": "Sharing",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two chain links joined, for a link or URL",
+      "keywords": [
+        "link",
+        "chain",
+        "url",
+        "hyperlink",
+        "connect",
+        "attach"
+      ],
+      "aliases": [
+        "link-simple",
+        "chain",
+        "hyperlink",
+        "url"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ListIcon",
+      "id": "list",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Bulleted list of rows",
+      "keywords": [
+        "list",
+        "rows",
+        "items",
+        "bullets",
+        "list view",
+        "table"
+      ],
+      "aliases": [
+        "list-view",
+        "list-bullets"
+      ],
+      "replaces": []
+    },
+    {
       "name": "MagnifyingGlassMinusIcon",
       "id": "magnifying-glass-minus",
       "category": "Layout",
@@ -167,6 +1540,535 @@
       "replaces": []
     },
     {
+      "name": "MeetingIcon",
+      "id": "meeting",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two speech bubbles, for a meeting or conversation",
+      "keywords": [
+        "meeting",
+        "conversation",
+        "discussion",
+        "chat",
+        "call",
+        "huddle",
+        "speech"
+      ],
+      "aliases": [
+        "conversation",
+        "discussion",
+        "team-meeting",
+        "chat-bubbles",
+        "huddle"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MegaphoneIcon",
+      "id": "megaphone",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Megaphone, for announcements and broadcasts",
+      "keywords": [
+        "announcement",
+        "megaphone",
+        "broadcast",
+        "notice",
+        "campaign",
+        "speaker",
+        "news"
+      ],
+      "aliases": [
+        "broadcast",
+        "campaign",
+        "notice",
+        "speaker",
+        "announcement"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MenuIcon",
+      "id": "menu",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Three horizontal lines, the hamburger menu",
+      "keywords": [
+        "menu",
+        "hamburger",
+        "navigation",
+        "drawer",
+        "nav",
+        "options"
+      ],
+      "aliases": [
+        "hamburger",
+        "hamburger-menu",
+        "nav-menu",
+        "bars"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MergeIcon",
+      "id": "merge",
+      "category": "Sharing",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Three nodes with lines joining into one, for merging branches or records",
+      "keywords": [
+        "merge",
+        "combine",
+        "join",
+        "branch",
+        "git",
+        "consolidate"
+      ],
+      "aliases": [
+        "git-merge",
+        "combine",
+        "join",
+        "consolidate"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MicrophoneIcon",
+      "id": "microphone",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Microphone, for audio input or voice",
+      "keywords": [
+        "microphone",
+        "mic",
+        "audio",
+        "voice",
+        "record",
+        "dictate",
+        "speak"
+      ],
+      "aliases": [
+        "mic",
+        "voice",
+        "record-audio"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MinimiseIcon",
+      "id": "minimise",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Horizontal line to minimise a window or panel",
+      "keywords": [
+        "minimise",
+        "minimize",
+        "collapse",
+        "shrink",
+        "reduce",
+        "hide"
+      ],
+      "aliases": [
+        "minimize",
+        "collapse-window",
+        "window-minimise"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MinusCircleIcon",
+      "id": "minus-circle",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Minus sign inside a circle, to remove or subtract",
+      "keywords": [
+        "subtract",
+        "minus",
+        "remove",
+        "decrease",
+        "circle",
+        "delete"
+      ],
+      "aliases": [
+        "remove-circle",
+        "delete-circle",
+        "subtract-circle"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MinusIcon",
+      "id": "minus",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Minus sign, to subtract or remove",
+      "keywords": [
+        "subtract",
+        "minus",
+        "remove",
+        "decrease",
+        "less",
+        "reduce"
+      ],
+      "aliases": [
+        "remove",
+        "less",
+        "decrease",
+        "subtract"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MinusSquareIcon",
+      "id": "minus-square",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Minus sign inside a rounded square, to remove or subtract",
+      "keywords": [
+        "subtract",
+        "minus",
+        "remove",
+        "decrease",
+        "square",
+        "collapse"
+      ],
+      "aliases": [
+        "remove-square",
+        "collapse-square",
+        "subtract-square"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "NewspaperIcon",
+      "id": "newspaper",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Newspaper, for news and articles",
+      "keywords": [
+        "news",
+        "newspaper",
+        "article",
+        "press",
+        "headlines",
+        "feed",
+        "updates"
+      ],
+      "aliases": [
+        "article",
+        "press",
+        "headlines",
+        "news"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "NotePencilIcon",
+      "id": "note-pencil",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Square with a pencil, to compose a new message or conversation",
+      "keywords": [
+        "compose",
+        "new",
+        "write",
+        "message",
+        "edit",
+        "draft",
+        "conversation",
+        "pencil"
+      ],
+      "aliases": [
+        "compose",
+        "new-message",
+        "pencil-square",
+        "write-message",
+        "conversation-new"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PaperPlaneIcon",
+      "id": "paper-plane",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Paper plane pointing right, for sent or send",
+      "keywords": [
+        "sent",
+        "send",
+        "paper plane",
+        "delivered",
+        "submit",
+        "dispatch"
+      ],
+      "aliases": [
+        "send",
+        "paper-plane-tilt",
+        "delivered",
+        "sent"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PasteIcon",
+      "id": "paste",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Clipboard with a document, to paste",
+      "keywords": [
+        "paste",
+        "clipboard",
+        "insert",
+        "attach",
+        "document"
+      ],
+      "aliases": [
+        "clipboard",
+        "clipboard-text",
+        "insert-clipboard"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PencilIcon",
+      "id": "pencil",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Pencil, to edit or write",
+      "keywords": [
+        "edit",
+        "pencil",
+        "write",
+        "modify",
+        "change",
+        "draw",
+        "rename"
+      ],
+      "aliases": [
+        "pencil-simple",
+        "write",
+        "modify",
+        "rename",
+        "edit"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PlusCircleIcon",
+      "id": "plus-circle",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Plus sign inside a circle, to add or create",
+      "keywords": [
+        "add",
+        "plus",
+        "create",
+        "new",
+        "circle",
+        "insert"
+      ],
+      "aliases": [
+        "new-circle",
+        "create-circle",
+        "add-round",
+        "add-circle"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PlusIcon",
+      "id": "plus",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Plus sign, to add or create",
+      "keywords": [
+        "add",
+        "plus",
+        "create",
+        "new",
+        "insert",
+        "increase"
+      ],
+      "aliases": [
+        "new",
+        "create",
+        "insert",
+        "add"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PlusSquareIcon",
+      "id": "plus-square",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Plus sign inside a rounded square, to add or create",
+      "keywords": [
+        "add",
+        "plus",
+        "create",
+        "new",
+        "square",
+        "insert"
+      ],
+      "aliases": [
+        "new-square",
+        "create-square",
+        "add-box",
+        "add-square"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "RepeatIcon",
+      "id": "repeat",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Looping arrows, for something that repeats",
+      "keywords": [
+        "recurring",
+        "repeat",
+        "loop",
+        "cycle",
+        "series",
+        "regular",
+        "refresh"
+      ],
+      "aliases": [
+        "recurrence",
+        "series",
+        "loop",
+        "repeating",
+        "recurring"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "RestoreDownIcon",
+      "id": "restore-down",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Restore a maximised window or panel to its previous size",
+      "keywords": [
+        "restore",
+        "restore down",
+        "unmaximise",
+        "windowed",
+        "exit fullscreen",
+        "shrink"
+      ],
+      "aliases": [
+        "exit-fullscreen",
+        "unmaximise",
+        "unmaximize",
+        "window-restore"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "RestoreIcon",
+      "id": "restore",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Waste bin with an upward arrow, to restore a deleted item",
+      "keywords": [
+        "restore",
+        "recover",
+        "undelete",
+        "bin",
+        "trash",
+        "undo",
+        "bring back"
+      ],
+      "aliases": [
+        "recover",
+        "undelete",
+        "restore-from-bin",
+        "trash-restore",
+        "undo-delete"
+      ],
+      "replaces": []
+    },
+    {
       "name": "RotateLeftIcon",
       "id": "rotate-left",
       "category": "Layout",
@@ -192,9 +2094,7 @@
         "turn-left",
         "arrow-counter-clockwise"
       ],
-      "replaces": [
-        "ArrowCounterClockwiseIcon"
-      ]
+      "replaces": []
     },
     {
       "name": "RotateRightIcon",
@@ -220,9 +2120,358 @@
         "turn-right",
         "arrow-clockwise"
       ],
-      "replaces": [
-        "ArrowClockwiseIcon"
-      ]
+      "replaces": []
+    },
+    {
+      "name": "ScissorsIcon",
+      "id": "scissors",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Scissors, to cut",
+      "keywords": [
+        "cut",
+        "scissors",
+        "trim",
+        "clip",
+        "snip",
+        "remove"
+      ],
+      "aliases": [
+        "trim",
+        "snip",
+        "cut"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ShareIcon",
+      "id": "share",
+      "category": "Sharing",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Three connected nodes, for sharing with others",
+      "keywords": [
+        "share",
+        "network",
+        "nodes",
+        "send",
+        "distribute",
+        "collaborate",
+        "connect"
+      ],
+      "aliases": [
+        "share-network",
+        "network",
+        "nodes",
+        "distribute"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SidebarLeftIcon",
+      "id": "sidebar-left",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Layout with a sidebar on the left",
+      "keywords": [
+        "sidebar",
+        "left",
+        "panel",
+        "navigation",
+        "rail",
+        "drawer",
+        "toggle"
+      ],
+      "aliases": [
+        "left-sidebar",
+        "sidebar",
+        "panel-left",
+        "toggle-sidebar"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SidebarRightIcon",
+      "id": "sidebar-right",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Layout with a sidebar on the right",
+      "keywords": [
+        "sidebar",
+        "right",
+        "panel",
+        "details",
+        "inspector",
+        "drawer",
+        "toggle"
+      ],
+      "aliases": [
+        "right-sidebar",
+        "panel-right",
+        "details-panel",
+        "inspector"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SignOutIcon",
+      "id": "sign-out",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Arrow leaving a door, to sign out of an account",
+      "keywords": [
+        "sign out",
+        "log out",
+        "logout",
+        "exit",
+        "leave",
+        "session"
+      ],
+      "aliases": [
+        "log-out",
+        "logout",
+        "sign-off",
+        "exit"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SparkleIcon",
+      "id": "sparkle",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Four-point sparkle with a smaller sparkle, for AI and generated content",
+      "keywords": [
+        "ai",
+        "artificial intelligence",
+        "sparkle",
+        "magic",
+        "assistant",
+        "generate",
+        "copilot"
+      ],
+      "aliases": [
+        "sparkles",
+        "magic",
+        "artificial-intelligence",
+        "assistant",
+        "ai-sparkle",
+        "ai"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "StorefrontIcon",
+      "id": "storefront",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Storefront awning for the marketplace",
+      "keywords": [
+        "marketplace",
+        "store",
+        "shop",
+        "storefront",
+        "apps",
+        "extensions"
+      ],
+      "aliases": [
+        "store",
+        "shop",
+        "app-store",
+        "marketplace"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SwapIcon",
+      "id": "swap",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two arrows pointing in opposite directions, to swap or switch two things",
+      "keywords": [
+        "swap",
+        "switch",
+        "exchange",
+        "reverse",
+        "toggle",
+        "transfer"
+      ],
+      "aliases": [
+        "exchange",
+        "switch",
+        "arrows-left-right",
+        "reverse",
+        "toggle-direction"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TimerIcon",
+      "id": "timer",
+      "category": "Calendar & scheduling",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Stopwatch for timing something",
+      "keywords": [
+        "stopwatch",
+        "timer",
+        "timing",
+        "countdown",
+        "elapsed",
+        "duration",
+        "lap"
+      ],
+      "aliases": [
+        "countdown",
+        "chronometer",
+        "time-tracking",
+        "stopwatch"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TrashIcon",
+      "id": "trash",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Waste bin, to delete or discard",
+      "keywords": [
+        "bin",
+        "trash",
+        "delete",
+        "remove",
+        "discard",
+        "waste",
+        "rubbish",
+        "garbage"
+      ],
+      "aliases": [
+        "trash-simple",
+        "delete",
+        "remove",
+        "rubbish",
+        "garbage",
+        "bin"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TrayArrowDownIcon",
+      "id": "tray-arrow-down",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Tray with a downward arrow, for received items",
+      "keywords": [
+        "inbox",
+        "received",
+        "incoming",
+        "tray",
+        "download",
+        "messages"
+      ],
+      "aliases": [
+        "incoming",
+        "received",
+        "tray",
+        "inbox"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TrayArrowUpIcon",
+      "id": "tray-arrow-up",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Tray with an upward arrow, for outgoing items",
+      "keywords": [
+        "outbox",
+        "outgoing",
+        "sent items",
+        "tray",
+        "upload",
+        "queue"
+      ],
+      "aliases": [
+        "outgoing",
+        "sent-items",
+        "tray",
+        "outbox"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "VideoCameraIcon",
+      "id": "video-camera",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Video camera, for video calls",
+      "keywords": [
+        "video",
+        "call",
+        "camera",
+        "video call",
+        "meeting",
+        "webcam",
+        "conference"
+      ],
+      "aliases": [
+        "video",
+        "camera",
+        "webcam",
+        "video-conference",
+        "video-call"
+      ],
+      "replaces": []
     }
   ]
 }

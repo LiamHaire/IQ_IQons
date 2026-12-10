@@ -1,0 +1,17 @@
+{
+  "description": "Microphone, for audio input or voice",
+  "keywords": [
+    "microphone",
+    "mic",
+    "audio",
+    "voice",
+    "record",
+    "dictate",
+    "speak"
+  ],
+  "aliases": [
+    "mic",
+    "voice",
+    "record-audio"
+  ]
+}

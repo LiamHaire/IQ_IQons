@@ -1,0 +1,19 @@
+{
+  "description": "Pencil, to edit or write",
+  "keywords": [
+    "edit",
+    "pencil",
+    "write",
+    "modify",
+    "change",
+    "draw",
+    "rename"
+  ],
+  "aliases": [
+    "pencil-simple",
+    "write",
+    "modify",
+    "rename",
+    "edit"
+  ]
+}

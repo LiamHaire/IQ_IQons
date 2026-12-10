@@ -1,0 +1,17 @@
+{
+  "description": "Three dots in a column, for a more-actions menu",
+  "keywords": [
+    "ellipsis",
+    "more",
+    "dots",
+    "overflow",
+    "actions",
+    "menu",
+    "vertical"
+  ],
+  "aliases": [
+    "more-vertical",
+    "kebab",
+    "ellipsis-vertical"
+  ]
+}

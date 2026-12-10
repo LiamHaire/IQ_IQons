@@ -1,0 +1,17 @@
+{
+  "description": "Tray with an upward arrow, for outgoing items",
+  "keywords": [
+    "outbox",
+    "outgoing",
+    "sent items",
+    "tray",
+    "upload",
+    "queue"
+  ],
+  "aliases": [
+    "outgoing",
+    "sent-items",
+    "tray",
+    "outbox"
+  ]
+}

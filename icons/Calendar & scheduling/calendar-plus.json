@@ -1,0 +1,18 @@
+{
+  "description": "Calendar page with a plus, to book a new appointment",
+  "keywords": [
+    "appointment",
+    "new",
+    "add",
+    "book",
+    "create",
+    "calendar",
+    "schedule"
+  ],
+  "aliases": [
+    "new-appointment",
+    "book-appointment",
+    "add-appointment",
+    "appointment-new"
+  ]
+}

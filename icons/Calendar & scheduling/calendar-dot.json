@@ -1,0 +1,16 @@
+{
+  "description": "Calendar page with a marked slot, for a booked appointment",
+  "keywords": [
+    "appointment",
+    "booked",
+    "slot",
+    "calendar",
+    "scheduled",
+    "booking"
+  ],
+  "aliases": [
+    "booking",
+    "booked-slot",
+    "appointment"
+  ]
+}

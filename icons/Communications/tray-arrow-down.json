@@ -1,0 +1,17 @@
+{
+  "description": "Tray with a downward arrow, for received items",
+  "keywords": [
+    "inbox",
+    "received",
+    "incoming",
+    "tray",
+    "download",
+    "messages"
+  ],
+  "aliases": [
+    "incoming",
+    "received",
+    "tray",
+    "inbox"
+  ]
+}

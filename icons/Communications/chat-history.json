@@ -1,0 +1,18 @@
+{
+  "description": "Speech bubble with a clock, for past chats",
+  "keywords": [
+    "chat",
+    "history",
+    "clock",
+    "past",
+    "previous",
+    "conversations",
+    "recent"
+  ],
+  "aliases": [
+    "chat-clock",
+    "conversation-history",
+    "past-chats",
+    "chat-circle-clock"
+  ]
+}

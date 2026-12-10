@@ -1,0 +1,17 @@
+{
+  "description": "Three nodes with lines joining into one, for merging branches or records",
+  "keywords": [
+    "merge",
+    "combine",
+    "join",
+    "branch",
+    "git",
+    "consolidate"
+  ],
+  "aliases": [
+    "git-merge",
+    "combine",
+    "join",
+    "consolidate"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Grid of equal squares",
+  "keywords": [
+    "grid",
+    "squares",
+    "tiles",
+    "gallery",
+    "layout",
+    "thumbnails",
+    "view"
+  ],
+  "aliases": [
+    "grid-view",
+    "squares-four",
+    "tile-view",
+    "gallery-view"
+  ]
+}

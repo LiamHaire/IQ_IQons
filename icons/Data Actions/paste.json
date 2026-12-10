@@ -1,0 +1,15 @@
+{
+  "description": "Clipboard with a document, to paste",
+  "keywords": [
+    "paste",
+    "clipboard",
+    "insert",
+    "attach",
+    "document"
+  ],
+  "aliases": [
+    "clipboard",
+    "clipboard-text",
+    "insert-clipboard"
+  ]
+}

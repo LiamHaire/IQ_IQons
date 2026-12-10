@@ -1,0 +1,17 @@
+{
+  "description": "Tray with an upward arrow, to export or send data out",
+  "keywords": [
+    "export",
+    "upload",
+    "send out",
+    "output",
+    "share out",
+    "tray"
+  ],
+  "aliases": [
+    "upload",
+    "upload-simple",
+    "send-out",
+    "tray-arrow-up"
+  ]
+}
