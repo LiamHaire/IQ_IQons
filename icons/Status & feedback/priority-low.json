@@ -1,10 +1,18 @@
 {
-  "description": "",
+  "description": "Circle with a downward chevron, for marking an item as low priority",
   "keywords": [
     "priority",
-    "low"
+    "low",
+    "minor",
+    "lowest",
+    "not urgent",
+    "deprioritise",
+    "downgrade"
   ],
   "aliases": [
-    "caret-circle-down"
+    "caret-circle-down",
+    "low-priority",
+    "minor-priority",
+    "chevron-down-circle"
   ]
 }

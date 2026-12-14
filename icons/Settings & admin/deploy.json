@@ -1,9 +1,18 @@
 {
-  "description": "",
+  "description": "Rocket lifting off, for deploying, releasing or launching a build or change to a live environment",
   "keywords": [
-    "deploy"
+    "deploy",
+    "release",
+    "launch",
+    "publish",
+    "rocket",
+    "go live",
+    "ship"
   ],
   "aliases": [
-    "rocket"
+    "rocket",
+    "launch-rocket",
+    "release-build",
+    "go-live"
   ]
 }

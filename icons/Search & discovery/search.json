@@ -1,9 +1,18 @@
 {
-  "description": "",
+  "description": "Magnifying glass, for searching or opening a search field",
   "keywords": [
-    "search"
+    "search",
+    "magnifying glass",
+    "find",
+    "look up",
+    "query",
+    "magnifier",
+    "explore",
+    "lookup"
   ],
   "aliases": [
-    "magnifying-glass"
+    "magnifying-glass",
+    "search-icon",
+    "search-glass"
   ]
 }

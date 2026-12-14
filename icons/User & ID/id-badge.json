@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Identification badge, for a staff pass, proof of identity or credentials",
   "keywords": [
     "id",
-    "badge"
+    "badge",
+    "identification",
+    "staff pass",
+    "credentials",
+    "identity",
+    "name tag",
+    "lanyard"
   ],
   "aliases": [
-    "identification-card"
+    "identification-card",
+    "staff-badge",
+    "name-badge",
+    "id-card"
   ]
 }

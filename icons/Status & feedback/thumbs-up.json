@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Hand with thumb pointing up, for liking, approving or giving positive feedback",
   "keywords": [
     "thumbs",
-    "up"
+    "up",
+    "like",
+    "approve",
+    "positive",
+    "agree",
+    "helpful",
+    "good"
   ],
-  "aliases": []
+  "aliases": [
+    "like",
+    "thumb-up",
+    "thumbs-up-hand",
+    "approve-hand"
+  ]
 }

@@ -1,10 +1,17 @@
 {
-  "description": "",
+  "description": "Circle with a single upward chevron, for marking an item as medium or normal priority",
   "keywords": [
     "priority",
-    "medium"
+    "medium",
+    "normal",
+    "moderate",
+    "standard",
+    "average"
   ],
   "aliases": [
-    "caret-circle-up"
+    "caret-circle-up",
+    "medium-priority",
+    "normal-priority",
+    "chevron-up-circle"
   ]
 }

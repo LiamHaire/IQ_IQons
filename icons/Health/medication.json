@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Capsule, for medication, prescriptions and medicines in general",
   "keywords": [
-    "medication"
+    "medication",
+    "medicine",
+    "capsule",
+    "pill",
+    "drug",
+    "prescription",
+    "tablet",
+    "pharmacy"
   ],
-  "aliases": []
+  "aliases": [
+    "capsule",
+    "pill",
+    "medicine",
+    "drug"
+  ]
 }

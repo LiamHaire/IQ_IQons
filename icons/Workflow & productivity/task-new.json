@@ -1,11 +1,18 @@
 {
-  "description": "",
+  "description": "Clipboard with a plus, for creating or adding a new task",
   "keywords": [
     "task",
-    "new"
+    "new",
+    "add task",
+    "create task",
+    "new to-do",
+    "assign",
+    "clipboard",
+    "plus"
   ],
   "aliases": [
-    "clipboard-text",
-    "clipboard"
+    "add-task",
+    "new-task",
+    "clipboard-plus"
   ]
 }

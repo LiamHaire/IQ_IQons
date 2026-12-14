@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Price-style tag with a hole, for labelling or categorising items",
   "keywords": [
-    "tag"
+    "tag",
+    "label",
+    "category",
+    "price tag",
+    "keyword",
+    "badge",
+    "categorise",
+    "metadata"
   ],
-  "aliases": []
+  "aliases": [
+    "label",
+    "price-tag",
+    "category-tag"
+  ]
 }

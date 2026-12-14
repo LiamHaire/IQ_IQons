@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Closed folder, for a directory that groups files and documents",
   "keywords": [
-    "folder"
+    "folder",
+    "directory",
+    "files",
+    "group",
+    "organise",
+    "collection",
+    "browse"
   ],
-  "aliases": []
+  "aliases": [
+    "directory",
+    "file-folder",
+    "folder-closed"
+  ]
 }

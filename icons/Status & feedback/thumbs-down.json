@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Hand with thumb pointing down, for disliking, disapproving or giving negative feedback",
   "keywords": [
     "thumbs",
-    "down"
+    "down",
+    "dislike",
+    "disapprove",
+    "negative",
+    "reject",
+    "unhelpful",
+    "bad"
   ],
-  "aliases": []
+  "aliases": [
+    "dislike",
+    "thumb-down",
+    "thumbs-down-hand",
+    "disapprove-hand"
+  ]
 }

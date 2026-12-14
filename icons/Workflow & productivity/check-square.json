@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Tick inside a square, for a ticked checkbox or a completed item",
   "keywords": [
     "check",
-    "square"
+    "square",
+    "checkbox",
+    "ticked",
+    "tick box",
+    "done",
+    "selected",
+    "completed"
   ],
-  "aliases": []
+  "aliases": [
+    "tick-square",
+    "checkbox-checked",
+    "checked-box",
+    "square-check"
+  ]
 }

@@ -1,11 +1,17 @@
 {
-  "description": "",
+  "description": "Folder with a plus sign, for creating or adding a new folder",
   "keywords": [
     "folder",
-    "new"
+    "new",
+    "add folder",
+    "create folder",
+    "directory",
+    "plus",
+    "new directory"
   ],
   "aliases": [
     "folder-plus",
-    "folder-simple-plus"
+    "folder-simple-plus",
+    "new-folder"
   ]
 }

@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Clipboard-style card with a heartbeat trace, for a diagnosis or clinical findings",
   "keywords": [
-    "diagnosis"
+    "diagnosis",
+    "heartbeat",
+    "ecg",
+    "pulse",
+    "condition",
+    "clinical findings",
+    "vitals",
+    "health check"
   ],
-  "aliases": []
+  "aliases": [
+    "heartbeat-card",
+    "clinical-findings",
+    "diagnostic"
+  ]
 }

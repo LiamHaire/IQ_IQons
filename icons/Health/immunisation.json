@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Syringe, for vaccinations, immunisation records and injections",
   "keywords": [
-    "immunisation"
+    "immunisation",
+    "vaccine",
+    "vaccination",
+    "injection",
+    "jab",
+    "syringe",
+    "immunization"
   ],
-  "aliases": []
+  "aliases": [
+    "vaccination",
+    "vaccine",
+    "jab",
+    "injection"
+  ]
 }

@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Folded paper map, for maps, locations or directions",
   "keywords": [
-    "map"
+    "map",
+    "folded map",
+    "location",
+    "directions",
+    "navigate",
+    "area",
+    "geography",
+    "atlas"
   ],
   "aliases": [
-    "map"
+    "folded-map",
+    "paper-map",
+    "map-fold",
+    "location-map"
   ]
 }

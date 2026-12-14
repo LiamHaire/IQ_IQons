@@ -1,9 +1,17 @@
 {
-  "description": "",
+  "description": "Paperclip, for attaching a file or document to a record or message",
   "keywords": [
-    "attach"
+    "attach",
+    "attachment",
+    "paperclip",
+    "clip",
+    "add file",
+    "link file",
+    "enclose"
   ],
   "aliases": [
-    "paperclip"
+    "paperclip",
+    "attach-file",
+    "attachment-clip"
   ]
 }

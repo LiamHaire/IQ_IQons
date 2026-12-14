@@ -1,10 +1,17 @@
 {
-  "description": "",
+  "description": "Grid of rows and columns, for tabular data views, spreadsheets and lists of records",
   "keywords": [
     "data",
-    "table"
+    "table",
+    "grid",
+    "rows",
+    "columns",
+    "spreadsheet",
+    "records"
   ],
   "aliases": [
-    "data-table"
+    "data-table",
+    "data-grid",
+    "spreadsheet-grid"
   ]
 }

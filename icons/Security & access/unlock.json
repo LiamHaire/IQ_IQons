@@ -1,11 +1,19 @@
 {
-  "description": "",
+  "description": "Open padlock, for unlocked, accessible or editable items",
   "keywords": [
-    "unlock"
+    "unlock",
+    "unlocked",
+    "open padlock",
+    "access",
+    "unsecured",
+    "release",
+    "open",
+    "permit"
   ],
   "aliases": [
     "lock-open",
     "lock-simple-open",
-    "lock-key-open"
+    "lock-key-open",
+    "padlock-open"
   ]
 }

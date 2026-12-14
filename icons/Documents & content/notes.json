@@ -1,9 +1,17 @@
 {
-  "description": "",
+  "description": "Note page with lines of writing, for jotted notes, comments or free-text records",
   "keywords": [
-    "notes"
+    "notes",
+    "note",
+    "memo",
+    "jotter",
+    "comment",
+    "write",
+    "text"
   ],
   "aliases": [
-    "note"
+    "note",
+    "memo-pad",
+    "notepad"
   ]
 }

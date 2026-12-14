@@ -1,5 +1,5 @@
 {
-  "count": 234,
+  "count": 244,
   "weights": [
     "thin",
     "light",
@@ -18,11 +18,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "ACBS lettering, marking items on the Advisory Committee on Borderline Substances list for prescribing",
       "keywords": [
-        "acbs"
+        "acbs",
+        "borderline substances",
+        "advisory committee",
+        "prescribing",
+        "nutritional products",
+        "foods",
+        "nhs",
+        "prescription"
       ],
-      "aliases": [],
+      "aliases": [
+        "borderline-substances",
+        "acbs-item",
+        "acbs-product"
+      ],
       "replaces": []
     },
     {
@@ -34,12 +45,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Person with arms outstretched inside a circle, for accessibility options and assistive settings",
       "keywords": [
-        "accessibility"
+        "accessibility",
+        "a11y",
+        "inclusive",
+        "assistive",
+        "disability",
+        "universal access",
+        "person",
+        "wcag"
       ],
       "aliases": [
-        "person-simple-circle"
+        "person-simple-circle",
+        "accessibility-person",
+        "universal-access",
+        "a11y-person"
       ],
       "replaces": []
     },
@@ -52,12 +73,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Address book with an index tab, for a directory of saved contacts and their details",
       "keywords": [
         "address",
-        "book"
+        "book",
+        "contacts",
+        "directory",
+        "phonebook",
+        "contact list",
+        "people"
       ],
-      "aliases": [],
+      "aliases": [
+        "contact-book",
+        "phonebook",
+        "contacts-directory"
+      ],
       "replaces": []
     },
     {
@@ -69,11 +99,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Robot assistant head with an antenna, for an AI agent or automated assistant",
       "keywords": [
-        "agent"
+        "agent",
+        "robot",
+        "bot",
+        "assistant",
+        "ai",
+        "automation",
+        "copilot"
       ],
-      "aliases": [],
+      "aliases": [
+        "ai-agent",
+        "robot-head",
+        "chatbot"
+      ],
       "replaces": []
     },
     {
@@ -85,12 +125,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Robot assistant head with a plus sign, for creating or adding a new AI agent",
       "keywords": [
         "agent",
-        "new"
+        "new",
+        "add agent",
+        "create agent",
+        "robot",
+        "bot",
+        "assistant"
       ],
-      "aliases": [],
+      "aliases": [
+        "new-agent",
+        "add-agent",
+        "create-bot"
+      ],
       "replaces": []
     },
     {
@@ -129,12 +178,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle containing an exclamation mark, for drawing attention to something that needs the user's notice",
       "keywords": [
-        "alert"
+        "alert",
+        "attention",
+        "exclamation",
+        "notice",
+        "notification",
+        "important",
+        "caution circle"
       ],
       "aliases": [
-        "warning-circle"
+        "warning-circle",
+        "alert-circle",
+        "exclamation-circle",
+        "attention-circle"
       ],
       "replaces": []
     },
@@ -244,11 +302,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Warning diamond containing the letter A, for a patient's recorded allergies",
       "keywords": [
-        "allergies"
+        "allergies",
+        "allergy",
+        "allergic",
+        "reaction",
+        "intolerance",
+        "patient alert",
+        "sensitivity"
       ],
-      "aliases": [],
+      "aliases": [
+        "allergy",
+        "allergy-alert",
+        "allergy-warning"
+      ],
       "replaces": []
     },
     {
@@ -260,12 +328,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Warning diamond with a cross through it, showing a patient has no known allergies",
       "keywords": [
         "allergies",
-        "none"
+        "none",
+        "no allergies",
+        "nkda",
+        "no known allergies",
+        "allergy free",
+        "clear",
+        "not allergic"
       ],
-      "aliases": [],
+      "aliases": [
+        "no-allergies",
+        "no-known-allergies",
+        "allergies-clear"
+      ],
       "replaces": []
     },
     {
@@ -277,11 +355,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Ambulance vehicle, for emergency medical transport and urgent patient transfers",
       "keywords": [
-        "ambulance"
+        "ambulance",
+        "emergency",
+        "paramedic",
+        "999",
+        "urgent",
+        "patient transport",
+        "medical vehicle"
       ],
-      "aliases": [],
+      "aliases": [
+        "emergency-vehicle",
+        "medical-transport",
+        "paramedic-van"
+      ],
       "replaces": []
     },
     {
@@ -293,12 +381,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Connected line with nodes plotted across a graph, for analytics, insights and data exploration",
       "keywords": [
-        "analytics"
+        "analytics",
+        "insights",
+        "data",
+        "graph",
+        "metrics",
+        "statistics",
+        "performance"
       ],
       "aliases": [
-        "line-segments"
+        "line-segments",
+        "data-analytics",
+        "insights-graph"
       ],
       "replaces": []
     },
@@ -631,12 +727,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Paperclip, for attaching a file or document to a record or message",
       "keywords": [
-        "attach"
+        "attach",
+        "attachment",
+        "paperclip",
+        "clip",
+        "add file",
+        "link file",
+        "enclose"
       ],
       "aliases": [
-        "paperclip"
+        "paperclip",
+        "attach-file",
+        "attachment-clip"
       ],
       "replaces": []
     },
@@ -649,13 +753,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Document with a magnifying glass, for audit trails and reviewing records for compliance",
       "keywords": [
-        "audit"
+        "audit",
+        "audit trail",
+        "review",
+        "inspect",
+        "compliance",
+        "logs",
+        "check",
+        "record review"
       ],
       "aliases": [
         "file-magnifying-glass",
-        "file-search"
+        "file-search",
+        "audit-trail",
+        "audit-log"
       ],
       "replaces": []
     },
@@ -668,12 +781,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Key, for signing in, verifying identity or granting access",
       "keywords": [
-        "authentication"
+        "authentication",
+        "key",
+        "sign in",
+        "login",
+        "verify",
+        "identity",
+        "credentials",
+        "access"
       ],
       "aliases": [
-        "key"
+        "key",
+        "auth",
+        "sign-in-key",
+        "login-key"
       ],
       "replaces": []
     },
@@ -686,12 +809,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Flowchart of linked steps branching from one to two, for automated rules and triggered processes",
       "keywords": [
-        "automation"
+        "automation",
+        "automate",
+        "rules",
+        "trigger",
+        "flowchart",
+        "process",
+        "auto",
+        "logic"
       ],
       "aliases": [
-        "tree-structure"
+        "process-automation",
+        "flowchart",
+        "automated-flow",
+        "rules-engine"
       ],
       "replaces": []
     },
@@ -756,11 +889,48 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Bookmark ribbon, for saving an item to come back to later",
       "keywords": [
-        "bookmark"
+        "bookmark",
+        "save",
+        "saved",
+        "favourite",
+        "read later",
+        "ribbon",
+        "remember",
+        "keep"
       ],
-      "aliases": [],
+      "aliases": [
+        "bookmark-simple",
+        "save-for-later",
+        "saved-item"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "BooksIcon",
+      "id": "books",
+      "category": "Education",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Stack or row of books, for a library, reading material or learning resources",
+      "keywords": [
+        "books",
+        "library",
+        "reading",
+        "learning",
+        "resources",
+        "study",
+        "reference"
+      ],
+      "aliases": [
+        "book-stack",
+        "library-books",
+        "bookshelf"
+      ],
       "replaces": []
     },
     {
@@ -799,12 +969,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Target with concentric rings, for goals, targeting and accuracy",
       "keywords": [
-        "bullseye"
+        "bullseye",
+        "target",
+        "goal",
+        "aim",
+        "objective",
+        "focus",
+        "dartboard",
+        "precision"
       ],
       "aliases": [
-        "target"
+        "goal",
+        "aim",
+        "dartboard",
+        "target-goal"
       ],
       "replaces": []
     },
@@ -817,11 +997,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Pocket calculator with keypad, for calculations, dose or price calculators and totals",
       "keywords": [
-        "calculator"
+        "calculator",
+        "calculate",
+        "maths",
+        "sum",
+        "totals",
+        "dose calculation",
+        "arithmetic",
+        "numbers"
       ],
-      "aliases": [],
+      "aliases": [
+        "calc",
+        "maths-calculator",
+        "pocket-calculator",
+        "calculate-sum"
+      ],
       "replaces": []
     },
     {
@@ -1038,11 +1230,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Certificate with a rosette seal, for qualifications, accreditation and verified documents",
       "keywords": [
-        "certificate"
+        "certificate",
+        "certification",
+        "seal",
+        "accreditation",
+        "award",
+        "qualification",
+        "verified",
+        "licence"
       ],
-      "aliases": [],
+      "aliases": [
+        "certification",
+        "accreditation",
+        "seal-certificate",
+        "rosette-certificate"
+      ],
       "replaces": []
     },
     {
@@ -1054,12 +1258,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Bar chart with vertical columns of differing heights, for comparing values across categories",
       "keywords": [
         "chart",
-        "bar"
+        "bar",
+        "bar chart",
+        "graph",
+        "columns",
+        "histogram",
+        "compare"
       ],
-      "aliases": [],
+      "aliases": [
+        "bar-chart",
+        "bar-graph",
+        "column-chart"
+      ],
       "replaces": []
     },
     {
@@ -1071,12 +1284,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Donut chart, a ring divided into segments, for showing proportions of a total",
       "keywords": [
         "chart",
-        "donut"
+        "donut",
+        "doughnut",
+        "ring",
+        "proportion",
+        "share",
+        "breakdown"
       ],
-      "aliases": [],
+      "aliases": [
+        "donut-chart",
+        "doughnut-chart",
+        "ring-chart"
+      ],
       "replaces": []
     },
     {
@@ -1088,12 +1310,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Line chart with a plotted line over axes, for values changing over time",
       "keywords": [
         "chart",
-        "line"
+        "line",
+        "line chart",
+        "graph",
+        "time series",
+        "trend",
+        "plot"
       ],
-      "aliases": [],
+      "aliases": [
+        "line-chart",
+        "line-graph",
+        "time-series"
+      ],
       "replaces": []
     },
     {
@@ -1105,12 +1336,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Pie chart with a slice separated from the whole, for showing parts of a total",
       "keywords": [
         "chart",
-        "pie"
+        "pie",
+        "pie chart",
+        "graph",
+        "segment",
+        "share",
+        "proportion"
       ],
-      "aliases": [],
+      "aliases": [
+        "pie-chart",
+        "pie-graph",
+        "segment-chart"
+      ],
       "replaces": []
     },
     {
@@ -1257,11 +1497,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Tick mark, for confirming, completing or marking something as correct",
       "keywords": [
-        "check"
+        "check",
+        "tick",
+        "checkmark",
+        "done",
+        "complete",
+        "confirm",
+        "correct",
+        "approve"
       ],
-      "aliases": [],
+      "aliases": [
+        "tick",
+        "checkmark",
+        "tick-mark",
+        "done"
+      ],
       "replaces": []
     },
     {
@@ -1273,12 +1525,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "List of lines each with a tick, for a checklist of items to complete or verify",
       "keywords": [
-        "checklist"
+        "checklist",
+        "list",
+        "ticks",
+        "to-do",
+        "to do list",
+        "items",
+        "verify",
+        "steps"
       ],
       "aliases": [
-        "list-checks"
+        "list-checks",
+        "tick-list",
+        "to-do-list",
+        "todo-list"
       ],
       "replaces": []
     },
@@ -1291,12 +1553,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Tick inside a square, for a ticked checkbox or a completed item",
       "keywords": [
         "check",
-        "square"
+        "square",
+        "checkbox",
+        "ticked",
+        "tick box",
+        "done",
+        "selected",
+        "completed"
       ],
-      "aliases": [],
+      "aliases": [
+        "tick-square",
+        "checkbox-checked",
+        "checked-box",
+        "square-check"
+      ],
       "replaces": []
     },
     {
@@ -1308,12 +1581,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle drawn with a dashed outline, for an empty, pending or not-yet-started state",
       "keywords": [
         "circle",
-        "dashed"
+        "dashed",
+        "pending",
+        "empty",
+        "placeholder",
+        "not started",
+        "incomplete",
+        "outline"
       ],
-      "aliases": [],
+      "aliases": [
+        "dashed-circle",
+        "pending-circle",
+        "empty-circle",
+        "placeholder-circle"
+      ],
       "replaces": []
     },
     {
@@ -1325,12 +1609,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle with a section missing from its ring, for a loading or in-progress spinner",
       "keywords": [
         "circle",
-        "notch"
+        "notch",
+        "spinner",
+        "loading",
+        "busy",
+        "progress",
+        "wait",
+        "processing"
       ],
-      "aliases": [],
+      "aliases": [
+        "loading-spinner",
+        "spinner-circle",
+        "loader",
+        "notched-circle"
+      ],
       "replaces": []
     },
     {
@@ -1342,11 +1637,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Clipboard with a clip at the top, for copied content, checklists or forms to complete",
       "keywords": [
-        "clipboard"
+        "clipboard",
+        "copy",
+        "paste",
+        "checklist",
+        "form",
+        "board",
+        "notes"
       ],
-      "aliases": [],
+      "aliases": [
+        "clipboard-board",
+        "copy-board",
+        "paste-board"
+      ],
       "replaces": []
     },
     {
@@ -1427,6 +1732,32 @@
       "replaces": []
     },
     {
+      "name": "CoinsIcon",
+      "id": "coins",
+      "category": "Finance",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Stack of coins, for money, cash value or payments",
+      "keywords": [
+        "coins",
+        "money",
+        "cash",
+        "change",
+        "currency",
+        "payment",
+        "pennies"
+      ],
+      "aliases": [
+        "coin-stack",
+        "money-coins",
+        "cash-coins"
+      ],
+      "replaces": []
+    },
+    {
       "name": "ConsultationIcon",
       "id": "consultation",
       "category": "Health",
@@ -1435,11 +1766,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Stethoscope, for a clinical consultation, appointment or examination",
       "keywords": [
-        "consultation"
+        "consultation",
+        "stethoscope",
+        "appointment",
+        "examination",
+        "check-up",
+        "clinical",
+        "doctor",
+        "gp"
       ],
-      "aliases": [],
+      "aliases": [
+        "stethoscope",
+        "clinical-consultation",
+        "medical-consultation"
+      ],
       "replaces": []
     },
     {
@@ -1477,11 +1819,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Processor chip with connecting pins and a central core, for the AI engine or system core",
       "keywords": [
-        "core"
+        "core",
+        "chip",
+        "processor",
+        "cpu",
+        "engine",
+        "ai",
+        "hardware"
       ],
-      "aliases": [],
+      "aliases": [
+        "ai-core",
+        "cpu-chip",
+        "processor-core"
+      ],
       "replaces": []
     },
     {
@@ -1493,12 +1845,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Cross mark, for rejecting, cancelling or marking something as incorrect",
       "keywords": [
-        "cross"
+        "cross",
+        "x",
+        "wrong",
+        "reject",
+        "incorrect",
+        "fail",
+        "cancel",
+        "no"
       ],
       "aliases": [
-        "x"
+        "x",
+        "cross-mark",
+        "x-mark",
+        "multiply"
       ],
       "replaces": []
     },
@@ -1511,13 +1873,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Cross inside a square, for a failed or rejected item or a crossed-out checkbox",
       "keywords": [
         "cross",
-        "square"
+        "square",
+        "x",
+        "rejected",
+        "failed",
+        "unchecked",
+        "crossed box",
+        "declined"
       ],
       "aliases": [
-        "x-square"
+        "x-square",
+        "square-x",
+        "crossed-box",
+        "close-square"
       ],
       "replaces": []
     },
@@ -1530,12 +1901,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Three vertical sliders with adjustable knobs, for customising preferences or tuning display options",
       "keywords": [
-        "customise"
+        "customise",
+        "customize",
+        "adjust",
+        "preferences",
+        "sliders",
+        "personalise",
+        "controls",
+        "tune"
       ],
       "aliases": [
-        "sliders"
+        "sliders",
+        "adjust-settings",
+        "preferences-sliders",
+        "tune"
       ],
       "replaces": []
     },
@@ -1548,12 +1929,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Crescent moon, for switching to dark mode or a night-time appearance",
       "keywords": [
-        "dark"
+        "dark",
+        "dark mode",
+        "night",
+        "moon",
+        "night mode",
+        "low light",
+        "appearance"
       ],
       "aliases": [
-        "moon"
+        "moon",
+        "dark-mode",
+        "night-mode",
+        "crescent-moon"
       ],
       "replaces": []
     },
@@ -1591,11 +1981,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Stacked database cylinder, for stored records, data sources or database administration",
       "keywords": [
-        "database"
+        "database",
+        "data",
+        "db",
+        "records",
+        "data store",
+        "sql",
+        "tables"
       ],
-      "aliases": [],
+      "aliases": [
+        "data-store",
+        "db",
+        "database-cylinder",
+        "datastore"
+      ],
       "replaces": []
     },
     {
@@ -1634,12 +2035,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Rocket lifting off, for deploying, releasing or launching a build or change to a live environment",
       "keywords": [
-        "deploy"
+        "deploy",
+        "release",
+        "launch",
+        "publish",
+        "rocket",
+        "go live",
+        "ship"
       ],
       "aliases": [
-        "rocket"
+        "rocket",
+        "launch-rocket",
+        "release-build",
+        "go-live"
       ],
       "replaces": []
     },
@@ -1678,11 +2088,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Clipboard-style card with a heartbeat trace, for a diagnosis or clinical findings",
       "keywords": [
-        "diagnosis"
+        "diagnosis",
+        "heartbeat",
+        "ecg",
+        "pulse",
+        "condition",
+        "clinical findings",
+        "vitals",
+        "health check"
       ],
-      "aliases": [],
+      "aliases": [
+        "heartbeat-card",
+        "clinical-findings",
+        "diagnostic"
+      ],
       "replaces": []
     },
     {
@@ -1694,12 +2115,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Document page with lines of text, for a file, record or written content",
       "keywords": [
-        "document"
+        "document",
+        "file",
+        "page",
+        "paper",
+        "text",
+        "record",
+        "sheet"
       ],
       "aliases": [
-        "file"
+        "file",
+        "document-page",
+        "text-file"
       ],
       "replaces": []
     },
@@ -1712,13 +2141,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Document page with a plus sign, for creating or adding a new document",
       "keywords": [
         "document",
-        "new"
+        "new",
+        "add document",
+        "create document",
+        "file",
+        "plus",
+        "blank"
       ],
       "aliases": [
-        "file-plus"
+        "file-plus",
+        "new-document",
+        "new-file"
       ],
       "replaces": []
     },
@@ -1788,11 +2224,46 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Arrow pointing down into a tray, for downloading or saving a file to your device",
       "keywords": [
-        "download"
+        "download",
+        "save",
+        "save to device",
+        "export",
+        "get file",
+        "arrow down",
+        "tray"
       ],
-      "aliases": [],
+      "aliases": [
+        "download-file",
+        "save-download",
+        "file-download"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DrsIcon",
+      "id": "drs",
+      "category": "Retail",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Rounded document sheet with three staggered lines of text, for a retail record or sheet",
+      "keywords": [
+        "drs",
+        "document",
+        "sheet",
+        "record",
+        "retail",
+        "list",
+        "lines"
+      ],
+      "aliases": [
+        "drs-sheet",
+        "drs-record"
+      ],
       "replaces": []
     },
     {
@@ -1804,12 +2275,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Two capsules side by side, warning of duplicated drug therapy or a doubled-up medication",
       "keywords": [
         "drug",
-        "doubling"
+        "doubling",
+        "duplicate",
+        "duplication",
+        "duplicate therapy",
+        "double dose",
+        "two capsules",
+        "interaction"
       ],
-      "aliases": [],
+      "aliases": [
+        "duplicate-drug",
+        "duplicate-therapy",
+        "double-medication"
+      ],
       "replaces": []
     },
     {
@@ -1873,12 +2354,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle containing a cross, for an error, failure or something that could not be completed",
       "keywords": [
-        "error"
+        "error",
+        "failed",
+        "failure",
+        "cross",
+        "invalid",
+        "problem",
+        "rejected",
+        "x"
       ],
       "aliases": [
-        "x-circle"
+        "x-circle",
+        "error-circle",
+        "failed-circle",
+        "cross-circle"
       ],
       "replaces": []
     },
@@ -1917,11 +2408,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Open eye, for viewing, visibility or showing hidden content",
       "keywords": [
-        "eye"
+        "eye",
+        "view",
+        "visible",
+        "show",
+        "preview",
+        "watch",
+        "visibility",
+        "reveal"
       ],
-      "aliases": [],
+      "aliases": [
+        "view",
+        "visibility",
+        "show-password",
+        "preview-eye"
+      ],
       "replaces": []
     },
     {
@@ -1933,13 +2436,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Music note in a rounded square, for an audio, sound or voice recording file",
       "keywords": [
         "audio",
-        "file"
+        "file",
+        "sound",
+        "music",
+        "recording",
+        "mp3",
+        "voice"
       ],
       "aliases": [
-        "audio-file"
+        "audio-file",
+        "sound-file",
+        "music-file"
       ],
       "replaces": []
     },
@@ -1952,13 +2462,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Document page with a picture symbol, for an image or photo file",
       "keywords": [
         "image",
-        "file"
+        "file",
+        "picture",
+        "photo",
+        "png",
+        "jpeg",
+        "graphic"
       ],
       "aliases": [
-        "image-file"
+        "image-file",
+        "picture-file",
+        "photo-file"
       ],
       "replaces": []
     },
@@ -1971,13 +2488,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Document page with a play or camera symbol, for a video or film file",
       "keywords": [
         "video",
-        "file"
+        "file",
+        "movie",
+        "film",
+        "clip",
+        "mp4",
+        "footage"
       ],
       "aliases": [
-        "video-file"
+        "video-file",
+        "movie-file",
+        "film-file"
       ],
       "replaces": []
     },
@@ -1990,13 +2514,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Funnel, for narrowing a list or table down by criteria",
       "keywords": [
-        "filter"
+        "filter",
+        "funnel",
+        "refine",
+        "narrow",
+        "criteria",
+        "show only",
+        "limit",
+        "condition"
       ],
       "aliases": [
         "funnel-simple",
-        "funnel"
+        "funnel",
+        "filter-results",
+        "refine-results"
       ],
       "replaces": []
     },
@@ -2009,12 +2542,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Magnifying glass over a list of lines, for finding an entry within a list or document",
       "keywords": [
-        "find"
+        "find",
+        "find in list",
+        "look up",
+        "locate",
+        "list search",
+        "lookup",
+        "search results",
+        "magnifier"
       ],
       "aliases": [
-        "list-magnifying-glass"
+        "list-magnifying-glass",
+        "find-in-list",
+        "lookup",
+        "search-list"
       ],
       "replaces": []
     },
@@ -2027,11 +2570,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Flag on a pole, for marking an item, feature flag or something that needs attention",
       "keywords": [
-        "flag"
+        "flag",
+        "mark",
+        "report",
+        "feature flag",
+        "pennant",
+        "highlight",
+        "follow up"
       ],
-      "aliases": [],
+      "aliases": [
+        "flag-pole",
+        "pennant",
+        "mark-flag",
+        "flag-item"
+      ],
       "replaces": []
     },
     {
@@ -2070,11 +2624,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Closed folder, for a directory that groups files and documents",
       "keywords": [
-        "folder"
+        "folder",
+        "directory",
+        "files",
+        "group",
+        "organise",
+        "collection",
+        "browse"
       ],
-      "aliases": [],
+      "aliases": [
+        "directory",
+        "file-folder",
+        "folder-closed"
+      ],
       "replaces": []
     },
     {
@@ -2086,14 +2650,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Folder with a plus sign, for creating or adding a new folder",
       "keywords": [
         "folder",
-        "new"
+        "new",
+        "add folder",
+        "create folder",
+        "directory",
+        "plus",
+        "new directory"
       ],
       "aliases": [
         "folder-plus",
-        "folder-simple-plus"
+        "folder-simple-plus",
+        "new-folder"
       ],
       "replaces": []
     },
@@ -2106,12 +2676,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Rising line chart, for forecasts, projections and predicted growth",
       "keywords": [
-        "forecast"
+        "forecast",
+        "projection",
+        "prediction",
+        "growth",
+        "outlook",
+        "predict",
+        "future"
       ],
       "aliases": [
-        "chart-line-up"
+        "chart-line-up",
+        "projection-chart",
+        "growth-forecast"
       ],
       "replaces": []
     },
@@ -2150,12 +2728,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Cog wheel, for opening settings, configuration or system options",
       "keywords": [
-        "settings"
+        "settings",
+        "gear",
+        "cog",
+        "configuration",
+        "options",
+        "preferences",
+        "admin",
+        "setup"
       ],
       "aliases": [
-        "settings"
+        "settings",
+        "cog",
+        "cogwheel",
+        "configuration"
       ],
       "replaces": []
     },
@@ -2168,11 +2756,48 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Globe with latitude and longitude lines, for the world, language, region or the web",
       "keywords": [
-        "globe"
+        "globe",
+        "world",
+        "language",
+        "region",
+        "international",
+        "global",
+        "earth",
+        "locale"
       ],
-      "aliases": [],
+      "aliases": [
+        "earth",
+        "language-globe",
+        "world-globe"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "GraduationCapIcon",
+      "id": "graduation-cap",
+      "category": "Education",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Mortarboard graduation cap, for education, qualifications and training courses",
+      "keywords": [
+        "graduation",
+        "cap",
+        "mortarboard",
+        "education",
+        "qualification",
+        "training",
+        "degree"
+      ],
+      "aliases": [
+        "graduation",
+        "mortarboard",
+        "graduate-hat"
+      ],
       "replaces": []
     },
     {
@@ -2213,12 +2838,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Several people side by side, for a set of users or a user group",
       "keywords": [
-        "group"
+        "group",
+        "users",
+        "people",
+        "members",
+        "user group",
+        "audience",
+        "crowd"
       ],
       "aliases": [
-        "users-three"
+        "users-three",
+        "user-group",
+        "people-group",
+        "group-of-users"
       ],
       "replaces": []
     },
@@ -2231,11 +2865,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Medical case with a plus sign, for healthcare services, clinical tools and the health area of the app",
       "keywords": [
-        "healthcare"
+        "healthcare",
+        "health",
+        "medical",
+        "first aid",
+        "medical bag",
+        "clinical",
+        "care"
       ],
-      "aliases": [],
+      "aliases": [
+        "medical-case",
+        "medical-bag",
+        "first-aid-case",
+        "health-bag"
+      ],
       "replaces": []
     },
     {
@@ -2247,12 +2892,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle containing a question mark, for help, guidance or support",
       "keywords": [
-        "help"
+        "help",
+        "question",
+        "support",
+        "guidance",
+        "faq",
+        "assistance",
+        "question mark",
+        "how to"
       ],
       "aliases": [
-        "question"
+        "question",
+        "help-circle",
+        "question-circle",
+        "support-circle"
       ],
       "replaces": []
     },
@@ -2265,12 +2920,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Clock with an anticlockwise arrow, for recent activity, previous versions or past records",
       "keywords": [
-        "history"
+        "history",
+        "recent",
+        "past",
+        "undo",
+        "previous",
+        "activity",
+        "revisions",
+        "timeline"
       ],
       "aliases": [
-        "clock-counter-clockwise"
+        "clock-counter-clockwise",
+        "recent-activity",
+        "version-history",
+        "activity-history"
       ],
       "replaces": []
     },
@@ -2340,13 +3005,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Identification badge, for a staff pass, proof of identity or credentials",
       "keywords": [
         "id",
-        "badge"
+        "badge",
+        "identification",
+        "staff pass",
+        "credentials",
+        "identity",
+        "name tag",
+        "lanyard"
       ],
       "aliases": [
-        "identification-card"
+        "identification-card",
+        "staff-badge",
+        "name-badge",
+        "id-card"
       ],
       "replaces": []
     },
@@ -2359,11 +3033,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Syringe, for vaccinations, immunisation records and injections",
       "keywords": [
-        "immunisation"
+        "immunisation",
+        "vaccine",
+        "vaccination",
+        "injection",
+        "jab",
+        "syringe",
+        "immunization"
       ],
-      "aliases": [],
+      "aliases": [
+        "vaccination",
+        "vaccine",
+        "jab",
+        "injection"
+      ],
       "replaces": []
     },
     {
@@ -2401,12 +3086,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Hat and glasses, for private or anonymous browsing and hidden identity",
       "keywords": [
-        "incognito"
+        "incognito",
+        "private browsing",
+        "anonymous",
+        "hidden",
+        "spy",
+        "disguise",
+        "stealth",
+        "mask"
       ],
       "aliases": [
-        "detective"
+        "detective",
+        "private-mode",
+        "anonymous-mode",
+        "spy-hat"
       ],
       "replaces": []
     },
@@ -2419,11 +3114,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle containing a letter i, for additional information or context about an item",
       "keywords": [
-        "info"
+        "info",
+        "information",
+        "details",
+        "about",
+        "more info",
+        "tip",
+        "note",
+        "i"
       ],
-      "aliases": [],
+      "aliases": [
+        "info-circle",
+        "information-circle",
+        "details-circle",
+        "about-circle"
+      ],
       "replaces": []
     },
     {
@@ -2435,14 +3142,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle part solid and part dashed with a tick, for work that is under way or partly complete",
       "keywords": [
-        "in",
-        "progress"
+        "in progress",
+        "progress",
+        "ongoing",
+        "pending",
+        "partial",
+        "under way",
+        "status",
+        "working"
       ],
       "aliases": [
-        "circle-dashed",
-        "check-circle"
+        "progress-circle",
+        "partially-complete",
+        "work-in-progress"
       ],
       "replaces": []
     },
@@ -2481,11 +3195,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Light bulb, for ideas, tips and suggested insights",
       "keywords": [
-        "lightbulb"
+        "lightbulb",
+        "light bulb",
+        "idea",
+        "tip",
+        "insight",
+        "suggestion",
+        "hint"
       ],
-      "aliases": [],
+      "aliases": [
+        "light-bulb",
+        "idea-bulb",
+        "tip-bulb"
+      ],
       "replaces": []
     },
     {
@@ -2497,12 +3221,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Sun with rays, for switching to light mode or a bright appearance",
       "keywords": [
-        "light"
+        "light",
+        "light mode",
+        "sun",
+        "day",
+        "daylight",
+        "bright",
+        "appearance"
       ],
       "aliases": [
-        "sun"
+        "sun",
+        "light-mode",
+        "day-mode",
+        "sunny"
       ],
       "replaces": []
     },
@@ -2515,11 +3248,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Lightning bolt, for speed, power or an instant or automated action",
       "keywords": [
-        "lightning"
+        "lightning",
+        "bolt",
+        "flash",
+        "fast",
+        "power",
+        "energy",
+        "instant"
       ],
-      "aliases": [],
+      "aliases": [
+        "lightning-bolt",
+        "thunderbolt",
+        "flash-bolt"
+      ],
       "replaces": []
     },
     {
@@ -2608,12 +3351,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Map pin, for a place, address or store location",
       "keywords": [
-        "location"
+        "location",
+        "map pin",
+        "place",
+        "address",
+        "position",
+        "marker",
+        "store locator",
+        "where"
       ],
       "aliases": [
-        "map-pin"
+        "map-pin",
+        "pin",
+        "location-pin",
+        "place-marker"
       ],
       "replaces": []
     },
@@ -2626,11 +3379,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Closed padlock, for locked, secured or restricted items",
       "keywords": [
-        "lock"
+        "lock",
+        "padlock",
+        "locked",
+        "secure",
+        "secured",
+        "restricted",
+        "protected",
+        "private"
       ],
-      "aliases": [],
+      "aliases": [
+        "padlock",
+        "locked",
+        "secure-lock",
+        "lock-closed"
+      ],
       "replaces": []
     },
     {
@@ -2642,12 +3407,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Bulleted list of entries, for viewing activity, system or audit logs",
       "keywords": [
-        "logs"
+        "logs",
+        "log",
+        "activity",
+        "entries",
+        "events",
+        "history",
+        "records",
+        "journal"
       ],
       "aliases": [
-        "list-bullets"
+        "activity-log",
+        "event-log",
+        "log-entries"
       ],
       "replaces": []
     },
@@ -2660,12 +3434,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Magic wand with sparkles, for one-click automatic fixes or enhancements",
       "keywords": [
         "magic",
-        "wand"
+        "wand",
+        "auto fix",
+        "enhance",
+        "sparkle",
+        "transform",
+        "wizard",
+        "auto-complete"
       ],
-      "aliases": [],
+      "aliases": [
+        "wand",
+        "magic-stick",
+        "sparkle-wand",
+        "auto-fix"
+      ],
       "replaces": []
     },
     {
@@ -2737,12 +3522,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Folded paper map, for maps, locations or directions",
       "keywords": [
-        "map"
+        "map",
+        "folded map",
+        "location",
+        "directions",
+        "navigate",
+        "area",
+        "geography",
+        "atlas"
       ],
       "aliases": [
-        "map"
+        "folded-map",
+        "paper-map",
+        "map-fold",
+        "location-map"
       ],
       "replaces": []
     },
@@ -2755,12 +3550,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Capsule with a plus sign, for adding a medication to a record or prescription",
       "keywords": [
         "medication",
-        "add"
+        "add",
+        "new medication",
+        "add medicine",
+        "prescribe",
+        "new prescription",
+        "add drug",
+        "capsule"
       ],
-      "aliases": [],
+      "aliases": [
+        "add-medication",
+        "add-medicine",
+        "new-medication",
+        "add-capsule"
+      ],
       "replaces": []
     },
     {
@@ -2772,12 +3578,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Medicine jar with a lid, for branded medication as opposed to generic",
       "keywords": [
         "medication",
-        "branded"
+        "branded",
+        "brand name",
+        "proprietary",
+        "medicine jar",
+        "bottle",
+        "brand",
+        "not generic"
       ],
-      "aliases": [],
+      "aliases": [
+        "branded-medicine",
+        "brand-name-drug",
+        "branded-drug"
+      ],
       "replaces": []
     },
     {
@@ -2789,12 +3605,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Capsule inside corner brackets, for controlled drugs that have restricted handling and supply",
       "keywords": [
         "medication",
-        "controlled"
+        "controlled",
+        "controlled drug",
+        "cd",
+        "restricted",
+        "schedule",
+        "regulated",
+        "secure storage"
       ],
-      "aliases": [],
+      "aliases": [
+        "controlled-drug",
+        "controlled-medicine",
+        "restricted-drug"
+      ],
       "replaces": []
     },
     {
@@ -2806,12 +3632,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Capsule crossed out with a diagonal line, for a medication that has been discontinued or withdrawn",
       "keywords": [
         "medication",
-        "discontinued"
+        "discontinued",
+        "withdrawn",
+        "stopped",
+        "no longer available",
+        "ceased",
+        "obsolete",
+        "capsule"
       ],
-      "aliases": [],
+      "aliases": [
+        "discontinued-medicine",
+        "stopped-medication",
+        "withdrawn-drug"
+      ],
       "replaces": []
     },
     {
@@ -2823,11 +3659,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Capsule, for medication, prescriptions and medicines in general",
       "keywords": [
-        "medication"
+        "medication",
+        "medicine",
+        "capsule",
+        "pill",
+        "drug",
+        "prescription",
+        "tablet",
+        "pharmacy"
       ],
-      "aliases": [],
+      "aliases": [
+        "capsule",
+        "pill",
+        "medicine",
+        "drug"
+      ],
       "replaces": []
     },
     {
@@ -2839,12 +3687,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Crossed-out medicine jar, for an unlicensed medication or special that has no marketing authorisation",
       "keywords": [
         "medication",
-        "unlicensed"
+        "unlicensed",
+        "special",
+        "off-licence",
+        "unapproved",
+        "no licence",
+        "named patient",
+        "jar"
       ],
-      "aliases": [],
+      "aliases": [
+        "unlicensed-medicine",
+        "unlicensed-drug",
+        "unlicensed-special"
+      ],
       "replaces": []
     },
     {
@@ -2914,13 +3772,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Memory chip marked with the letters AI, for what an assistant remembers or stored context",
       "keywords": [
         "ai",
-        "memory"
+        "memory",
+        "chip",
+        "context",
+        "remember",
+        "recall",
+        "storage"
       ],
       "aliases": [
-        "ai-memory"
+        "ai-memory",
+        "ai-chip",
+        "memory-chip"
       ],
       "replaces": []
     },
@@ -3170,12 +4035,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Note page with lines of writing, for jotted notes, comments or free-text records",
       "keywords": [
-        "notes"
+        "notes",
+        "note",
+        "memo",
+        "jotter",
+        "comment",
+        "write",
+        "text"
       ],
       "aliases": [
-        "note"
+        "note",
+        "memo-pad",
+        "notepad"
       ],
       "replaces": []
     },
@@ -3188,13 +4061,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Hierarchy of connected nodes, for an organisation structure or reporting lines",
       "keywords": [
-        "organisation"
+        "organisation",
+        "organization",
+        "org chart",
+        "hierarchy",
+        "structure",
+        "reporting lines",
+        "company",
+        "branches"
       ],
       "aliases": [
         "tree-view",
-        "tree-structure"
+        "tree-structure",
+        "org-chart",
+        "organisation-chart"
       ],
       "replaces": []
     },
@@ -3207,11 +4089,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Artist paint palette, for choosing colours or customising a theme",
       "keywords": [
-        "palette"
+        "palette",
+        "colour",
+        "color",
+        "paint",
+        "theme",
+        "swatches",
+        "customise",
+        "appearance"
       ],
-      "aliases": [],
+      "aliases": [
+        "colour-palette",
+        "paint-palette",
+        "theme-colours",
+        "swatches"
+      ],
       "replaces": []
     },
     {
@@ -3249,11 +4143,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Block of text lines with a heading mark, for paragraph formatting or body text",
       "keywords": [
-        "paragraph"
+        "paragraph",
+        "text",
+        "body text",
+        "pilcrow",
+        "format",
+        "typography",
+        "content"
       ],
-      "aliases": [],
+      "aliases": [
+        "text-paragraph",
+        "text-block",
+        "body-text"
+      ],
       "replaces": []
     },
     {
@@ -3265,11 +4169,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Masked password field with asterisks, for entering or managing a password",
       "keywords": [
-        "password"
+        "password",
+        "passcode",
+        "asterisks",
+        "masked",
+        "credentials",
+        "pin",
+        "secret",
+        "sign in"
       ],
-      "aliases": [],
+      "aliases": [
+        "password-field",
+        "passcode",
+        "masked-input",
+        "password-input"
+      ],
       "replaces": []
     },
     {
@@ -3305,11 +4221,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Two vertical bars, for pausing playback or temporarily holding a process",
       "keywords": [
-        "pause"
+        "pause",
+        "hold",
+        "suspend",
+        "break",
+        "wait",
+        "playback",
+        "interrupt",
+        "freeze"
       ],
-      "aliases": [],
+      "aliases": [
+        "pause-button",
+        "pause-bars",
+        "hold-process"
+      ],
       "replaces": []
     },
     {
@@ -3349,12 +4276,48 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Person with an approval mark, for user access rights and granted permissions",
       "keywords": [
-        "permissions"
+        "permissions",
+        "access",
+        "rights",
+        "authorised",
+        "approved",
+        "user access",
+        "roles",
+        "privileges"
       ],
       "aliases": [
-        "user-circle-check"
+        "user-circle-check",
+        "access-rights",
+        "user-permissions",
+        "user-access"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PiggybankIcon",
+      "id": "piggybank",
+      "category": "Finance",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Piggy bank, for savings, budgets or setting money aside",
+      "keywords": [
+        "piggybank",
+        "piggy bank",
+        "savings",
+        "save",
+        "budget",
+        "money box",
+        "deposit"
+      ],
+      "aliases": [
+        "piggy-bank",
+        "savings-pot",
+        "money-box"
       ],
       "replaces": []
     },
@@ -3367,11 +4330,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Right-pointing triangle, for starting or resuming playback or running a process",
       "keywords": [
-        "play"
+        "play",
+        "start",
+        "run",
+        "resume",
+        "begin",
+        "go",
+        "playback",
+        "execute"
       ],
-      "aliases": [],
+      "aliases": [
+        "play-button",
+        "play-triangle",
+        "start-process",
+        "run-process"
+      ],
       "replaces": []
     },
     {
@@ -3383,13 +4358,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Electrical plug, for connecting an integration, plug-in or external service",
       "keywords": [
         "plug",
-        "in"
+        "plug in",
+        "plugin",
+        "integration",
+        "connect",
+        "extension",
+        "power",
+        "add-on"
       ],
       "aliases": [
-        "plug-in"
+        "plug-in",
+        "plugin",
+        "integration-plug",
+        "power-plug"
       ],
       "replaces": []
     },
@@ -3480,12 +4464,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Gavel, for policies, rules, governance or compliance settings",
       "keywords": [
-        "policy"
+        "policy",
+        "policies",
+        "rules",
+        "gavel",
+        "governance",
+        "compliance",
+        "legal",
+        "regulation"
       ],
       "aliases": [
-        "gavel"
+        "gavel",
+        "policy-gavel",
+        "rules-gavel",
+        "compliance-gavel"
       ],
       "replaces": []
     },
@@ -3498,12 +4492,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Printer with paper tray, for printing a page, label or document",
       "keywords": [
-        "print"
+        "print",
+        "printer",
+        "printout",
+        "hard copy",
+        "paper",
+        "labels",
+        "output"
       ],
       "aliases": [
-        "printer"
+        "printer",
+        "print-document",
+        "printer-icon",
+        "print-page"
       ],
       "replaces": []
     },
@@ -3516,13 +4519,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle with a double upward chevron, for marking an item as high priority or urgent",
       "keywords": [
         "priority",
-        "high"
+        "high",
+        "urgent",
+        "critical",
+        "important",
+        "escalate",
+        "top priority"
       ],
       "aliases": [
-        "caret-circle-double-up"
+        "caret-circle-double-up",
+        "high-priority",
+        "urgent-priority",
+        "double-chevron-up"
       ],
       "replaces": []
     },
@@ -3535,13 +4546,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle with a downward chevron, for marking an item as low priority",
       "keywords": [
         "priority",
-        "low"
+        "low",
+        "minor",
+        "lowest",
+        "not urgent",
+        "deprioritise",
+        "downgrade"
       ],
       "aliases": [
-        "caret-circle-down"
+        "caret-circle-down",
+        "low-priority",
+        "minor-priority",
+        "chevron-down-circle"
       ],
       "replaces": []
     },
@@ -3554,13 +4573,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle with a single upward chevron, for marking an item as medium or normal priority",
       "keywords": [
         "priority",
-        "medium"
+        "medium",
+        "normal",
+        "moderate",
+        "standard",
+        "average"
       ],
       "aliases": [
-        "caret-circle-up"
+        "caret-circle-up",
+        "medium-priority",
+        "normal-priority",
+        "chevron-up-circle"
       ],
       "replaces": []
     },
@@ -3573,12 +4599,48 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Eye with a diagonal slash, for privacy, hidden content or hiding sensitive information",
       "keywords": [
-        "privacy"
+        "privacy",
+        "hidden",
+        "hide",
+        "private",
+        "conceal",
+        "not visible",
+        "confidential",
+        "invisible"
       ],
       "aliases": [
-        "eye-slash"
+        "eye-slash",
+        "hide-content",
+        "hidden-eye",
+        "visibility-off"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PurchasingIcon",
+      "id": "purchasing",
+      "category": "Finance",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Rounded document sheet, for purchasing, purchase orders and buying records",
+      "keywords": [
+        "purchasing",
+        "purchase",
+        "purchase order",
+        "buying",
+        "procurement",
+        "order",
+        "supplier"
+      ],
+      "aliases": [
+        "purchase-order",
+        "procurement",
+        "buying-order"
       ],
       "replaces": []
     },
@@ -3591,11 +4653,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Stacked layers, for items waiting in a queue or a list of pending jobs",
       "keywords": [
-        "queue"
+        "queue",
+        "stack",
+        "waiting",
+        "pending",
+        "backlog",
+        "line",
+        "jobs",
+        "layers"
       ],
-      "aliases": [],
+      "aliases": [
+        "stack",
+        "waiting-list",
+        "job-queue",
+        "pending-items"
+      ],
       "replaces": []
     },
     {
@@ -3607,11 +4681,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Till receipt with printed lines, for proof of purchase, a transaction record or an invoice",
       "keywords": [
-        "receipt"
+        "receipt",
+        "invoice",
+        "bill",
+        "transaction",
+        "purchase",
+        "proof of purchase",
+        "till"
       ],
-      "aliases": [],
+      "aliases": [
+        "till-receipt",
+        "sales-receipt",
+        "bill-slip"
+      ],
       "replaces": []
     },
     {
@@ -3651,12 +4735,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Report page with a chart, for a summary document of results or performance",
       "keywords": [
-        "report"
+        "report",
+        "summary",
+        "results",
+        "performance",
+        "document",
+        "statement",
+        "analysis"
       ],
       "aliases": [
-        "chart-line"
+        "report-page",
+        "chart-report",
+        "summary-report"
       ],
       "replaces": []
     },
@@ -3773,6 +4865,32 @@
       "replaces": []
     },
     {
+      "name": "ScalesIcon",
+      "id": "scales",
+      "category": "Legal",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Balanced weighing scales, for law, justice, fairness or comparing options",
+      "keywords": [
+        "scales",
+        "justice",
+        "law",
+        "legal",
+        "balance",
+        "fairness",
+        "judgement"
+      ],
+      "aliases": [
+        "scales-of-justice",
+        "justice-scales",
+        "balance-scales"
+      ],
+      "replaces": []
+    },
+    {
       "name": "ScissorsIcon",
       "id": "scissors",
       "category": "Data Actions",
@@ -3798,6 +4916,32 @@
       "replaces": []
     },
     {
+      "name": "ScriptIcon",
+      "id": "script",
+      "category": "Legal",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Document with written lines and a curled edge, for a script, legal text or written agreement",
+      "keywords": [
+        "script",
+        "scroll",
+        "document",
+        "legal text",
+        "agreement",
+        "contract",
+        "writing"
+      ],
+      "aliases": [
+        "legal-script",
+        "scroll-document",
+        "legal-scroll"
+      ],
+      "replaces": []
+    },
+    {
       "name": "SearchIcon",
       "id": "search",
       "category": "Search & discovery",
@@ -3806,12 +4950,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Magnifying glass, for searching or opening a search field",
       "keywords": [
-        "search"
+        "search",
+        "magnifying glass",
+        "find",
+        "look up",
+        "query",
+        "magnifier",
+        "explore",
+        "lookup"
       ],
       "aliases": [
-        "magnifying-glass"
+        "magnifying-glass",
+        "search-icon",
+        "search-glass"
       ],
       "replaces": []
     },
@@ -3824,12 +4977,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Stack of server units with status lights, for servers, hosting or back-end infrastructure",
       "keywords": [
-        "server"
+        "server",
+        "hosting",
+        "infrastructure",
+        "rack",
+        "back end",
+        "hardware",
+        "data centre",
+        "host"
       ],
       "aliases": [
-        "hard-drives"
+        "hard-drives",
+        "server-rack",
+        "host-server",
+        "data-centre"
       ],
       "replaces": []
     },
@@ -3869,13 +5032,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Shield with an exclamation mark, for a security warning or protection issue that needs attention",
       "keywords": [
         "shield",
-        "alert"
+        "alert",
+        "security warning",
+        "threat",
+        "risk",
+        "vulnerability",
+        "exclamation",
+        "caution"
       ],
       "aliases": [
-        "shield-warning"
+        "shield-warning",
+        "security-alert",
+        "security-warning",
+        "shield-caution"
       ],
       "replaces": []
     },
@@ -3888,11 +5060,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Shield, for protection, security and safety",
       "keywords": [
-        "shield"
+        "shield",
+        "protection",
+        "security",
+        "safe",
+        "defence",
+        "guard",
+        "secure",
+        "safety"
       ],
-      "aliases": [],
+      "aliases": [
+        "security-shield",
+        "protection-shield",
+        "guard-shield"
+      ],
       "replaces": []
     },
     {
@@ -3904,12 +5087,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Star with a trailing streak, for something new, featured or highlighted",
       "keywords": [
         "shooting",
-        "star"
+        "star",
+        "new",
+        "featured",
+        "highlight",
+        "special",
+        "comet",
+        "spotlight"
       ],
-      "aliases": [],
+      "aliases": [
+        "comet",
+        "falling-star",
+        "featured-star",
+        "new-star"
+      ],
       "replaces": []
     },
     {
@@ -3977,13 +5171,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Mobile signal bars with all bars filled, for strong signal or connection quality",
       "keywords": [
         "signal",
-        "high"
+        "high",
+        "strong",
+        "full signal",
+        "connection",
+        "reception",
+        "bars",
+        "network"
       ],
       "aliases": [
-        "cell-signal-high"
+        "cell-signal-high",
+        "strong-signal",
+        "full-signal",
+        "signal-bars-full"
       ],
       "replaces": []
     },
@@ -3996,13 +5199,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Mobile signal bars with one bar filled, for weak signal or poor connection quality",
       "keywords": [
         "signal",
-        "low"
+        "low",
+        "weak",
+        "poor",
+        "connection",
+        "reception",
+        "bars",
+        "network"
       ],
       "aliases": [
-        "cell-signal-low"
+        "cell-signal-low",
+        "weak-signal",
+        "poor-signal",
+        "signal-bars-low"
       ],
       "replaces": []
     },
@@ -4015,13 +5227,48 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Mobile signal bars with two bars filled, for moderate signal or average connection quality",
       "keywords": [
         "signal",
-        "medium"
+        "medium",
+        "moderate",
+        "fair",
+        "connection",
+        "reception",
+        "bars",
+        "network"
       ],
       "aliases": [
-        "cell-signal-medium"
+        "cell-signal-medium",
+        "fair-signal",
+        "moderate-signal",
+        "signal-bars-medium"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SignatureIcon",
+      "id": "signature",
+      "category": "Finance",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Handwritten signature scrawl on a line, for signing or approving a document",
+      "keywords": [
+        "signature",
+        "sign",
+        "signing",
+        "autograph",
+        "approve",
+        "handwriting",
+        "consent"
+      ],
+      "aliases": [
+        "sign-here",
+        "e-signature",
+        "signed-name"
       ],
       "replaces": []
     },
@@ -4060,11 +5307,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "SLS lettering, marking items on the Selected List Scheme for prescribing",
       "keywords": [
-        "sls"
+        "sls",
+        "selected list scheme",
+        "selected list",
+        "prescribing",
+        "nhs",
+        "prescription",
+        "restricted list"
       ],
-      "aliases": [],
+      "aliases": [
+        "selected-list",
+        "selected-list-scheme",
+        "sls-item"
+      ],
       "replaces": []
     },
     {
@@ -4076,12 +5333,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Lines of increasing length with an upward arrow, for sorting a list from lowest to highest or A to Z",
       "keywords": [
         "sort",
-        "ascending"
+        "ascending",
+        "order",
+        "a to z",
+        "lowest first",
+        "smallest first",
+        "arrange",
+        "oldest first"
       ],
-      "aliases": [],
+      "aliases": [
+        "sort-up",
+        "sort-a-z",
+        "order-ascending"
+      ],
       "replaces": []
     },
     {
@@ -4093,12 +5360,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Lines of decreasing length with a downward arrow, for sorting a list from highest to lowest or Z to A",
       "keywords": [
         "sort",
-        "descending"
+        "descending",
+        "order",
+        "z to a",
+        "highest first",
+        "largest first",
+        "arrange",
+        "newest first"
       ],
-      "aliases": [],
+      "aliases": [
+        "sort-down",
+        "sort-z-a",
+        "order-descending"
+      ],
       "replaces": []
     },
     {
@@ -4110,14 +5387,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Speaker with a diagonal slash, for muting audio or turning sound off",
       "keywords": [
         "sound",
-        "off"
+        "off",
+        "mute",
+        "muted",
+        "silent",
+        "audio off",
+        "volume",
+        "speaker"
       ],
       "aliases": [
         "speaker-slash",
-        "speaker-simple-slash"
+        "speaker-simple-slash",
+        "mute-speaker",
+        "audio-off"
       ],
       "replaces": []
     },
@@ -4130,14 +5415,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Speaker with sound waves, for unmuting audio or turning sound on",
       "keywords": [
         "sound",
-        "on"
+        "on",
+        "unmute",
+        "audio",
+        "volume",
+        "speaker",
+        "audio on",
+        "loud"
       ],
       "aliases": [
         "speaker-high",
-        "speaker-simple-high"
+        "speaker-simple-high",
+        "speaker-waves",
+        "audio-on"
       ],
       "replaces": []
     },
@@ -4179,11 +5472,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Row of vertical sound-wave bars, for speech, voice input or spoken audio",
       "keywords": [
-        "speech"
+        "speech",
+        "voice",
+        "waveform",
+        "sound",
+        "audio",
+        "speak",
+        "dictation"
       ],
-      "aliases": [],
+      "aliases": [
+        "sound-wave",
+        "voice-wave",
+        "audio-waveform"
+      ],
       "replaces": []
     },
     {
@@ -4195,11 +5498,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Five-pointed star, for favouriting, rating or highlighting an item",
       "keywords": [
-        "star"
+        "star",
+        "favourite",
+        "favorite",
+        "rating",
+        "rate",
+        "highlight",
+        "important",
+        "featured"
       ],
-      "aliases": [],
+      "aliases": [
+        "favourite",
+        "star-rating",
+        "starred"
+      ],
       "replaces": []
     },
     {
@@ -4211,11 +5525,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Solid square, for stopping playback or halting a running process",
       "keywords": [
-        "stop"
+        "stop",
+        "halt",
+        "end",
+        "terminate",
+        "cease",
+        "abort",
+        "playback",
+        "square"
       ],
-      "aliases": [],
+      "aliases": [
+        "stop-button",
+        "stop-square",
+        "halt-process"
+      ],
       "replaces": []
     },
     {
@@ -4227,13 +5552,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Computer chip with pins along its sides, for storage, memory or processing resources",
       "keywords": [
-        "storage"
+        "storage",
+        "chip",
+        "memory",
+        "processor",
+        "cpu",
+        "capacity",
+        "hardware",
+        "resources"
       ],
       "aliases": [
-        "memory",
-        "cpu"
+        "cpu",
+        "computer-chip",
+        "processor-chip",
+        "storage-chip"
       ],
       "replaces": []
     },
@@ -4272,12 +5606,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Circle containing a tick, for a successful, completed or approved outcome",
       "keywords": [
-        "success"
+        "success",
+        "successful",
+        "tick",
+        "check",
+        "done",
+        "complete",
+        "approved",
+        "confirmed"
       ],
       "aliases": [
-        "check-circle"
+        "check-circle",
+        "tick-circle",
+        "success-circle",
+        "done-circle"
       ],
       "replaces": []
     },
@@ -4317,13 +5661,20 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Grid of rows and columns, for tabular data views, spreadsheets and lists of records",
       "keywords": [
         "data",
-        "table"
+        "table",
+        "grid",
+        "rows",
+        "columns",
+        "spreadsheet",
+        "records"
       ],
       "aliases": [
-        "data-table"
+        "data-table",
+        "data-grid",
+        "spreadsheet-grid"
       ],
       "replaces": []
     },
@@ -4336,11 +5687,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Price-style tag with a hole, for labelling or categorising items",
       "keywords": [
-        "tag"
+        "tag",
+        "label",
+        "category",
+        "price tag",
+        "keyword",
+        "badge",
+        "categorise",
+        "metadata"
       ],
-      "aliases": [],
+      "aliases": [
+        "label",
+        "price-tag",
+        "category-tag"
+      ],
       "replaces": []
     },
     {
@@ -4352,12 +5714,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Crosshair over a circle, for a goal, objective or precise focus point",
       "keywords": [
-        "target"
+        "target",
+        "crosshair",
+        "goal",
+        "objective",
+        "aim",
+        "focus",
+        "bullseye",
+        "centre"
       ],
       "aliases": [
-        "crosshair"
+        "crosshair",
+        "target-circle",
+        "goal-target",
+        "aim-target"
       ],
       "replaces": []
     },
@@ -4370,13 +5742,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Clipboard with lines of text, for a task or work item to be completed",
       "keywords": [
-        "task"
+        "task",
+        "clipboard",
+        "to-do",
+        "work item",
+        "job",
+        "assignment",
+        "action",
+        "ticket"
       ],
       "aliases": [
-        "clipboard-text",
-        "clipboard"
+        "task-item",
+        "todo",
+        "work-item"
       ],
       "replaces": []
     },
@@ -4389,14 +5769,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Clipboard with a plus, for creating or adding a new task",
       "keywords": [
         "task",
-        "new"
+        "new",
+        "add task",
+        "create task",
+        "new to-do",
+        "assign",
+        "clipboard",
+        "plus"
       ],
       "aliases": [
-        "clipboard-text",
-        "clipboard"
+        "add-task",
+        "new-task",
+        "clipboard-plus"
       ],
       "replaces": []
     },
@@ -4409,11 +5796,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Lead person with colleagues grouped around them, for a team or department",
       "keywords": [
-        "team"
+        "team",
+        "colleagues",
+        "staff",
+        "department",
+        "squad",
+        "workgroup",
+        "members",
+        "coworkers"
       ],
-      "aliases": [],
+      "aliases": [
+        "team-members",
+        "staff-group",
+        "workgroup",
+        "department-team"
+      ],
       "replaces": []
     },
     {
@@ -4425,12 +5824,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Paint brush, for choosing a theme or customising the look and feel of the interface",
       "keywords": [
-        "theme"
+        "theme",
+        "paint",
+        "brush",
+        "appearance",
+        "style",
+        "look and feel",
+        "colours",
+        "branding"
       ],
       "aliases": [
-        "paint-brush-broad"
+        "paint-brush-broad",
+        "paintbrush",
+        "paint-brush",
+        "theme-brush"
       ],
       "replaces": []
     },
@@ -4443,12 +5852,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Hand with thumb pointing down, for disliking, disapproving or giving negative feedback",
       "keywords": [
         "thumbs",
-        "down"
+        "down",
+        "dislike",
+        "disapprove",
+        "negative",
+        "reject",
+        "unhelpful",
+        "bad"
       ],
-      "aliases": [],
+      "aliases": [
+        "dislike",
+        "thumb-down",
+        "thumbs-down-hand",
+        "disapprove-hand"
+      ],
       "replaces": []
     },
     {
@@ -4460,12 +5880,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Hand with thumb pointing up, for liking, approving or giving positive feedback",
       "keywords": [
         "thumbs",
-        "up"
+        "up",
+        "like",
+        "approve",
+        "positive",
+        "agree",
+        "helpful",
+        "good"
       ],
-      "aliases": [],
+      "aliases": [
+        "like",
+        "thumb-up",
+        "thumbs-up-hand",
+        "approve-hand"
+      ],
       "replaces": []
     },
     {
@@ -4477,11 +5908,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Admission-style ticket with notched edges, for a support ticket, voucher or pass",
       "keywords": [
-        "ticket"
+        "ticket",
+        "voucher",
+        "pass",
+        "coupon",
+        "support ticket",
+        "admission",
+        "request"
       ],
-      "aliases": [],
+      "aliases": [
+        "support-ticket",
+        "voucher-ticket",
+        "ticket-stub"
+      ],
       "replaces": []
     },
     {
@@ -4493,11 +5934,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Vertical line with events branching off it, for a chronological timeline of activity or milestones",
       "keywords": [
-        "timeline"
+        "timeline",
+        "chronology",
+        "events",
+        "milestones",
+        "activity",
+        "schedule",
+        "sequence",
+        "steps"
       ],
-      "aliases": [],
+      "aliases": [
+        "activity-timeline",
+        "event-timeline",
+        "milestones",
+        "chronology"
+      ],
       "replaces": []
     },
     {
@@ -4536,11 +5989,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Coin-style badge marked with the letters AI, for AI tokens, credits or usage allowance",
       "keywords": [
-        "token"
+        "token",
+        "ai",
+        "credit",
+        "usage",
+        "coin",
+        "allowance",
+        "quota"
       ],
-      "aliases": [],
+      "aliases": [
+        "ai-token",
+        "ai-credit",
+        "token-coin"
+      ],
       "replaces": []
     },
     {
@@ -4552,11 +6015,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Toolbox with a carry handle, for a collection of tools or utilities",
       "keywords": [
-        "toolbox"
+        "toolbox",
+        "tool kit",
+        "toolkit",
+        "utilities",
+        "tool chest",
+        "maintenance",
+        "kit",
+        "repair"
       ],
-      "aliases": [],
+      "aliases": [
+        "tool-kit",
+        "toolkit",
+        "tool-chest",
+        "tool-box"
+      ],
       "replaces": []
     },
     {
@@ -4568,12 +6043,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Wrench, for maintenance, utilities or configuring system tools",
       "keywords": [
-        "tools"
+        "tools",
+        "wrench",
+        "spanner",
+        "maintenance",
+        "utilities",
+        "repair",
+        "fix",
+        "configure"
       ],
       "aliases": [
-        "wrench"
+        "wrench",
+        "spanner",
+        "maintenance-tools",
+        "utilities-wrench"
       ],
       "replaces": []
     },
@@ -4668,12 +6153,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Line trending downwards with an arrow, for a decrease, decline or falling figures",
       "keywords": [
         "trend",
-        "down"
+        "down",
+        "decrease",
+        "decline",
+        "drop",
+        "fall",
+        "loss"
       ],
-      "aliases": [],
+      "aliases": [
+        "trending-down",
+        "decline-trend",
+        "downtrend"
+      ],
       "replaces": []
     },
     {
@@ -4685,12 +6179,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Line trending upwards with an arrow, for an increase, growth or rising figures",
       "keywords": [
         "trend",
-        "up"
+        "up",
+        "increase",
+        "growth",
+        "rise",
+        "gain",
+        "improvement"
       ],
-      "aliases": [],
+      "aliases": [
+        "trending-up",
+        "growth-trend",
+        "uptrend"
+      ],
       "replaces": []
     },
     {
@@ -4702,14 +6205,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Open padlock, for unlocked, accessible or editable items",
       "keywords": [
-        "unlock"
+        "unlock",
+        "unlocked",
+        "open padlock",
+        "access",
+        "unsecured",
+        "release",
+        "open",
+        "permit"
       ],
       "aliases": [
         "lock-open",
         "lock-simple-open",
-        "lock-key-open"
+        "lock-key-open",
+        "padlock-open"
       ],
       "replaces": []
     },
@@ -4722,11 +6233,21 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Arrow pointing up out of a tray, for uploading or importing a file from your device",
       "keywords": [
-        "upload"
+        "upload",
+        "import",
+        "send",
+        "add file",
+        "arrow up",
+        "tray",
+        "publish"
       ],
-      "aliases": [],
+      "aliases": [
+        "upload-file",
+        "file-upload",
+        "send-up"
+      ],
       "replaces": []
     },
     {
@@ -4738,13 +6259,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Person silhouette with a plus, for adding or inviting a new user",
       "keywords": [
         "user",
-        "add"
+        "add",
+        "new user",
+        "invite",
+        "create user",
+        "plus",
+        "register",
+        "onboard"
       ],
       "aliases": [
-        "user-plus"
+        "user-plus",
+        "add-user",
+        "new-user",
+        "invite-user"
       ],
       "replaces": []
     },
@@ -4757,12 +6287,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Person silhouette inside a circle, for a round profile picture, avatar or account menu",
       "keywords": [
         "user",
-        "circle"
+        "circle",
+        "avatar",
+        "profile picture",
+        "account",
+        "profile",
+        "round",
+        "my account"
       ],
-      "aliases": [],
+      "aliases": [
+        "avatar",
+        "account-circle",
+        "profile-circle",
+        "user-avatar"
+      ],
       "replaces": []
     },
     {
@@ -4774,12 +6315,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Person silhouette with a pencil, for editing user details or profile",
       "keywords": [
         "user",
-        "edit"
+        "edit",
+        "edit user",
+        "modify",
+        "update profile",
+        "amend",
+        "pencil",
+        "manage user"
       ],
-      "aliases": [],
+      "aliases": [
+        "edit-user",
+        "user-pencil",
+        "modify-user",
+        "manage-user"
+      ],
       "replaces": []
     },
     {
@@ -4791,11 +6343,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Single person silhouette, for a user, profile or account",
       "keywords": [
-        "user"
+        "user",
+        "person",
+        "profile",
+        "account",
+        "member",
+        "individual",
+        "me",
+        "avatar"
       ],
-      "aliases": [],
+      "aliases": [
+        "person",
+        "user-profile",
+        "account-user",
+        "single-user"
+      ],
       "replaces": []
     },
     {
@@ -4807,13 +6371,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Person silhouette with a minus, for removing or deleting a user from a list or team",
       "keywords": [
         "user",
-        "remove"
+        "remove",
+        "delete user",
+        "minus",
+        "revoke",
+        "unassign",
+        "deactivate",
+        "kick"
       ],
       "aliases": [
-        "user-minus"
+        "user-minus",
+        "remove-user",
+        "delete-user",
+        "user-delete"
       ],
       "replaces": []
     },
@@ -4826,12 +6399,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Person silhouette inside a square, for a square profile picture or account tile",
       "keywords": [
         "user",
-        "square"
+        "square",
+        "avatar",
+        "profile picture",
+        "account",
+        "profile",
+        "tile",
+        "portrait"
       ],
-      "aliases": [],
+      "aliases": [
+        "user-box",
+        "profile-square",
+        "avatar-square",
+        "square-avatar"
+      ],
       "replaces": []
     },
     {
@@ -4863,6 +6447,32 @@
       "replaces": []
     },
     {
+      "name": "WalletIcon",
+      "id": "wallet",
+      "category": "Finance",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Wallet with a clasp, for stored funds, payment methods or account balance",
+      "keywords": [
+        "wallet",
+        "purse",
+        "payment",
+        "balance",
+        "funds",
+        "money",
+        "billfold"
+      ],
+      "aliases": [
+        "money-wallet",
+        "payment-wallet",
+        "purse"
+      ],
+      "replaces": []
+    },
+    {
       "name": "WarningIcon",
       "id": "warning",
       "category": "Status & feedback",
@@ -4871,11 +6481,22 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Triangle containing an exclamation mark, for a warning or caution that needs care before continuing",
       "keywords": [
-        "warning"
+        "warning",
+        "caution",
+        "hazard",
+        "danger",
+        "exclamation",
+        "risk",
+        "triangle"
       ],
-      "aliases": [],
+      "aliases": [
+        "warning-triangle",
+        "caution-triangle",
+        "hazard-triangle",
+        "danger-triangle"
+      ],
       "replaces": []
     },
     {
@@ -4916,11 +6537,23 @@
         "fill",
         "duotone"
       ],
-      "description": "",
+      "description": "Two nodes joined by a connecting line, for a workflow or a flow between steps",
       "keywords": [
-        "workflow"
+        "workflow",
+        "flow",
+        "process",
+        "steps",
+        "pipeline",
+        "connect",
+        "nodes",
+        "sequence"
       ],
-      "aliases": [],
+      "aliases": [
+        "process-flow",
+        "node-link",
+        "pipeline",
+        "step-flow"
+      ],
       "replaces": []
     }
   ]

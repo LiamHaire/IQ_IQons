@@ -1,10 +1,18 @@
 {
-  "description": "",
+  "description": "Clipboard with lines of text, for a task or work item to be completed",
   "keywords": [
-    "task"
+    "task",
+    "clipboard",
+    "to-do",
+    "work item",
+    "job",
+    "assignment",
+    "action",
+    "ticket"
   ],
   "aliases": [
-    "clipboard-text",
-    "clipboard"
+    "task-item",
+    "todo",
+    "work-item"
   ]
 }

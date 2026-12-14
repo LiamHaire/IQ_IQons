@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Triangle containing an exclamation mark, for a warning or caution that needs care before continuing",
   "keywords": [
-    "warning"
+    "warning",
+    "caution",
+    "hazard",
+    "danger",
+    "exclamation",
+    "risk",
+    "triangle"
   ],
-  "aliases": []
+  "aliases": [
+    "warning-triangle",
+    "caution-triangle",
+    "hazard-triangle",
+    "danger-triangle"
+  ]
 }

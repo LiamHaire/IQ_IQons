@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Mobile signal bars with two bars filled, for moderate signal or average connection quality",
   "keywords": [
     "signal",
-    "medium"
+    "medium",
+    "moderate",
+    "fair",
+    "connection",
+    "reception",
+    "bars",
+    "network"
   ],
   "aliases": [
-    "cell-signal-medium"
+    "cell-signal-medium",
+    "fair-signal",
+    "moderate-signal",
+    "signal-bars-medium"
   ]
 }

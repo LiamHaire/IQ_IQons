@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Circle containing a tick, for a successful, completed or approved outcome",
   "keywords": [
-    "success"
+    "success",
+    "successful",
+    "tick",
+    "check",
+    "done",
+    "complete",
+    "approved",
+    "confirmed"
   ],
   "aliases": [
-    "check-circle"
+    "check-circle",
+    "tick-circle",
+    "success-circle",
+    "done-circle"
   ]
 }

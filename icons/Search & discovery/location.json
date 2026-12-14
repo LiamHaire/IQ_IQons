@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Map pin, for a place, address or store location",
   "keywords": [
-    "location"
+    "location",
+    "map pin",
+    "place",
+    "address",
+    "position",
+    "marker",
+    "store locator",
+    "where"
   ],
   "aliases": [
-    "map-pin"
+    "map-pin",
+    "pin",
+    "location-pin",
+    "place-marker"
   ]
 }

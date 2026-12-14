@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Circle drawn with a dashed outline, for an empty, pending or not-yet-started state",
   "keywords": [
     "circle",
-    "dashed"
+    "dashed",
+    "pending",
+    "empty",
+    "placeholder",
+    "not started",
+    "incomplete",
+    "outline"
   ],
-  "aliases": []
+  "aliases": [
+    "dashed-circle",
+    "pending-circle",
+    "empty-circle",
+    "placeholder-circle"
+  ]
 }

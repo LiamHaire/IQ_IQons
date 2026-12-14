@@ -1,9 +1,17 @@
 {
-  "description": "",
+  "description": "Report page with a chart, for a summary document of results or performance",
   "keywords": [
-    "report"
+    "report",
+    "summary",
+    "results",
+    "performance",
+    "document",
+    "statement",
+    "analysis"
   ],
   "aliases": [
-    "chart-line"
+    "report-page",
+    "chart-report",
+    "summary-report"
   ]
 }

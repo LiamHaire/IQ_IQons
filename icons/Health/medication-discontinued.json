@@ -1,8 +1,18 @@
 {
-  "description": "",
+  "description": "Capsule crossed out with a diagonal line, for a medication that has been discontinued or withdrawn",
   "keywords": [
     "medication",
-    "discontinued"
+    "discontinued",
+    "withdrawn",
+    "stopped",
+    "no longer available",
+    "ceased",
+    "obsolete",
+    "capsule"
   ],
-  "aliases": []
+  "aliases": [
+    "discontinued-medicine",
+    "stopped-medication",
+    "withdrawn-drug"
+  ]
 }

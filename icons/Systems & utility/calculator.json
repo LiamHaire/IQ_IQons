@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Pocket calculator with keypad, for calculations, dose or price calculators and totals",
   "keywords": [
-    "calculator"
+    "calculator",
+    "calculate",
+    "maths",
+    "sum",
+    "totals",
+    "dose calculation",
+    "arithmetic",
+    "numbers"
   ],
-  "aliases": []
+  "aliases": [
+    "calc",
+    "maths-calculator",
+    "pocket-calculator",
+    "calculate-sum"
+  ]
 }

@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Crosshair over a circle, for a goal, objective or precise focus point",
   "keywords": [
-    "target"
+    "target",
+    "crosshair",
+    "goal",
+    "objective",
+    "aim",
+    "focus",
+    "bullseye",
+    "centre"
   ],
   "aliases": [
-    "crosshair"
+    "crosshair",
+    "target-circle",
+    "goal-target",
+    "aim-target"
   ]
 }

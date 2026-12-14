@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Lead person with colleagues grouped around them, for a team or department",
   "keywords": [
-    "team"
+    "team",
+    "colleagues",
+    "staff",
+    "department",
+    "squad",
+    "workgroup",
+    "members",
+    "coworkers"
   ],
-  "aliases": []
+  "aliases": [
+    "team-members",
+    "staff-group",
+    "workgroup",
+    "department-team"
+  ]
 }

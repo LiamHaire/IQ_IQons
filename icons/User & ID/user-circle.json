@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Person silhouette inside a circle, for a round profile picture, avatar or account menu",
   "keywords": [
     "user",
-    "circle"
+    "circle",
+    "avatar",
+    "profile picture",
+    "account",
+    "profile",
+    "round",
+    "my account"
   ],
-  "aliases": []
+  "aliases": [
+    "avatar",
+    "account-circle",
+    "profile-circle",
+    "user-avatar"
+  ]
 }

@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Till receipt with printed lines, for proof of purchase, a transaction record or an invoice",
   "keywords": [
-    "receipt"
+    "receipt",
+    "invoice",
+    "bill",
+    "transaction",
+    "purchase",
+    "proof of purchase",
+    "till"
   ],
-  "aliases": []
+  "aliases": [
+    "till-receipt",
+    "sales-receipt",
+    "bill-slip"
+  ]
 }

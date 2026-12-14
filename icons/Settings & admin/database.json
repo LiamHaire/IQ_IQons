@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Stacked database cylinder, for stored records, data sources or database administration",
   "keywords": [
-    "database"
+    "database",
+    "data",
+    "db",
+    "records",
+    "data store",
+    "sql",
+    "tables"
   ],
-  "aliases": []
+  "aliases": [
+    "data-store",
+    "db",
+    "database-cylinder",
+    "datastore"
+  ]
 }

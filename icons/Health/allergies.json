@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Warning diamond containing the letter A, for a patient's recorded allergies",
   "keywords": [
-    "allergies"
+    "allergies",
+    "allergy",
+    "allergic",
+    "reaction",
+    "intolerance",
+    "patient alert",
+    "sensitivity"
   ],
-  "aliases": []
+  "aliases": [
+    "allergy",
+    "allergy-alert",
+    "allergy-warning"
+  ]
 }

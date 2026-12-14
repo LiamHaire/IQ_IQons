@@ -1,11 +1,18 @@
 {
-  "description": "",
+  "description": "Circle part solid and part dashed with a tick, for work that is under way or partly complete",
   "keywords": [
-    "in",
-    "progress"
+    "in progress",
+    "progress",
+    "ongoing",
+    "pending",
+    "partial",
+    "under way",
+    "status",
+    "working"
   ],
   "aliases": [
-    "circle-dashed",
-    "check-circle"
+    "progress-circle",
+    "partially-complete",
+    "work-in-progress"
   ]
 }

@@ -1,8 +1,17 @@
 {
-  "description": "",
+  "description": "Address book with an index tab, for a directory of saved contacts and their details",
   "keywords": [
     "address",
-    "book"
+    "book",
+    "contacts",
+    "directory",
+    "phonebook",
+    "contact list",
+    "people"
   ],
-  "aliases": []
+  "aliases": [
+    "contact-book",
+    "phonebook",
+    "contacts-directory"
+  ]
 }

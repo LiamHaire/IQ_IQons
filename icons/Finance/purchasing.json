@@ -1,0 +1,17 @@
+{
+  "description": "Rounded document sheet, for purchasing, purchase orders and buying records",
+  "keywords": [
+    "purchasing",
+    "purchase",
+    "purchase order",
+    "buying",
+    "procurement",
+    "order",
+    "supplier"
+  ],
+  "aliases": [
+    "purchase-order",
+    "procurement",
+    "buying-order"
+  ]
+}

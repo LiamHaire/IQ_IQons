@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Single person silhouette, for a user, profile or account",
   "keywords": [
-    "user"
+    "user",
+    "person",
+    "profile",
+    "account",
+    "member",
+    "individual",
+    "me",
+    "avatar"
   ],
-  "aliases": []
+  "aliases": [
+    "person",
+    "user-profile",
+    "account-user",
+    "single-user"
+  ]
 }

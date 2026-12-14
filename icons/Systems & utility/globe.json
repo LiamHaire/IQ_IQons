@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Globe with latitude and longitude lines, for the world, language, region or the web",
   "keywords": [
-    "globe"
+    "globe",
+    "world",
+    "language",
+    "region",
+    "international",
+    "global",
+    "earth",
+    "locale"
   ],
-  "aliases": []
+  "aliases": [
+    "earth",
+    "language-globe",
+    "world-globe"
+  ]
 }

@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Right-pointing triangle, for starting or resuming playback or running a process",
   "keywords": [
-    "play"
+    "play",
+    "start",
+    "run",
+    "resume",
+    "begin",
+    "go",
+    "playback",
+    "execute"
   ],
-  "aliases": []
+  "aliases": [
+    "play-button",
+    "play-triangle",
+    "start-process",
+    "run-process"
+  ]
 }

@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Row of vertical sound-wave bars, for speech, voice input or spoken audio",
   "keywords": [
-    "speech"
+    "speech",
+    "voice",
+    "waveform",
+    "sound",
+    "audio",
+    "speak",
+    "dictation"
   ],
-  "aliases": []
+  "aliases": [
+    "sound-wave",
+    "voice-wave",
+    "audio-waveform"
+  ]
 }

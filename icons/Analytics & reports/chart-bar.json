@@ -1,8 +1,17 @@
 {
-  "description": "",
+  "description": "Bar chart with vertical columns of differing heights, for comparing values across categories",
   "keywords": [
     "chart",
-    "bar"
+    "bar",
+    "bar chart",
+    "graph",
+    "columns",
+    "histogram",
+    "compare"
   ],
-  "aliases": []
+  "aliases": [
+    "bar-chart",
+    "bar-graph",
+    "column-chart"
+  ]
 }

@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Certificate with a rosette seal, for qualifications, accreditation and verified documents",
   "keywords": [
-    "certificate"
+    "certificate",
+    "certification",
+    "seal",
+    "accreditation",
+    "award",
+    "qualification",
+    "verified",
+    "licence"
   ],
-  "aliases": []
+  "aliases": [
+    "certification",
+    "accreditation",
+    "seal-certificate",
+    "rosette-certificate"
+  ]
 }

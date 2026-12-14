@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Person silhouette with a plus, for adding or inviting a new user",
   "keywords": [
     "user",
-    "add"
+    "add",
+    "new user",
+    "invite",
+    "create user",
+    "plus",
+    "register",
+    "onboard"
   ],
   "aliases": [
-    "user-plus"
+    "user-plus",
+    "add-user",
+    "new-user",
+    "invite-user"
   ]
 }

@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Ambulance vehicle, for emergency medical transport and urgent patient transfers",
   "keywords": [
-    "ambulance"
+    "ambulance",
+    "emergency",
+    "paramedic",
+    "999",
+    "urgent",
+    "patient transport",
+    "medical vehicle"
   ],
-  "aliases": []
+  "aliases": [
+    "emergency-vehicle",
+    "medical-transport",
+    "paramedic-van"
+  ]
 }

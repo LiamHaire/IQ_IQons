@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Medical case with a plus sign, for healthcare services, clinical tools and the health area of the app",
   "keywords": [
-    "healthcare"
+    "healthcare",
+    "health",
+    "medical",
+    "first aid",
+    "medical bag",
+    "clinical",
+    "care"
   ],
-  "aliases": []
+  "aliases": [
+    "medical-case",
+    "medical-bag",
+    "first-aid-case",
+    "health-bag"
+  ]
 }

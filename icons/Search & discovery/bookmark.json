@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Bookmark ribbon, for saving an item to come back to later",
   "keywords": [
-    "bookmark"
+    "bookmark",
+    "save",
+    "saved",
+    "favourite",
+    "read later",
+    "ribbon",
+    "remember",
+    "keep"
   ],
-  "aliases": []
+  "aliases": [
+    "bookmark-simple",
+    "save-for-later",
+    "saved-item"
+  ]
 }

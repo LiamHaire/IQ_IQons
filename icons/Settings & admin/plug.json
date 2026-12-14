@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Electrical plug, for connecting an integration, plug-in or external service",
   "keywords": [
     "plug",
-    "in"
+    "plug in",
+    "plugin",
+    "integration",
+    "connect",
+    "extension",
+    "power",
+    "add-on"
   ],
   "aliases": [
-    "plug-in"
+    "plug-in",
+    "plugin",
+    "integration-plug",
+    "power-plug"
   ]
 }

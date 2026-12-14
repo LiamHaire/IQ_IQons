@@ -1,8 +1,17 @@
 {
-  "description": "",
+  "description": "Donut chart, a ring divided into segments, for showing proportions of a total",
   "keywords": [
     "chart",
-    "donut"
+    "donut",
+    "doughnut",
+    "ring",
+    "proportion",
+    "share",
+    "breakdown"
   ],
-  "aliases": []
+  "aliases": [
+    "donut-chart",
+    "doughnut-chart",
+    "ring-chart"
+  ]
 }

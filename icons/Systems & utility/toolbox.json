@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Toolbox with a carry handle, for a collection of tools or utilities",
   "keywords": [
-    "toolbox"
+    "toolbox",
+    "tool kit",
+    "toolkit",
+    "utilities",
+    "tool chest",
+    "maintenance",
+    "kit",
+    "repair"
   ],
-  "aliases": []
+  "aliases": [
+    "tool-kit",
+    "toolkit",
+    "tool-chest",
+    "tool-box"
+  ]
 }

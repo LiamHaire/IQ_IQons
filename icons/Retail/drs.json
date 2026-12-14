@@ -1,0 +1,16 @@
+{
+  "description": "Rounded document sheet with three staggered lines of text, for a retail record or sheet",
+  "keywords": [
+    "drs",
+    "document",
+    "sheet",
+    "record",
+    "retail",
+    "list",
+    "lines"
+  ],
+  "aliases": [
+    "drs-sheet",
+    "drs-record"
+  ]
+}

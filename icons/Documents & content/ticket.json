@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Admission-style ticket with notched edges, for a support ticket, voucher or pass",
   "keywords": [
-    "ticket"
+    "ticket",
+    "voucher",
+    "pass",
+    "coupon",
+    "support ticket",
+    "admission",
+    "request"
   ],
-  "aliases": []
+  "aliases": [
+    "support-ticket",
+    "voucher-ticket",
+    "ticket-stub"
+  ]
 }

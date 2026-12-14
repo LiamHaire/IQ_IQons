@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Robot assistant head with an antenna, for an AI agent or automated assistant",
   "keywords": [
-    "agent"
+    "agent",
+    "robot",
+    "bot",
+    "assistant",
+    "ai",
+    "automation",
+    "copilot"
   ],
-  "aliases": []
+  "aliases": [
+    "ai-agent",
+    "robot-head",
+    "chatbot"
+  ]
 }

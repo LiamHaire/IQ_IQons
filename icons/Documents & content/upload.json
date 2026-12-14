@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Arrow pointing up out of a tray, for uploading or importing a file from your device",
   "keywords": [
-    "upload"
+    "upload",
+    "import",
+    "send",
+    "add file",
+    "arrow up",
+    "tray",
+    "publish"
   ],
-  "aliases": []
+  "aliases": [
+    "upload-file",
+    "file-upload",
+    "send-up"
+  ]
 }

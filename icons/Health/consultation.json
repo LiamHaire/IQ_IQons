@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Stethoscope, for a clinical consultation, appointment or examination",
   "keywords": [
-    "consultation"
+    "consultation",
+    "stethoscope",
+    "appointment",
+    "examination",
+    "check-up",
+    "clinical",
+    "doctor",
+    "gp"
   ],
-  "aliases": []
+  "aliases": [
+    "stethoscope",
+    "clinical-consultation",
+    "medical-consultation"
+  ]
 }

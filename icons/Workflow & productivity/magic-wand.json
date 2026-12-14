@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Magic wand with sparkles, for one-click automatic fixes or enhancements",
   "keywords": [
     "magic",
-    "wand"
+    "wand",
+    "auto fix",
+    "enhance",
+    "sparkle",
+    "transform",
+    "wizard",
+    "auto-complete"
   ],
-  "aliases": []
+  "aliases": [
+    "wand",
+    "magic-stick",
+    "sparkle-wand",
+    "auto-fix"
+  ]
 }

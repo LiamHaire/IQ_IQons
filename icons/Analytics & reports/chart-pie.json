@@ -1,8 +1,17 @@
 {
-  "description": "",
+  "description": "Pie chart with a slice separated from the whole, for showing parts of a total",
   "keywords": [
     "chart",
-    "pie"
+    "pie",
+    "pie chart",
+    "graph",
+    "segment",
+    "share",
+    "proportion"
   ],
-  "aliases": []
+  "aliases": [
+    "pie-chart",
+    "pie-graph",
+    "segment-chart"
+  ]
 }

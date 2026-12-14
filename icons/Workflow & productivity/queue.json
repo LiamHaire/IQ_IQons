@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Stacked layers, for items waiting in a queue or a list of pending jobs",
   "keywords": [
-    "queue"
+    "queue",
+    "stack",
+    "waiting",
+    "pending",
+    "backlog",
+    "line",
+    "jobs",
+    "layers"
   ],
-  "aliases": []
+  "aliases": [
+    "stack",
+    "waiting-list",
+    "job-queue",
+    "pending-items"
+  ]
 }

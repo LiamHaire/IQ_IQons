@@ -1,10 +1,17 @@
 {
-  "description": "",
+  "description": "Document page with a play or camera symbol, for a video or film file",
   "keywords": [
     "video",
-    "file"
+    "file",
+    "movie",
+    "film",
+    "clip",
+    "mp4",
+    "footage"
   ],
   "aliases": [
-    "video-file"
+    "video-file",
+    "movie-file",
+    "film-file"
   ]
 }

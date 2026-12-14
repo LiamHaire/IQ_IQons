@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Circle containing a question mark, for help, guidance or support",
   "keywords": [
-    "help"
+    "help",
+    "question",
+    "support",
+    "guidance",
+    "faq",
+    "assistance",
+    "question mark",
+    "how to"
   ],
   "aliases": [
-    "question"
+    "question",
+    "help-circle",
+    "question-circle",
+    "support-circle"
   ]
 }

@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Mobile signal bars with one bar filled, for weak signal or poor connection quality",
   "keywords": [
     "signal",
-    "low"
+    "low",
+    "weak",
+    "poor",
+    "connection",
+    "reception",
+    "bars",
+    "network"
   ],
   "aliases": [
-    "cell-signal-low"
+    "cell-signal-low",
+    "weak-signal",
+    "poor-signal",
+    "signal-bars-low"
   ]
 }

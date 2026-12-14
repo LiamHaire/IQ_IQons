@@ -1,0 +1,17 @@
+{
+  "description": "Wallet with a clasp, for stored funds, payment methods or account balance",
+  "keywords": [
+    "wallet",
+    "purse",
+    "payment",
+    "balance",
+    "funds",
+    "money",
+    "billfold"
+  ],
+  "aliases": [
+    "money-wallet",
+    "payment-wallet",
+    "purse"
+  ]
+}

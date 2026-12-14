@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Light bulb, for ideas, tips and suggested insights",
   "keywords": [
-    "lightbulb"
+    "lightbulb",
+    "light bulb",
+    "idea",
+    "tip",
+    "insight",
+    "suggestion",
+    "hint"
   ],
-  "aliases": []
+  "aliases": [
+    "light-bulb",
+    "idea-bulb",
+    "tip-bulb"
+  ]
 }

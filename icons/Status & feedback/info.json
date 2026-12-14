@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Circle containing a letter i, for additional information or context about an item",
   "keywords": [
-    "info"
+    "info",
+    "information",
+    "details",
+    "about",
+    "more info",
+    "tip",
+    "note",
+    "i"
   ],
-  "aliases": []
+  "aliases": [
+    "info-circle",
+    "information-circle",
+    "details-circle",
+    "about-circle"
+  ]
 }

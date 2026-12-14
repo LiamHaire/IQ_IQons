@@ -1,8 +1,18 @@
 {
-  "description": "",
+  "description": "Medicine jar with a lid, for branded medication as opposed to generic",
   "keywords": [
     "medication",
-    "branded"
+    "branded",
+    "brand name",
+    "proprietary",
+    "medicine jar",
+    "bottle",
+    "brand",
+    "not generic"
   ],
-  "aliases": []
+  "aliases": [
+    "branded-medicine",
+    "brand-name-drug",
+    "branded-drug"
+  ]
 }

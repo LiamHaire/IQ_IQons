@@ -1,8 +1,18 @@
 {
-  "description": "",
+  "description": "Lines of increasing length with an upward arrow, for sorting a list from lowest to highest or A to Z",
   "keywords": [
     "sort",
-    "ascending"
+    "ascending",
+    "order",
+    "a to z",
+    "lowest first",
+    "smallest first",
+    "arrange",
+    "oldest first"
   ],
-  "aliases": []
+  "aliases": [
+    "sort-up",
+    "sort-a-z",
+    "order-ascending"
+  ]
 }

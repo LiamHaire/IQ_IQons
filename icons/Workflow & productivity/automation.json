@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Flowchart of linked steps branching from one to two, for automated rules and triggered processes",
   "keywords": [
-    "automation"
+    "automation",
+    "automate",
+    "rules",
+    "trigger",
+    "flowchart",
+    "process",
+    "auto",
+    "logic"
   ],
   "aliases": [
-    "tree-structure"
+    "process-automation",
+    "flowchart",
+    "automated-flow",
+    "rules-engine"
   ]
 }

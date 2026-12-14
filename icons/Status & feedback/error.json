@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Circle containing a cross, for an error, failure or something that could not be completed",
   "keywords": [
-    "error"
+    "error",
+    "failed",
+    "failure",
+    "cross",
+    "invalid",
+    "problem",
+    "rejected",
+    "x"
   ],
   "aliases": [
-    "x-circle"
+    "x-circle",
+    "error-circle",
+    "failed-circle",
+    "cross-circle"
   ]
 }

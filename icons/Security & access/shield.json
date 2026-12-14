@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Shield, for protection, security and safety",
   "keywords": [
-    "shield"
+    "shield",
+    "protection",
+    "security",
+    "safe",
+    "defence",
+    "guard",
+    "secure",
+    "safety"
   ],
-  "aliases": []
+  "aliases": [
+    "security-shield",
+    "protection-shield",
+    "guard-shield"
+  ]
 }

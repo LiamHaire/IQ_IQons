@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Person silhouette inside a square, for a square profile picture or account tile",
   "keywords": [
     "user",
-    "square"
+    "square",
+    "avatar",
+    "profile picture",
+    "account",
+    "profile",
+    "tile",
+    "portrait"
   ],
-  "aliases": []
+  "aliases": [
+    "user-box",
+    "profile-square",
+    "avatar-square",
+    "square-avatar"
+  ]
 }

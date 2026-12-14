@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Five-pointed star, for favouriting, rating or highlighting an item",
   "keywords": [
-    "star"
+    "star",
+    "favourite",
+    "favorite",
+    "rating",
+    "rate",
+    "highlight",
+    "important",
+    "featured"
   ],
-  "aliases": []
+  "aliases": [
+    "favourite",
+    "star-rating",
+    "starred"
+  ]
 }

@@ -1,8 +1,17 @@
 {
-  "description": "",
+  "description": "Line chart with a plotted line over axes, for values changing over time",
   "keywords": [
     "chart",
-    "line"
+    "line",
+    "line chart",
+    "graph",
+    "time series",
+    "trend",
+    "plot"
   ],
-  "aliases": []
+  "aliases": [
+    "line-chart",
+    "line-graph",
+    "time-series"
+  ]
 }

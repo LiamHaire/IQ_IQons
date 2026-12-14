@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Arrow pointing down into a tray, for downloading or saving a file to your device",
   "keywords": [
-    "download"
+    "download",
+    "save",
+    "save to device",
+    "export",
+    "get file",
+    "arrow down",
+    "tray"
   ],
-  "aliases": []
+  "aliases": [
+    "download-file",
+    "save-download",
+    "file-download"
+  ]
 }

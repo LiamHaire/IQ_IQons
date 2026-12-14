@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Clipboard with a clip at the top, for copied content, checklists or forms to complete",
   "keywords": [
-    "clipboard"
+    "clipboard",
+    "copy",
+    "paste",
+    "checklist",
+    "form",
+    "board",
+    "notes"
   ],
-  "aliases": []
+  "aliases": [
+    "clipboard-board",
+    "copy-board",
+    "paste-board"
+  ]
 }

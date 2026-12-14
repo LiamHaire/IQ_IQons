@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Cog wheel, for opening settings, configuration or system options",
   "keywords": [
-    "settings"
+    "settings",
+    "gear",
+    "cog",
+    "configuration",
+    "options",
+    "preferences",
+    "admin",
+    "setup"
   ],
   "aliases": [
-    "settings"
+    "settings",
+    "cog",
+    "cogwheel",
+    "configuration"
   ]
 }

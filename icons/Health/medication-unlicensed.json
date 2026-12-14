@@ -1,8 +1,18 @@
 {
-  "description": "",
+  "description": "Crossed-out medicine jar, for an unlicensed medication or special that has no marketing authorisation",
   "keywords": [
     "medication",
-    "unlicensed"
+    "unlicensed",
+    "special",
+    "off-licence",
+    "unapproved",
+    "no licence",
+    "named patient",
+    "jar"
   ],
-  "aliases": []
+  "aliases": [
+    "unlicensed-medicine",
+    "unlicensed-drug",
+    "unlicensed-special"
+  ]
 }

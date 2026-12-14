@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Two vertical bars, for pausing playback or temporarily holding a process",
   "keywords": [
-    "pause"
+    "pause",
+    "hold",
+    "suspend",
+    "break",
+    "wait",
+    "playback",
+    "interrupt",
+    "freeze"
   ],
-  "aliases": []
+  "aliases": [
+    "pause-button",
+    "pause-bars",
+    "hold-process"
+  ]
 }

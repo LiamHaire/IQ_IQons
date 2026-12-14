@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Mobile signal bars with all bars filled, for strong signal or connection quality",
   "keywords": [
     "signal",
-    "high"
+    "high",
+    "strong",
+    "full signal",
+    "connection",
+    "reception",
+    "bars",
+    "network"
   ],
   "aliases": [
-    "cell-signal-high"
+    "cell-signal-high",
+    "strong-signal",
+    "full-signal",
+    "signal-bars-full"
   ]
 }

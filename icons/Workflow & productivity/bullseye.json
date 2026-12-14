@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Target with concentric rings, for goals, targeting and accuracy",
   "keywords": [
-    "bullseye"
+    "bullseye",
+    "target",
+    "goal",
+    "aim",
+    "objective",
+    "focus",
+    "dartboard",
+    "precision"
   ],
   "aliases": [
-    "target"
+    "goal",
+    "aim",
+    "dartboard",
+    "target-goal"
   ]
 }

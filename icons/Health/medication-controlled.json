@@ -1,8 +1,18 @@
 {
-  "description": "",
+  "description": "Capsule inside corner brackets, for controlled drugs that have restricted handling and supply",
   "keywords": [
     "medication",
-    "controlled"
+    "controlled",
+    "controlled drug",
+    "cd",
+    "restricted",
+    "schedule",
+    "regulated",
+    "secure storage"
   ],
-  "aliases": []
+  "aliases": [
+    "controlled-drug",
+    "controlled-medicine",
+    "restricted-drug"
+  ]
 }

@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Tick mark, for confirming, completing or marking something as correct",
   "keywords": [
-    "check"
+    "check",
+    "tick",
+    "checkmark",
+    "done",
+    "complete",
+    "confirm",
+    "correct",
+    "approve"
   ],
-  "aliases": []
+  "aliases": [
+    "tick",
+    "checkmark",
+    "tick-mark",
+    "done"
+  ]
 }

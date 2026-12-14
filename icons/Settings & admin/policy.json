@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Gavel, for policies, rules, governance or compliance settings",
   "keywords": [
-    "policy"
+    "policy",
+    "policies",
+    "rules",
+    "gavel",
+    "governance",
+    "compliance",
+    "legal",
+    "regulation"
   ],
   "aliases": [
-    "gavel"
+    "gavel",
+    "policy-gavel",
+    "rules-gavel",
+    "compliance-gavel"
   ]
 }

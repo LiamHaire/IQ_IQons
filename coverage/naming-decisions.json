@@ -1806,6 +1806,88 @@
       "iqons": "MemoryIcon",
       "category": "AI",
       "kind": "same-name"
+    },
+    "drs": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "DrsIcon",
+      "category": "Retail",
+      "kind": "decide"
+    },
+    "books": {
+      "decision": "accept",
+      "phosphor": [
+        "BooksIcon"
+      ],
+      "iqons": "BooksIcon",
+      "category": "Education",
+      "kind": "same-name"
+    },
+    "piggybank": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PiggybankIcon",
+      "category": "Finance",
+      "kind": "decide"
+    },
+    "purchasing": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PurchasingIcon",
+      "category": "Finance",
+      "kind": "decide"
+    },
+    "coins": {
+      "decision": "accept",
+      "phosphor": [
+        "CoinsIcon"
+      ],
+      "iqons": "CoinsIcon",
+      "category": "Finance",
+      "kind": "same-name"
+    },
+    "signature": {
+      "decision": "accept",
+      "phosphor": [
+        "SignatureIcon"
+      ],
+      "iqons": "SignatureIcon",
+      "category": "Finance",
+      "kind": "same-name"
+    },
+    "wallet": {
+      "decision": "accept",
+      "phosphor": [
+        "WalletIcon"
+      ],
+      "iqons": "WalletIcon",
+      "category": "Finance",
+      "kind": "same-name"
+    },
+    "scales": {
+      "decision": "accept",
+      "phosphor": [
+        "ScalesIcon"
+      ],
+      "iqons": "ScalesIcon",
+      "category": "Legal",
+      "kind": "same-name"
+    },
+    "script": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ScriptIcon",
+      "category": "Legal",
+      "kind": "decide"
+    },
+    "graduation-cap": {
+      "decision": "accept",
+      "phosphor": [
+        "GraduationCapIcon"
+      ],
+      "iqons": "GraduationCapIcon",
+      "category": "Education",
+      "kind": "same-name"
     }
   }
 }

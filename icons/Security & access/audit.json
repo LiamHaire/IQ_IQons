@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Document with a magnifying glass, for audit trails and reviewing records for compliance",
   "keywords": [
-    "audit"
+    "audit",
+    "audit trail",
+    "review",
+    "inspect",
+    "compliance",
+    "logs",
+    "check",
+    "record review"
   ],
   "aliases": [
     "file-magnifying-glass",
-    "file-search"
+    "file-search",
+    "audit-trail",
+    "audit-log"
   ]
 }

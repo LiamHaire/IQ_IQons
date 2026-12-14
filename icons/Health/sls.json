@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "SLS lettering, marking items on the Selected List Scheme for prescribing",
   "keywords": [
-    "sls"
+    "sls",
+    "selected list scheme",
+    "selected list",
+    "prescribing",
+    "nhs",
+    "prescription",
+    "restricted list"
   ],
-  "aliases": []
+  "aliases": [
+    "selected-list",
+    "selected-list-scheme",
+    "sls-item"
+  ]
 }

@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Star with a trailing streak, for something new, featured or highlighted",
   "keywords": [
     "shooting",
-    "star"
+    "star",
+    "new",
+    "featured",
+    "highlight",
+    "special",
+    "comet",
+    "spotlight"
   ],
-  "aliases": []
+  "aliases": [
+    "comet",
+    "falling-star",
+    "featured-star",
+    "new-star"
+  ]
 }

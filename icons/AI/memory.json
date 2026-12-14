@@ -1,10 +1,17 @@
 {
-  "description": "",
+  "description": "Memory chip marked with the letters AI, for what an assistant remembers or stored context",
   "keywords": [
     "ai",
-    "memory"
+    "memory",
+    "chip",
+    "context",
+    "remember",
+    "recall",
+    "storage"
   ],
   "aliases": [
-    "ai-memory"
+    "ai-memory",
+    "ai-chip",
+    "memory-chip"
   ]
 }

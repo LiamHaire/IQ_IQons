@@ -1,8 +1,17 @@
 {
-  "description": "",
+  "description": "Line trending upwards with an arrow, for an increase, growth or rising figures",
   "keywords": [
     "trend",
-    "up"
+    "up",
+    "increase",
+    "growth",
+    "rise",
+    "gain",
+    "improvement"
   ],
-  "aliases": []
+  "aliases": [
+    "trending-up",
+    "growth-trend",
+    "uptrend"
+  ]
 }

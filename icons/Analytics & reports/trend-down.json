@@ -1,8 +1,17 @@
 {
-  "description": "",
+  "description": "Line trending downwards with an arrow, for a decrease, decline or falling figures",
   "keywords": [
     "trend",
-    "down"
+    "down",
+    "decrease",
+    "decline",
+    "drop",
+    "fall",
+    "loss"
   ],
-  "aliases": []
+  "aliases": [
+    "trending-down",
+    "decline-trend",
+    "downtrend"
+  ]
 }

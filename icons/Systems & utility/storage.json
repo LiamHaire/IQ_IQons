@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Computer chip with pins along its sides, for storage, memory or processing resources",
   "keywords": [
-    "storage"
+    "storage",
+    "chip",
+    "memory",
+    "processor",
+    "cpu",
+    "capacity",
+    "hardware",
+    "resources"
   ],
   "aliases": [
-    "memory",
-    "cpu"
+    "cpu",
+    "computer-chip",
+    "processor-chip",
+    "storage-chip"
   ]
 }

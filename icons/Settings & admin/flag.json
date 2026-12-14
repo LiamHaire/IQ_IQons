@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Flag on a pole, for marking an item, feature flag or something that needs attention",
   "keywords": [
-    "flag"
+    "flag",
+    "mark",
+    "report",
+    "feature flag",
+    "pennant",
+    "highlight",
+    "follow up"
   ],
-  "aliases": []
+  "aliases": [
+    "flag-pole",
+    "pennant",
+    "mark-flag",
+    "flag-item"
+  ]
 }

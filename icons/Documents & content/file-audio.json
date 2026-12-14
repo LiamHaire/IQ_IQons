@@ -1,10 +1,17 @@
 {
-  "description": "",
+  "description": "Music note in a rounded square, for an audio, sound or voice recording file",
   "keywords": [
     "audio",
-    "file"
+    "file",
+    "sound",
+    "music",
+    "recording",
+    "mp3",
+    "voice"
   ],
   "aliases": [
-    "audio-file"
+    "audio-file",
+    "sound-file",
+    "music-file"
   ]
 }

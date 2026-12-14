@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Circle with a section missing from its ring, for a loading or in-progress spinner",
   "keywords": [
     "circle",
-    "notch"
+    "notch",
+    "spinner",
+    "loading",
+    "busy",
+    "progress",
+    "wait",
+    "processing"
   ],
-  "aliases": []
+  "aliases": [
+    "loading-spinner",
+    "spinner-circle",
+    "loader",
+    "notched-circle"
+  ]
 }

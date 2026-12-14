@@ -1,9 +1,17 @@
 {
-  "description": "",
+  "description": "Connected line with nodes plotted across a graph, for analytics, insights and data exploration",
   "keywords": [
-    "analytics"
+    "analytics",
+    "insights",
+    "data",
+    "graph",
+    "metrics",
+    "statistics",
+    "performance"
   ],
   "aliases": [
-    "line-segments"
+    "line-segments",
+    "data-analytics",
+    "insights-graph"
   ]
 }

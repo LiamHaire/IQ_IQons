@@ -1,8 +1,18 @@
 {
-  "description": "",
+  "description": "Two capsules side by side, warning of duplicated drug therapy or a doubled-up medication",
   "keywords": [
     "drug",
-    "doubling"
+    "doubling",
+    "duplicate",
+    "duplication",
+    "duplicate therapy",
+    "double dose",
+    "two capsules",
+    "interaction"
   ],
-  "aliases": []
+  "aliases": [
+    "duplicate-drug",
+    "duplicate-therapy",
+    "double-medication"
+  ]
 }

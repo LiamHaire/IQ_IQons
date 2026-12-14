@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Processor chip with connecting pins and a central core, for the AI engine or system core",
   "keywords": [
-    "core"
+    "core",
+    "chip",
+    "processor",
+    "cpu",
+    "engine",
+    "ai",
+    "hardware"
   ],
-  "aliases": []
+  "aliases": [
+    "ai-core",
+    "cpu-chip",
+    "processor-core"
+  ]
 }

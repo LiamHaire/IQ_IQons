@@ -1,9 +1,18 @@
 {
-  "description": "",
+  "description": "Bulleted list of entries, for viewing activity, system or audit logs",
   "keywords": [
-    "logs"
+    "logs",
+    "log",
+    "activity",
+    "entries",
+    "events",
+    "history",
+    "records",
+    "journal"
   ],
   "aliases": [
-    "list-bullets"
+    "activity-log",
+    "event-log",
+    "log-entries"
   ]
 }

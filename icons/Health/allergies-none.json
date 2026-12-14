@@ -1,8 +1,18 @@
 {
-  "description": "",
+  "description": "Warning diamond with a cross through it, showing a patient has no known allergies",
   "keywords": [
     "allergies",
-    "none"
+    "none",
+    "no allergies",
+    "nkda",
+    "no known allergies",
+    "allergy free",
+    "clear",
+    "not allergic"
   ],
-  "aliases": []
+  "aliases": [
+    "no-allergies",
+    "no-known-allergies",
+    "allergies-clear"
+  ]
 }

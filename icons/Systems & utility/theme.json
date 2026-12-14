@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Paint brush, for choosing a theme or customising the look and feel of the interface",
   "keywords": [
-    "theme"
+    "theme",
+    "paint",
+    "brush",
+    "appearance",
+    "style",
+    "look and feel",
+    "colours",
+    "branding"
   ],
   "aliases": [
-    "paint-brush-broad"
+    "paint-brush-broad",
+    "paintbrush",
+    "paint-brush",
+    "theme-brush"
   ]
 }

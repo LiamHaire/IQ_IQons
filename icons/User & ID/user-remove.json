@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Person silhouette with a minus, for removing or deleting a user from a list or team",
   "keywords": [
     "user",
-    "remove"
+    "remove",
+    "delete user",
+    "minus",
+    "revoke",
+    "unassign",
+    "deactivate",
+    "kick"
   ],
   "aliases": [
-    "user-minus"
+    "user-minus",
+    "remove-user",
+    "delete-user",
+    "user-delete"
   ]
 }

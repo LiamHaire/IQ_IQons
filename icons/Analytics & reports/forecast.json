@@ -1,9 +1,17 @@
 {
-  "description": "",
+  "description": "Rising line chart, for forecasts, projections and predicted growth",
   "keywords": [
-    "forecast"
+    "forecast",
+    "projection",
+    "prediction",
+    "growth",
+    "outlook",
+    "predict",
+    "future"
   ],
   "aliases": [
-    "chart-line-up"
+    "chart-line-up",
+    "projection-chart",
+    "growth-forecast"
   ]
 }

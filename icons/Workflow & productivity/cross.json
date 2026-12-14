@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Cross mark, for rejecting, cancelling or marking something as incorrect",
   "keywords": [
-    "cross"
+    "cross",
+    "x",
+    "wrong",
+    "reject",
+    "incorrect",
+    "fail",
+    "cancel",
+    "no"
   ],
   "aliases": [
-    "x"
+    "x",
+    "cross-mark",
+    "x-mark",
+    "multiply"
   ]
 }

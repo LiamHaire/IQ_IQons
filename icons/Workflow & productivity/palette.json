@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Artist paint palette, for choosing colours or customising a theme",
   "keywords": [
-    "palette"
+    "palette",
+    "colour",
+    "color",
+    "paint",
+    "theme",
+    "swatches",
+    "customise",
+    "appearance"
   ],
-  "aliases": []
+  "aliases": [
+    "colour-palette",
+    "paint-palette",
+    "theme-colours",
+    "swatches"
+  ]
 }

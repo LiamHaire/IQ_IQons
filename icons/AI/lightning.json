@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Lightning bolt, for speed, power or an instant or automated action",
   "keywords": [
-    "lightning"
+    "lightning",
+    "bolt",
+    "flash",
+    "fast",
+    "power",
+    "energy",
+    "instant"
   ],
-  "aliases": []
+  "aliases": [
+    "lightning-bolt",
+    "thunderbolt",
+    "flash-bolt"
+  ]
 }

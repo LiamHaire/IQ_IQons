@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Eye with a diagonal slash, for privacy, hidden content or hiding sensitive information",
   "keywords": [
-    "privacy"
+    "privacy",
+    "hidden",
+    "hide",
+    "private",
+    "conceal",
+    "not visible",
+    "confidential",
+    "invisible"
   ],
   "aliases": [
-    "eye-slash"
+    "eye-slash",
+    "hide-content",
+    "hidden-eye",
+    "visibility-off"
   ]
 }

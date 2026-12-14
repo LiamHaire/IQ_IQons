@@ -1,10 +1,17 @@
 {
-  "description": "",
+  "description": "Document page with a picture symbol, for an image or photo file",
   "keywords": [
     "image",
-    "file"
+    "file",
+    "picture",
+    "photo",
+    "png",
+    "jpeg",
+    "graphic"
   ],
   "aliases": [
-    "image-file"
+    "image-file",
+    "picture-file",
+    "photo-file"
   ]
 }

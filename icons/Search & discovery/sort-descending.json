@@ -1,8 +1,18 @@
 {
-  "description": "",
+  "description": "Lines of decreasing length with a downward arrow, for sorting a list from highest to lowest or Z to A",
   "keywords": [
     "sort",
-    "descending"
+    "descending",
+    "order",
+    "z to a",
+    "highest first",
+    "largest first",
+    "arrange",
+    "newest first"
   ],
-  "aliases": []
+  "aliases": [
+    "sort-down",
+    "sort-z-a",
+    "order-descending"
+  ]
 }

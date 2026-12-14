@@ -1,8 +1,17 @@
 {
-  "description": "",
+  "description": "Robot assistant head with a plus sign, for creating or adding a new AI agent",
   "keywords": [
     "agent",
-    "new"
+    "new",
+    "add agent",
+    "create agent",
+    "robot",
+    "bot",
+    "assistant"
   ],
-  "aliases": []
+  "aliases": [
+    "new-agent",
+    "add-agent",
+    "create-bot"
+  ]
 }

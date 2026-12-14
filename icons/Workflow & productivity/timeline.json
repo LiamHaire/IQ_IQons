@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Vertical line with events branching off it, for a chronological timeline of activity or milestones",
   "keywords": [
-    "timeline"
+    "timeline",
+    "chronology",
+    "events",
+    "milestones",
+    "activity",
+    "schedule",
+    "sequence",
+    "steps"
   ],
-  "aliases": []
+  "aliases": [
+    "activity-timeline",
+    "event-timeline",
+    "milestones",
+    "chronology"
+  ]
 }

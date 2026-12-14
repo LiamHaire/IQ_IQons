@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Open eye, for viewing, visibility or showing hidden content",
   "keywords": [
-    "eye"
+    "eye",
+    "view",
+    "visible",
+    "show",
+    "preview",
+    "watch",
+    "visibility",
+    "reveal"
   ],
-  "aliases": []
+  "aliases": [
+    "view",
+    "visibility",
+    "show-password",
+    "preview-eye"
+  ]
 }

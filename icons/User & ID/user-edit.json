@@ -1,8 +1,19 @@
 {
-  "description": "",
+  "description": "Person silhouette with a pencil, for editing user details or profile",
   "keywords": [
     "user",
-    "edit"
+    "edit",
+    "edit user",
+    "modify",
+    "update profile",
+    "amend",
+    "pencil",
+    "manage user"
   ],
-  "aliases": []
+  "aliases": [
+    "edit-user",
+    "user-pencil",
+    "modify-user",
+    "manage-user"
+  ]
 }

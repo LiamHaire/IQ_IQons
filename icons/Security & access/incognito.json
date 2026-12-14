@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Hat and glasses, for private or anonymous browsing and hidden identity",
   "keywords": [
-    "incognito"
+    "incognito",
+    "private browsing",
+    "anonymous",
+    "hidden",
+    "spy",
+    "disguise",
+    "stealth",
+    "mask"
   ],
   "aliases": [
-    "detective"
+    "detective",
+    "private-mode",
+    "anonymous-mode",
+    "spy-hat"
   ]
 }

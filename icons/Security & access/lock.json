@@ -1,7 +1,19 @@
 {
-  "description": "",
+  "description": "Closed padlock, for locked, secured or restricted items",
   "keywords": [
-    "lock"
+    "lock",
+    "padlock",
+    "locked",
+    "secure",
+    "secured",
+    "restricted",
+    "protected",
+    "private"
   ],
-  "aliases": []
+  "aliases": [
+    "padlock",
+    "locked",
+    "secure-lock",
+    "lock-closed"
+  ]
 }

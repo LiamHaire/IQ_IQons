@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "ACBS lettering, marking items on the Advisory Committee on Borderline Substances list for prescribing",
   "keywords": [
-    "acbs"
+    "acbs",
+    "borderline substances",
+    "advisory committee",
+    "prescribing",
+    "nutritional products",
+    "foods",
+    "nhs",
+    "prescription"
   ],
-  "aliases": []
+  "aliases": [
+    "borderline-substances",
+    "acbs-item",
+    "acbs-product"
+  ]
 }

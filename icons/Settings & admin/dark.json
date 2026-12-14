@@ -1,9 +1,18 @@
 {
-  "description": "",
+  "description": "Crescent moon, for switching to dark mode or a night-time appearance",
   "keywords": [
-    "dark"
+    "dark",
+    "dark mode",
+    "night",
+    "moon",
+    "night mode",
+    "low light",
+    "appearance"
   ],
   "aliases": [
-    "moon"
+    "moon",
+    "dark-mode",
+    "night-mode",
+    "crescent-moon"
   ]
 }

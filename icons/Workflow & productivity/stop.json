@@ -1,7 +1,18 @@
 {
-  "description": "",
+  "description": "Solid square, for stopping playback or halting a running process",
   "keywords": [
-    "stop"
+    "stop",
+    "halt",
+    "end",
+    "terminate",
+    "cease",
+    "abort",
+    "playback",
+    "square"
   ],
-  "aliases": []
+  "aliases": [
+    "stop-button",
+    "stop-square",
+    "halt-process"
+  ]
 }

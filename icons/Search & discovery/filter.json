@@ -1,10 +1,19 @@
 {
-  "description": "",
+  "description": "Funnel, for narrowing a list or table down by criteria",
   "keywords": [
-    "filter"
+    "filter",
+    "funnel",
+    "refine",
+    "narrow",
+    "criteria",
+    "show only",
+    "limit",
+    "condition"
   ],
   "aliases": [
     "funnel-simple",
-    "funnel"
+    "funnel",
+    "filter-results",
+    "refine-results"
   ]
 }

@@ -1,9 +1,18 @@
 {
-  "description": "",
+  "description": "Printer with paper tray, for printing a page, label or document",
   "keywords": [
-    "print"
+    "print",
+    "printer",
+    "printout",
+    "hard copy",
+    "paper",
+    "labels",
+    "output"
   ],
   "aliases": [
-    "printer"
+    "printer",
+    "print-document",
+    "printer-icon",
+    "print-page"
   ]
 }

@@ -1,9 +1,18 @@
 {
-  "description": "",
+  "description": "Sun with rays, for switching to light mode or a bright appearance",
   "keywords": [
-    "light"
+    "light",
+    "light mode",
+    "sun",
+    "day",
+    "daylight",
+    "bright",
+    "appearance"
   ],
   "aliases": [
-    "sun"
+    "sun",
+    "light-mode",
+    "day-mode",
+    "sunny"
   ]
 }

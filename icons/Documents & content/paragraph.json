@@ -1,7 +1,17 @@
 {
-  "description": "",
+  "description": "Block of text lines with a heading mark, for paragraph formatting or body text",
   "keywords": [
-    "paragraph"
+    "paragraph",
+    "text",
+    "body text",
+    "pilcrow",
+    "format",
+    "typography",
+    "content"
   ],
-  "aliases": []
+  "aliases": [
+    "text-paragraph",
+    "text-block",
+    "body-text"
+  ]
 }

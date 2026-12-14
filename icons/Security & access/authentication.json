@@ -1,9 +1,19 @@
 {
-  "description": "",
+  "description": "Key, for signing in, verifying identity or granting access",
   "keywords": [
-    "authentication"
+    "authentication",
+    "key",
+    "sign in",
+    "login",
+    "verify",
+    "identity",
+    "credentials",
+    "access"
   ],
   "aliases": [
-    "key"
+    "key",
+    "auth",
+    "sign-in-key",
+    "login-key"
   ]
 }

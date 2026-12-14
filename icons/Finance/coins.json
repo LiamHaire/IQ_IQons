@@ -1,0 +1,17 @@
+{
+  "description": "Stack of coins, for money, cash value or payments",
+  "keywords": [
+    "coins",
+    "money",
+    "cash",
+    "change",
+    "currency",
+    "payment",
+    "pennies"
+  ],
+  "aliases": [
+    "coin-stack",
+    "money-coins",
+    "cash-coins"
+  ]
+}

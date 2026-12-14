@@ -1,0 +1,17 @@
+{
+  "description": "Stack or row of books, for a library, reading material or learning resources",
+  "keywords": [
+    "books",
+    "library",
+    "reading",
+    "learning",
+    "resources",
+    "study",
+    "reference"
+  ],
+  "aliases": [
+    "book-stack",
+    "library-books",
+    "bookshelf"
+  ]
+}
