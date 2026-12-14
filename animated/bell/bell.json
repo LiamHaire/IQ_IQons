@@ -1,0 +1,16 @@
+{
+  "base": "Communications/bell",
+  "category": "Alerts",
+  "description": "Animated notification bell",
+  "keywords": [
+    "bell",
+    "notification",
+    "alert",
+    "ring",
+    "animated"
+  ],
+  "aliases": [
+    "alert-bell",
+    "notification-bell"
+  ]
+}

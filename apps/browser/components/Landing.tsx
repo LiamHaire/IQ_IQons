@@ -1,0 +1,133 @@
+"use client";
+
+import Link from "next/link";
+import type { ReactNode } from "react";
+import type { ManifestIcon } from "../lib/types";
+import { icons } from "../lib/icons";
+import { useTheme } from "../lib/theme";
+
+const FLAT_PREVIEW = 12;
+const PREVIEW_IDS = ["search", "bell", "calendar", "user", "gear", "lock", "chart-bar", "folder", "wallet", "shield", "envelope", "scales"];
+
+export function Landing({ manifest }: { manifest: ManifestIcon[] }) {
+  const { dark, toggle } = useTheme();
+  const categories = new Set(manifest.map((i) => i.category));
+  const weights = new Set(manifest.flatMap((i) => i.weights));
+  const styleCount = ["regular", "duotone", "fill"].filter((w) => weights.has(w)).length;
+
+  const find = (id: string) => manifest.find((i) => i.id === id);
+  const preview = PREVIEW_IDS.map(find).filter((i): i is ManifestIcon => !!i).slice(0, FLAT_PREVIEW);
+  const Bell = find("bell") ? icons[find("bell")!.name] : null;
+  const Spinner = find("circle-notch") ? icons[find("circle-notch")!.name] : null;
+
+  return (
+    <div className="flex flex-col flex-1 min-h-0">
+      <header className="flex items-center justify-end shrink-0" style={{ height: 72 }}>
+        <button
+          onClick={toggle}
+          className="px-3 rounded-lg text-sm"
+          style={{ height: 32, border: "1px solid var(--border-default)", color: "var(--text-secondary)", background: "transparent", cursor: "pointer" }}
+        >
+          {dark ? "Light" : "Dark"} mode
+        </button>
+      </header>
+
+      <main className="custom-scroll page-scroll flex-1 overflow-y-auto pb-12 flex flex-col">
+        <div className="mx-auto my-auto w-full" style={{ maxWidth: 1080 }}>
+          <div className="flex flex-col items-center text-center mb-12">
+            <h1>
+              <img
+                src="/iqons-logo.svg"
+                alt="IQONS"
+                width={216}
+                height={48}
+                style={{ height: 48, width: "auto", filter: dark ? "invert(1) hue-rotate(180deg)" : undefined }}
+              />
+            </h1>
+            <p className="mt-4 text-base" style={{ color: "var(--text-secondary)" }}>
+              A carefully considered library of icons for IQ
+            </p>
+          </div>
+
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(360px, 1fr))", gap: 16 }}>
+            <Tile
+              href="/icons"
+              badge={`${manifest.length} icons`}
+              title="Flat icons"
+              description="Outline, duo-tone and fill artwork on a shared grid, searchable by name, synonym and category."
+              stats={[
+                { value: manifest.length, label: "Icons" },
+                { value: categories.size, label: "Categories" },
+                { value: styleCount, label: "Styles" },
+              ]}
+              footnote="Outline · Duo-tone · Fill"
+            >
+              <div className="grid grid-cols-4 gap-x-10 gap-y-8 justify-items-center" style={{ color: "var(--icon-fill)" }}>
+                {preview.map((i) => {
+                  const Cmp = icons[i.name];
+                  return <Cmp key={i.name} size={32} aria-hidden />;
+                })}
+              </div>
+            </Tile>
+
+            <Tile
+              href="/animated"
+              badge="Coming soon"
+              title="Animated icons"
+              description="Loading animations in place of spinners, plus interaction states such as a ringing notification bell."
+              stats={[
+                { value: "Loaders", label: "Replace spinners" },
+                { value: "Interactions", label: "Bell, refresh, copy" },
+                { value: "CSS", label: "No runtime cost" },
+              ]}
+              footnote="Respects reduced motion"
+            >
+              <div className="flex items-center gap-14" style={{ color: "var(--icon-fill)" }}>
+                {Bell && <span className="iq-ring"><Bell size={56} aria-hidden /></span>}
+                {Spinner && <span className="iq-spin"><Spinner size={56} aria-hidden /></span>}
+              </div>
+            </Tile>
+          </div>
+        </div>
+      </main>
+    </div>
+  );
+}
+
+type Stat = { value: number | string; label: string };
+
+function Tile({ href, badge, title, description, stats, footnote, children }: { href: string; badge: string; title: string; description: string; stats: Stat[]; footnote: string; children: ReactNode }) {
+  return (
+    <Link
+      href={href}
+      className="flex flex-col items-center text-center rounded-2xl"
+      style={{ minHeight: 520, padding: 24, border: "1px solid var(--border-default)", background: "var(--surface)", color: "inherit", textDecoration: "none", transition: "background var(--duration-fast) var(--ease-default)" }}
+      onMouseEnter={(e) => (e.currentTarget.style.background = "var(--surface-hover)")}
+      onMouseLeave={(e) => (e.currentTarget.style.background = "var(--surface)")}
+    >
+      <span className="text-xs font-medium px-3 rounded-full inline-flex items-center" style={{ height: 28, background: "var(--surface-active)", color: "var(--text-primary)" }}>
+        {badge}
+      </span>
+
+      <div className="flex flex-1 items-center justify-center py-8">{children}</div>
+
+      <div className="flex items-center justify-center gap-2 text-lg font-semibold" style={{ color: "var(--text-primary)" }}>
+        {title}
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+          <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" />
+        </svg>
+      </div>
+      <p className="text-sm mt-1.5" style={{ color: "var(--text-secondary)" }}>{description}</p>
+
+      <div className="grid grid-cols-3 gap-4 mt-5 pt-5 w-full" style={{ borderTop: "1px solid var(--border-default)" }}>
+        {stats.map((s) => (
+          <div key={s.label}>
+            <div className="text-lg font-semibold tabular-nums" style={{ color: "var(--text-primary)" }}>{s.value}</div>
+            <div className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>{s.label}</div>
+          </div>
+        ))}
+      </div>
+      <div className="text-xs mt-4" style={{ color: "var(--text-muted)" }}>{footnote}</div>
+    </Link>
+  );
+}

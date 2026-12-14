@@ -54,7 +54,7 @@ export function Coverage({ manifest, required }: { manifest: ManifestIcon[]; req
         </Chip>
       </div>
 
-      <div className="custom-scroll flex-1 overflow-y-auto pb-8" style={{ scrollbarGutter: "stable" }}>
+      <div className="custom-scroll page-scroll flex-1 overflow-y-auto pb-8">
         {shown.map((r) => (
           <div key={r.name} className="flex items-center gap-4 text-sm" style={{ height: 38, borderBottom: "1px solid var(--border-subtle)" }}>
             <span className="inline-block rounded-full" style={{ width: 8, height: 8, background: r.built ? "var(--success)" : "var(--border-strong)" }} />

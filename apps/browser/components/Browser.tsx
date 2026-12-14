@@ -2,57 +2,53 @@
 
 import { useMemo, useState } from "react";
 import { WEIGHT_LABELS } from "../lib/types";
-import type { DisplayWeight, ManifestIcon, RequiredIcon } from "../lib/types";
+import type { AnimatedIcon, DisplayWeight, ManifestIcon, RequiredIcon } from "../lib/types";
+import { AnimatedBrowser } from "./AnimatedBrowser";
 import { IconDetail } from "./IconDetail";
 import { Coverage } from "./Coverage";
 import { Chip } from "./Chip";
-import { ALL_CATEGORIES as ALL, CategorySelect } from "./CategorySelect";
+import { CategoryGrid } from "./CategoryGrid";
+import type { CategoryInfo } from "./CategoryGrid";
+import { Logo } from "./Logo";
 import { icons } from "../lib/icons";
+import { useTheme } from "../lib/theme";
 import { searchIcons } from "../lib/search";
 import { displayName } from "../lib/display-name";
 
 const SIZE_STEPS = [14, 16, 18, 20, 24, 28, 32, 40, 48, 56];
 const WEIGHTS: DisplayWeight[] = ["regular", "duotone", "fill"];
 
-export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; required: RequiredIcon[] }) {
-  const [tab, setTab] = useState<"icons" | "coverage">("icons");
+export type BrowserTab = "icons" | "animated" | "coverage";
+
+export function Browser({ icons: manifest, required, animated = [], initialTab = "icons" }: { icons: ManifestIcon[]; required: RequiredIcon[]; animated?: AnimatedIcon[]; initialTab?: BrowserTab }) {
+  const [tab, setTab] = useState<BrowserTab>(initialTab);
   const [query, setQuery] = useState("");
   const [weight, setWeight] = useState<DisplayWeight>("regular");
-  const [category, setCategory] = useState(ALL);
+  const [category, setCategory] = useState<string | null>(null);
   const [sizeIndex, setSizeIndex] = useState(6);
-  const [dark, setDark] = useState(false);
+  const { dark, toggle: toggleTheme } = useTheme();
   const [selected, setSelected] = useState<ManifestIcon | null>(null);
   const size = SIZE_STEPS[sizeIndex];
 
-  const categories = useMemo(() => [...new Set(manifest.map((i) => i.category))].sort(), [manifest]);
-
-  const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = {};
-    for (const i of manifest) counts[i.category] = (counts[i.category] ?? 0) + 1;
-    return counts;
+  const categories = useMemo<CategoryInfo[]>(() => {
+    const byName = new Map<string, ManifestIcon[]>();
+    for (const i of manifest) byName.set(i.category, [...(byName.get(i.category) ?? []), i]);
+    return [...byName.entries()]
+      .sort(([a], [b]) => a.localeCompare(b))
+      .map(([name, list]) => ({ name, count: list.length, icons: list }));
   }, [manifest]);
 
-  const filtered = useMemo(() => searchIcons(manifest, query, category === ALL ? null : category), [manifest, query, category]);
-
-  function toggleTheme() {
-    const next = !dark;
-    setDark(next);
-    document.documentElement.classList.toggle("dark", next);
-  }
+  const filtered = useMemo(() => searchIcons(manifest, query, category), [manifest, query, category]);
+  const showOverview = category === null && !query.trim();
 
   return (
     <div className="flex flex-col flex-1 min-h-0">
       <header className="flex items-center justify-between shrink-0" style={{ height: 72 }}>
         <div className="flex items-center gap-6">
-          <img
-            src="/iqons-logo.svg"
-            alt="IQons"
-            width={108}
-            height={24}
-            style={{ height: 24, width: "auto", filter: dark ? "invert(1) hue-rotate(180deg)" : undefined }}
-          />
+          <Logo dark={dark} />
           <nav className="flex gap-1.5">
-            <Chip active={tab === "icons"} onClick={() => setTab("icons")}>Icons ({manifest.length})</Chip>
+            <Chip active={tab === "icons"} onClick={() => setTab("icons")}>Flat icons ({manifest.length})</Chip>
+            <Chip active={tab === "animated"} onClick={() => setTab("animated")}>Animated icons ({animated.length})</Chip>
             <Chip active={tab === "coverage"} onClick={() => setTab("coverage")}>IX coverage</Chip>
           </nav>
         </div>
@@ -68,11 +64,44 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
 
       {tab === "coverage" ? (
         <Coverage manifest={manifest} required={required} />
+      ) : tab === "animated" ? (
+        <AnimatedBrowser
+          icons={animated}
+          weight={weight}
+          onWeightChange={setWeight}
+          sizeSteps={SIZE_STEPS}
+          sizeIndex={sizeIndex}
+          onSizeIndexChange={setSizeIndex}
+        />
       ) : (
         <div className="flex flex-1 min-h-0">
           <IconDetail icon={selected} initialWeight={weight} dark={dark} onToggleTheme={toggleTheme} onClose={() => setSelected(null)} />
 
           <div className="flex flex-col flex-1 min-w-0 min-h-0" style={{ paddingTop: 24 }}>
+            <div className="flex items-center gap-3 shrink-0 mb-4" style={{ height: 32 }}>
+              {category !== null && (
+                <button
+                  onClick={() => { setCategory(null); setQuery(""); }}
+                  aria-label="Back to all icons"
+                  title="Back to all icons"
+                  className="flex items-center justify-center rounded-lg"
+                  style={{ width: 32, height: 32, border: "1px solid var(--border-default)", background: "transparent", color: "var(--text-secondary)", cursor: "pointer" }}
+                  onMouseEnter={(e) => (e.currentTarget.style.background = "var(--surface-hover)")}
+                  onMouseLeave={(e) => (e.currentTarget.style.background = "transparent")}
+                >
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                    <path d="M13 8H3M7.5 3.5 3 8l4.5 4.5" />
+                  </svg>
+                </button>
+              )}
+              <h1 className="text-xl font-semibold truncate" style={{ color: "var(--text-primary)" }}>
+                {category ?? "All icons"}
+                <span className="ml-3 text-sm font-normal tabular-nums" style={{ color: "var(--text-muted)" }}>
+                  {showOverview ? `${categories.length} categories` : `${filtered.length} ${filtered.length === 1 ? "icon" : "icons"}`}
+                </span>
+              </h1>
+            </div>
+
             <div
               className="flex items-center px-4 shrink-0"
               style={{ height: 48, border: "1px solid var(--border-default)", borderRadius: 12, background: "var(--surface)" }}
@@ -91,20 +120,13 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
               </span>
             </div>
 
-            <div className="flex items-center gap-2 shrink-0 mt-5" style={{ paddingBottom: 16, borderBottom: "1px solid var(--border-default)" }}>
-              <div className="flex items-center gap-1.5 flex-1">
+            <div className="flex items-center gap-2 shrink-0 mt-4" style={{ paddingBottom: 16, borderBottom: "1px solid var(--border-default)" }}>
+              <div className="flex items-center gap-1.5 flex-1 min-w-0">
                 {WEIGHTS.map((w) => (
                   <Chip key={w} active={weight === w} onClick={() => setWeight(w)}>
                     {WEIGHT_LABELS[w]}
                   </Chip>
                 ))}
-                <CategorySelect
-                  value={category}
-                  categories={categories}
-                  counts={categoryCounts}
-                  total={manifest.length}
-                  onChange={setCategory}
-                />
               </div>
               <div className="flex items-center gap-2.5">
                 <span className="text-xs font-medium" style={{ color: "var(--text-muted)" }}>Size</span>
@@ -121,8 +143,10 @@ export function Browser({ icons: manifest, required }: { icons: ManifestIcon[]; 
               </div>
             </div>
 
-            <div className="custom-scroll flex-1 overflow-y-auto pb-8 pt-4" style={{ scrollbarGutter: "stable", paddingRight: 12 }}>
-              {filtered.length === 0 ? (
+            <div className="custom-scroll page-scroll flex-1 overflow-y-auto pb-8 pt-4">
+              {showOverview ? (
+                <CategoryGrid categories={categories} weight={weight} onSelect={setCategory} />
+              ) : filtered.length === 0 ? (
                 <p className="text-sm py-16 text-center" style={{ color: "var(--text-muted)" }}>
                   {manifest.length === 0 ? "No icons yet. Add SVGs to icons/ and run npm run generate." : `No icons match “${query}”.`}
                 </p>

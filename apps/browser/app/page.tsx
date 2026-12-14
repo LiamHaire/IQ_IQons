@@ -1,6 +1,6 @@
-import { Browser } from "../components/Browser";
-import { loadManifest, loadRequired } from "../lib/load";
+import { Landing } from "../components/Landing";
+import { loadManifest } from "../lib/load";
 
 export default function Page() {
-  return <Browser icons={loadManifest()} required={loadRequired()} />;
+  return <Landing manifest={loadManifest()} />;
 }
