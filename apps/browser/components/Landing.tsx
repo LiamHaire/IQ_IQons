@@ -1,15 +1,40 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import type { ReactNode } from "react";
-import type { ManifestIcon } from "../lib/types";
+import type { AnimatedIcon, ManifestIcon } from "../lib/types";
 import { icons } from "../lib/icons";
+import { prefersReducedMotion } from "../lib/motion";
 import { useTheme } from "../lib/theme";
+import { AnimatedGlyph } from "./AnimatedGlyph";
 
 const FLAT_PREVIEW = 12;
 const PREVIEW_IDS = ["search", "bell", "calendar", "user", "gear", "lock", "chart-bar", "folder", "wallet", "shield", "envelope", "scales"];
 
-export function Landing({ manifest }: { manifest: ManifestIcon[] }) {
+const SHOWCASE_IDS = ["bell-ringing", "paper-plane-sent", "bouncing-dots", "task"];
+const REPLAY_GAP = 900;
+
+function ShowcaseIcon({ icon, delay }: { icon: AnimatedIcon; delay: number }) {
+  const [playing, setPlaying] = useState(false);
+
+  useEffect(() => {
+    if (prefersReducedMotion()) return;
+    const t = setTimeout(() => setPlaying(true), delay);
+    return () => clearTimeout(t);
+  }, [delay]);
+
+  // One-shot animations replay after a short rest; loaders just keep going.
+  useEffect(() => {
+    if (playing || icon.loop || prefersReducedMotion()) return;
+    const t = setTimeout(() => setPlaying(true), REPLAY_GAP);
+    return () => clearTimeout(t);
+  }, [playing, icon.loop]);
+
+  return <AnimatedGlyph icon={icon} weight="regular" size={56} playing={playing} onFinished={icon.loop ? undefined : () => setPlaying(false)} />;
+}
+
+export function Landing({ manifest, animated }: { manifest: ManifestIcon[]; animated: AnimatedIcon[] }) {
   const { dark, toggle } = useTheme();
   const categories = new Set(manifest.map((i) => i.category));
   const weights = new Set(manifest.flatMap((i) => i.weights));
@@ -17,8 +42,7 @@ export function Landing({ manifest }: { manifest: ManifestIcon[] }) {
 
   const find = (id: string) => manifest.find((i) => i.id === id);
   const preview = PREVIEW_IDS.map(find).filter((i): i is ManifestIcon => !!i).slice(0, FLAT_PREVIEW);
-  const Bell = find("bell") ? icons[find("bell")!.name] : null;
-  const Spinner = find("circle-notch") ? icons[find("circle-notch")!.name] : null;
+  const showcase = SHOWCASE_IDS.map((id) => animated.find((i) => i.id === id)).filter((i): i is AnimatedIcon => !!i);
 
   return (
     <div className="flex flex-col flex-1 min-h-0">
@@ -60,7 +84,6 @@ export function Landing({ manifest }: { manifest: ManifestIcon[] }) {
                 { value: categories.size, label: "Categories" },
                 { value: styleCount, label: "Styles" },
               ]}
-              footnote="Outline · Duo-tone · Fill"
             >
               <div className="grid grid-cols-4 gap-x-10 gap-y-8 justify-items-center" style={{ color: "var(--icon-fill)" }}>
                 {preview.map((i) => {
@@ -80,11 +103,11 @@ export function Landing({ manifest }: { manifest: ManifestIcon[] }) {
                 { value: "Interactions", label: "Bell, refresh, copy" },
                 { value: "CSS", label: "No runtime cost" },
               ]}
-              footnote="Respects reduced motion"
             >
-              <div className="flex items-center gap-14" style={{ color: "var(--icon-fill)" }}>
-                {Bell && <span className="iq-ring"><Bell size={56} aria-hidden /></span>}
-                {Spinner && <span className="iq-spin"><Spinner size={56} aria-hidden /></span>}
+              <div className="flex items-center gap-12" style={{ color: "var(--icon-fill)" }}>
+                {showcase.map((i, n) => (
+                  <ShowcaseIcon key={i.id} icon={i} delay={n * 350} />
+                ))}
               </div>
             </Tile>
           </div>
@@ -96,7 +119,7 @@ export function Landing({ manifest }: { manifest: ManifestIcon[] }) {
 
 type Stat = { value: number | string; label: string };
 
-function Tile({ href, badge, title, description, stats, footnote, children }: { href: string; badge: string; title: string; description: string; stats: Stat[]; footnote: string; children: ReactNode }) {
+function Tile({ href, badge, title, description, stats, children }: { href: string; badge: string; title: string; description: string; stats: Stat[]; children: ReactNode }) {
   return (
     <Link
       href={href}
@@ -127,7 +150,6 @@ function Tile({ href, badge, title, description, stats, footnote, children }: { 
           </div>
         ))}
       </div>
-      <div className="text-xs mt-4" style={{ color: "var(--text-muted)" }}>{footnote}</div>
     </Link>
   );
 }

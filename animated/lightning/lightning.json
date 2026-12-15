@@ -1,0 +1,24 @@
+{
+  "base": "AI/lightning",
+  "category": "AI",
+  "description": "Animated lightning bolt: it shoots in from the top-right corner of the frame, then flickers to 25% opacity three times",
+  "keywords": [
+    "lightning",
+    "bolt",
+    "strike",
+    "shoot",
+    "flash",
+    "flicker",
+    "fast",
+    "power",
+    "energy",
+    "instant",
+    "animated"
+  ],
+  "aliases": [
+    "lightning-bolt",
+    "thunderbolt",
+    "flash-bolt",
+    "lightning-strike"
+  ]
+}

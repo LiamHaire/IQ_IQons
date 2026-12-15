@@ -1,0 +1,228 @@
+/* Chart bar: the bars resize in opposite directions to their neighbours. The left and right bars grow while the middle one shrinks, with a
+   small bounce, then they return to the resting chart, overshooting a little the other way before they settle. One-shot, 760ms; every
+   animation runs 760ms so animationend fires together; plays only while data-playing="true".
+   - The resting icon is one merged path, so it cannot be resized bar by bar. It is rebuilt from parts that join into the same picture
+     (the rest pose matches the original to within anti-aliasing): a static baseline and, for each bar, a CAP (its rounded top edge and
+     corners) and the vertical WALLS. A cap only slides (translate) and a wall only stretches in height (scale y), so the 1.5 stroke and the
+     corner radii never distort however tall a bar gets.
+   - Each wall runs 0.1 up into its cap and 0.25 down into the baseline, so there is never a seam. The two inner walls (wall-lm between the
+     left and middle bars, wall-mr between the middle and right) are shared: each reaches as high as the taller of its two bars. That is not
+     a straight line in time once the bars cross heights, so their keyframes are sampled about every 16ms through the moves; the outer
+     walls and the caps use the same eased keyframes as the bars.
+   - Duo-tone: the tint behind the middle bar is a cap and a body, moving with the middle bar's top in exactly the same way.
+   - How far each bar's top moves at full travel (y): left 10.5 > 2.5 (up 8), middle 3 > 10 (down 7), right 7.5 > 4.5 (up 3).
+     The left bar reaches the 2 unit top padding at the top of the bounce (1.06x travel) and settles just below it.
+   - Timeline (ms):  0 > 240    all three move out together, ease in and out, a touch past full travel (1.06x)
+                     240 > 330  settle back to full travel
+                     330 > 400  hold
+                     400 > 640  all three return, easing in and out, a touch past the resting chart (-0.1x, the opposite way)
+                     640 > 730  settle on the resting chart
+                     730 > 760  rest */
+
+svg[data-iqon-animated="chart-bar"] [data-part*="wall"] {
+  transform-box: view-box;
+  transform-origin: 12px 19.75px;
+}
+
+svg[data-iqon-animated="chart-bar"] [data-part="tint-body"] {
+  transform-box: view-box;
+  transform-origin: 12px 20.25px;
+}
+
+svg[data-iqon-animated="chart-bar"][data-playing="true"] [data-part="left-wall"] {
+  animation: iqon-chart-bar-left-wall 760ms linear;
+}
+
+svg[data-iqon-animated="chart-bar"][data-playing="true"] [data-part="wall-lm"] {
+  animation: iqon-chart-bar-wall-lm 760ms linear;
+}
+
+svg[data-iqon-animated="chart-bar"][data-playing="true"] [data-part="wall-mr"] {
+  animation: iqon-chart-bar-wall-mr 760ms linear;
+}
+
+svg[data-iqon-animated="chart-bar"][data-playing="true"] [data-part="right-wall"] {
+  animation: iqon-chart-bar-right-wall 760ms linear;
+}
+
+svg[data-iqon-animated="chart-bar"][data-playing="true"] [data-part="left-cap"] {
+  animation: iqon-chart-bar-left-cap 760ms linear;
+}
+
+svg[data-iqon-animated="chart-bar"][data-playing="true"] [data-part="mid-cap"] {
+  animation: iqon-chart-bar-mid-cap 760ms linear;
+}
+
+svg[data-iqon-animated="chart-bar"][data-playing="true"] [data-part="right-cap"] {
+  animation: iqon-chart-bar-right-cap 760ms linear;
+}
+
+svg[data-iqon-animated="chart-bar"][data-playing="true"] [data-part="tint-cap"] {
+  animation: iqon-chart-bar-mid-cap 760ms linear;
+}
+
+svg[data-iqon-animated="chart-bar"][data-playing="true"] [data-part="tint-body"] {
+  animation: iqon-chart-bar-tint-body 760ms linear;
+}
+
+@keyframes iqon-chart-bar-left-cap {
+  0%      { translate: 0 0px; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  31.58%  { translate: 0 -8.48px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  43.42%  { translate: 0 -8px; }
+  52.63%  { translate: 0 -8px; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  84.21%  { translate: 0 0.8px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  96.05%  { translate: 0 0px; }
+  100%    { translate: 0 0px; }
+}
+
+@keyframes iqon-chart-bar-mid-cap {
+  0%      { translate: 0 0px; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  31.58%  { translate: 0 7.42px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  43.42%  { translate: 0 7px; }
+  52.63%  { translate: 0 7px; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  84.21%  { translate: 0 -0.7px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  96.05%  { translate: 0 0px; }
+  100%    { translate: 0 0px; }
+}
+
+@keyframes iqon-chart-bar-right-cap {
+  0%      { translate: 0 0px; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  31.58%  { translate: 0 -3.18px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  43.42%  { translate: 0 -3px; }
+  52.63%  { translate: 0 -3px; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  84.21%  { translate: 0 0.3px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  96.05%  { translate: 0 0px; }
+  100%    { translate: 0 0px; }
+}
+
+@keyframes iqon-chart-bar-left-wall {
+  0%      { scale: 1 1; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  31.58%  { scale: 1 2.1158; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  43.42%  { scale: 1 2.0526; }
+  52.63%  { scale: 1 2.0526; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  84.21%  { scale: 1 0.8947; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  96.05%  { scale: 1 1; }
+  100%    { scale: 1 1; }
+}
+
+@keyframes iqon-chart-bar-wall-lm {
+  0%      { scale: 1 1; }
+  2.11%   { scale: 1 0.996; }
+  4.21%   { scale: 1 0.9815; }
+  6.32%   { scale: 1 0.9518; }
+  8.42%   { scale: 1 0.8999; }
+  10.53%  { scale: 1 0.8233; }
+  12.63%  { scale: 1 0.8014; }
+  14.74%  { scale: 1 0.8811; }
+  16.84%  { scale: 1 0.9399; }
+  18.95%  { scale: 1 0.9823; }
+  21.05%  { scale: 1 1.0127; }
+  23.16%  { scale: 1 1.0341; }
+  25.26%  { scale: 1 1.0488; }
+  27.37%  { scale: 1 1.0582; }
+  29.47%  { scale: 1 1.0633; }
+  31.58%  { scale: 1 1.0649; }
+  33.68%  { scale: 1 1.0625; }
+  35.79%  { scale: 1 1.056; }
+  37.89%  { scale: 1 1.0473; }
+  40%     { scale: 1 1.0392; }
+  42.11%  { scale: 1 1.0341; }
+  43.42%  { scale: 1 1.0331; }
+  52.63%  { scale: 1 1.0331; }
+  54.74%  { scale: 1 1.0283; }
+  56.84%  { scale: 1 1.0112; }
+  58.95%  { scale: 1 0.976; }
+  61.05%  { scale: 1 0.9143; }
+  63.16%  { scale: 1 0.8236; }
+  65.26%  { scale: 1 0.8071; }
+  67.37%  { scale: 1 0.8795; }
+  69.47%  { scale: 1 0.9329; }
+  71.58%  { scale: 1 0.9714; }
+  73.68%  { scale: 1 0.9989; }
+  75.79%  { scale: 1 1.0184; }
+  77.89%  { scale: 1 1.0318; }
+  80%     { scale: 1 1.0403; }
+  82.11%  { scale: 1 1.0449; }
+  84.21%  { scale: 1 1.0464; }
+  86.32%  { scale: 1 1.0429; }
+  88.42%  { scale: 1 1.0334; }
+  90.53%  { scale: 1 1.0207; }
+  92.63%  { scale: 1 1.0088; }
+  94.74%  { scale: 1 1.0014; }
+  96.05%  { scale: 1 1; }
+  100%    { scale: 1 1; }
+}
+
+@keyframes iqon-chart-bar-wall-mr {
+  0%      { scale: 1 1; }
+  2.11%   { scale: 1 0.996; }
+  4.21%   { scale: 1 0.9815; }
+  6.32%   { scale: 1 0.9518; }
+  8.42%   { scale: 1 0.8999; }
+  10.53%  { scale: 1 0.8233; }
+  12.63%  { scale: 1 0.8138; }
+  14.74%  { scale: 1 0.8437; }
+  16.84%  { scale: 1 0.8657; }
+  18.95%  { scale: 1 0.8816; }
+  21.05%  { scale: 1 0.893; }
+  23.16%  { scale: 1 0.901; }
+  25.26%  { scale: 1 0.9066; }
+  27.37%  { scale: 1 0.9101; }
+  29.47%  { scale: 1 0.912; }
+  31.58%  { scale: 1 0.9126; }
+  33.68%  { scale: 1 0.9117; }
+  35.79%  { scale: 1 0.9093; }
+  37.89%  { scale: 1 0.906; }
+  40%     { scale: 1 0.9029; }
+  42.11%  { scale: 1 0.901; }
+  43.42%  { scale: 1 0.9007; }
+  52.63%  { scale: 1 0.9007; }
+  54.74%  { scale: 1 0.8989; }
+  56.84%  { scale: 1 0.8925; }
+  58.95%  { scale: 1 0.8792; }
+  61.05%  { scale: 1 0.8561; }
+  63.16%  { scale: 1 0.8221; }
+  65.26%  { scale: 1 0.8071; }
+  67.37%  { scale: 1 0.8795; }
+  69.47%  { scale: 1 0.9329; }
+  71.58%  { scale: 1 0.9714; }
+  73.68%  { scale: 1 0.9989; }
+  75.79%  { scale: 1 1.0184; }
+  77.89%  { scale: 1 1.0318; }
+  80%     { scale: 1 1.0403; }
+  82.11%  { scale: 1 1.0449; }
+  84.21%  { scale: 1 1.0464; }
+  86.32%  { scale: 1 1.0429; }
+  88.42%  { scale: 1 1.0334; }
+  90.53%  { scale: 1 1.0207; }
+  92.63%  { scale: 1 1.0088; }
+  94.74%  { scale: 1 1.0014; }
+  96.05%  { scale: 1 1; }
+  100%    { scale: 1 1; }
+}
+
+@keyframes iqon-chart-bar-right-wall {
+  0%      { scale: 1 1; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  31.58%  { scale: 1 1.3; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  43.42%  { scale: 1 1.283; }
+  52.63%  { scale: 1 1.283; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  84.21%  { scale: 1 0.9717; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  96.05%  { scale: 1 1; }
+  100%    { scale: 1 1; }
+}
+
+@keyframes iqon-chart-bar-tint-body {
+  0%      { scale: 1 1; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  31.58%  { scale: 1 0.5213; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  43.42%  { scale: 1 0.5484; }
+  52.63%  { scale: 1 0.5484; animation-timing-function: cubic-bezier(0.45, 0, 0.25, 1); }
+  84.21%  { scale: 1 1.0452; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  96.05%  { scale: 1 1; }
+  100%    { scale: 1 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="chart-bar"] [data-part] {
+    animation: none !important;
+  }
+}

@@ -2,14 +2,16 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { render } from "@testing-library/react";
-import { TaskCompletedAnimation } from "../src/animated.js";
+import { TaskAnimation } from "../src/animated.js";
 
-type Props = Parameters<typeof TaskCompletedAnimation>[0];
-const svg = (props: Props = {}) => render(<TaskCompletedAnimation {...props} />).container.querySelector("svg")!;
+type Props = Parameters<typeof TaskAnimation>[0];
+const svg = (props: Props = {}) => render(<TaskAnimation {...props} />).container.querySelector("svg")!;
 const css = () => svg().querySelector("style")!.textContent!;
 const part = (name: string, props: Props = {}) => svg(props).querySelector(`[data-part="${name}"]`);
 const keyframes = (name: string) => css().match(new RegExp(`@keyframes ${name}\\{(.*?)\\}\\}`))?.[1] ?? "";
-const scales = () => [...keyframes("iqon-task-completed-icon").matchAll(/([\d.]+)%\{scale: ([\d.]+);/g)].map((m) => ({ at: Number(m[1]), scale: Number(m[2]) }));
+const scales = () => [...keyframes("iqon-task-icon").matchAll(/([\d.]+)%\{scale: ([\d.]+) ([\d.]+);/g)].map((m) => ({ at: Number(m[1]), x: Number(m[2]), y: Number(m[3]) }));
+const lowest = () => scales().reduce((a, k) => (k.y < a.y ? k : a));
+const highest = () => scales().reduce((a, k) => (k.y > a.y ? k : a));
 const clips = (name: string) => [...keyframes(name).matchAll(/([\d.]+)%\{clip-path: ([^;]+);/g)].map((m) => ({ at: Number(m[1]), clip: m[2] }));
 
 // The real Task icon files, as exported from Figma: the animation must be built from exactly these paths.
@@ -22,7 +24,7 @@ const dOf = (el: Element | null) => el!.getAttribute("d");
 const FULL = "inset(-6% -4% -6% -4%) fill-box";
 const isHidden = (clip: string) => /^inset\(-6% (100% -6% 0%|0% -6% 100%)\) fill-box$/.test(clip);
 
-describe("task completed animation", () => {
+describe("task animation", () => {
   it("uses the exact tick and clipboard paths from the Task icon file, in every weight", () => {
     const [tick, body] = taskFile("outline");
     expect(dOf(part("tick"))).toBe(tick);
@@ -49,23 +51,29 @@ describe("task completed animation", () => {
     expect(svg({ playing: true }).getAttribute("data-playing")).toBe("true");
   });
 
-  it("shrinks the clipboard below its size, then pops it back up to about 1.1, never past what fits the 24x24 frame (1.2)", () => {
+  it("shrinks the clipboard, holds, then stretches it past its size (height first, then width), never past what fits the 24x24 frame", () => {
     const s = scales();
-    expect(s[0]).toEqual({ at: 0, scale: 1 });
-    expect(s[s.length - 1]).toEqual({ at: 100, scale: 1 });
-    const min = s.reduce((a, k) => (k.scale < a.scale ? k : a));
-    const max = s.reduce((a, k) => (k.scale > a.scale ? k : a));
-    expect(min.scale).toBeLessThan(0.9);
-    expect(max.scale).toBeGreaterThanOrEqual(1.08);
-    expect(max.scale).toBeLessThanOrEqual(1.2);
+    expect(s[0]).toEqual({ at: 0, x: 1, y: 1 });
+    expect(s[s.length - 1]).toEqual({ at: 100, x: 1, y: 1 });
+    const min = lowest(), max = highest();
+    expect(min.y).toBeLessThan(0.9);
+    expect(min.x).toBeLessThan(0.9);
+    expect(max.y).toBeGreaterThanOrEqual(1.1);
     expect(min.at).toBeLessThan(max.at);                 // shrinks first, then grows
-    expect(12 - 10 * max.scale).toBeGreaterThanOrEqual(0); // the clipboard is y 2..22, so it still fits y 0..24
+    const widest = s.reduce((a, k) => (k.x > a.x ? k : a));
+    expect(widest.x).toBeGreaterThanOrEqual(1.1);
+    expect(max.at).toBeLessThan(widest.at);              // the height leads the width
+    // scaled about (12, 14): the clipboard is x 4..20, y 2..22, so it must still fit 0..24
+    expect(14 - 12 * max.y).toBeGreaterThanOrEqual(0);
+    expect(14 + 8 * max.y).toBeLessThanOrEqual(24);
+    expect(12 - 8 * widest.x).toBeGreaterThanOrEqual(0);
+    expect(css()).toMatch(/\[data-part="icon"\]\{transform-box: view-box;transform-origin: 12px 14px;\}/);
   });
 
   it("clears the tick first, keeps it gone while the clipboard is at its smallest, and draws it back in as the clipboard pops up", () => {
-    const t = clips("iqon-task-completed-tick");
-    const smallestAt = scales().reduce((a, k) => (k.scale < a.scale ? k : a)).at;
-    const peakAt = scales().reduce((a, k) => (k.scale > a.scale ? k : a)).at;
+    const t = clips("iqon-task-tick");
+    const smallestAt = lowest().at;
+    const peakAt = highest().at;
     expect(t[0]).toEqual({ at: 0, clip: FULL });
     expect(t[t.length - 1]).toEqual({ at: 100, clip: FULL });
     const hidden = t.filter((k) => isHidden(k.clip));
@@ -77,13 +85,13 @@ describe("task completed animation", () => {
   });
 
   it("wipes the tick away and in again from the left, and the two hidden states have no width, so nothing flashes between them", () => {
-    const t = clips("iqon-task-completed-tick");
+    const t = clips("iqon-task-tick");
     expect(t[1].clip).toBe("inset(-6% 0% -6% 100%) fill-box");   // erase: clipped from the left until nothing remains
     expect(t[2].clip).toBe("inset(-6% 100% -6% 0%) fill-box");   // draw in: clipped from the right, growing from the left
   });
 
   it("covers and uncovers the fill's tick hole on the same schedule", () => {
-    const tick = clips("iqon-task-completed-tick"), cover = clips("iqon-task-completed-cover");
+    const tick = clips("iqon-task-tick"), cover = clips("iqon-task-cover");
     expect(cover[0].at).toBe(0);
     expect(isHidden(cover[0].clip)).toBe(true);          // starts uncovered (the resting tick shows)...
     const fullyCovered = cover.filter((k) => k.clip === FULL);
@@ -94,10 +102,10 @@ describe("task completed animation", () => {
     expect(isHidden(cover[cover.length - 1].clip)).toBe(true);
   });
 
-  it("plays once, only while playing: every animation lasts the same 0.9s, none repeats", () => {
+  it("plays once, only while playing: every animation lasts the same 0.84s, none repeats", () => {
     const sheet = css();
     expect(sheet.match(/\[data-playing="true"\][^{]*\{animation:/g)).toHaveLength(3);
-    expect(sheet.match(/ 900ms /g)).toHaveLength(3);
+    expect(sheet.match(/ 840ms /g)).toHaveLength(3);
     expect(sheet).not.toContain("infinite");
     const ungated = sheet.replace(/\[data-playing="true"\][^{]*\{animation:/g, "").replace(/@media.*$/, "");
     expect(ungated).not.toContain("animation:");

@@ -1,0 +1,40 @@
+/* Books: both books start standing upright, then the right one tips over and falls onto the left one, landing in the resting pose
+   of the icon, with a small bounce on contact. One-shot, 950ms; plays only while data-playing="true".
+   - The resting artwork is untouched. The right book (data-part="book") is the resting path, tilted 15 degrees; the animation rotates it
+     back to upright (rotate: 15deg, measured against the Iconly start frame: the upright pose matches it to about a third of a unit)
+     and lets it fall to rotate: 0, the resting frame.
+   - It pivots about (15.65, 19.8), the point that carries the resting pose onto the upright one. Its bottom corner stays on the floor
+     line (y 22 to 22.3) the whole way down.
+   - Timeline (ms):  0 > 200    both books upright: the start frame
+                     200 > 620  the right book falls: slow to start, then speeding up the whole way to the point of contact
+                     620 > 700  contact: it bounces back up 3.5 degrees, easing out
+                     700 > 770  falls back onto the left book
+                     770 > 880  a second, smaller bounce (1.1 degrees) and it settles at rest
+                     880 > 950  rest
+   - The book never rotates past rotate: 0, so it never overlaps the left book: it only ever moves back up or down onto it. */
+
+svg[data-iqon-animated="books"] [data-part="book"] {
+  transform-box: view-box;
+  transform-origin: 15.65px 19.8px;
+}
+
+svg[data-iqon-animated="books"][data-playing="true"] [data-part="book"] {
+  animation: iqon-books-fall 950ms linear;
+}
+
+@keyframes iqon-books-fall {
+  0%     { rotate: 15deg; animation-timing-function: linear; }
+  21.05% { rotate: 15deg; animation-timing-function: cubic-bezier(0.6, 0, 0.85, 0.45); }
+  65.26% { rotate: 0deg; animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1); }
+  73.68% { rotate: 3.5deg; animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.6); }
+  81.05% { rotate: 0deg; animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1); }
+  87.37% { rotate: 1.1deg; animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.6); }
+  92.63% { rotate: 0deg; animation-timing-function: linear; }
+  100%   { rotate: 0deg; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="books"] [data-part] {
+    animation: none !important;
+  }
+}

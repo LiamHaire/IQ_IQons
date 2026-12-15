@@ -1,0 +1,21 @@
+{
+  "base": "Education/books",
+  "category": "Education",
+  "description": "Animated books: both start upright, then the right book tips over and falls onto the left one, with a small bounce on contact",
+  "keywords": [
+    "books",
+    "library",
+    "reading",
+    "learning",
+    "study",
+    "fall",
+    "tip",
+    "bounce",
+    "animated"
+  ],
+  "aliases": [
+    "book-stack",
+    "library-books",
+    "falling-books"
+  ]
+}

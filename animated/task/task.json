@@ -1,7 +1,7 @@
 {
   "base": "Workflow & productivity/task",
   "category": "Workflow & productivity",
-  "description": "Animated task: the tick wipes away, the clipboard shrinks and pops back up, and the tick draws in again",
+  "description": "Animated task: the tick wipes away, the clipboard shrinks, then stretches back up past its size as the tick draws in again",
   "keywords": [
     "task",
     "tasks",

@@ -1,0 +1,22 @@
+{
+  "base": "Analytics & reports/chart-bar",
+  "category": "Analytics & reports",
+  "description": "Animated bar chart: the bars resize in opposite directions to their neighbours, settle with a small bounce, then return to the resting chart",
+  "keywords": [
+    "chart",
+    "bar chart",
+    "bars",
+    "graph",
+    "analytics",
+    "statistics",
+    "resize",
+    "bounce",
+    "animated"
+  ],
+  "aliases": [
+    "bar-chart",
+    "bar-graph",
+    "stats",
+    "analytics"
+  ]
+}

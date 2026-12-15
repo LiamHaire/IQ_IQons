@@ -1,6 +1,6 @@
 import { Landing } from "../components/Landing";
-import { loadManifest } from "../lib/load";
+import { loadAnimated, loadManifest } from "../lib/load";
 
 export default function Page() {
-  return <Landing manifest={loadManifest()} />;
+  return <Landing manifest={loadManifest()} animated={loadAnimated()} />;
 }

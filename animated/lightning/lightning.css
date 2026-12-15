@@ -1,0 +1,43 @@
+/* Lightning: the bolt shoots in diagonally from the top-right corner of the frame, then flickers to 25% opacity three times.
+   One-shot, 800ms; both animations run 800ms so animationend fires together; plays only while data-playing="true".
+   - The 24x24 frame clips the entry (overflow is NOT visible). The bolt spans x 4..20, y 2..22, so starting 22 right and 22 up puts it
+     fully outside the frame (its left edge at x 26, its bottom tip at y 0). It travels along the diagonal to its resting place.
+   - Timeline (ms):  0 > 256    shoots in from the top-right: a firm start, easing to a stop
+                     272 > 736  three flickers, each 176ms apart: 28ms down to 0.25, held 52ms, 28ms back to 1, then a 68ms gap
+                     736 > 800  rest at full opacity
+   - Opacity never goes below 0.25, so the bolt never fully disappears during the flicker. */
+
+svg[data-iqon-animated="lightning"][data-playing="true"] [data-part="icon"] {
+  animation:
+    iqon-lightning-shoot 800ms linear,
+    iqon-lightning-flicker 800ms linear;
+}
+
+@keyframes iqon-lightning-shoot {
+  0%   { translate: 22px -22px; animation-timing-function: cubic-bezier(0.3, 0.4, 0.25, 1); }
+  32%  { translate: 0 0; }
+  100% { translate: 0 0; }
+}
+
+@keyframes iqon-lightning-flicker {
+  0%    { opacity: 1; }
+  34%   { opacity: 1; }
+  37.5% { opacity: 0.25; }
+  44%   { opacity: 0.25; }
+  47.5% { opacity: 1; }
+  56%   { opacity: 1; }
+  59.5% { opacity: 0.25; }
+  66%   { opacity: 0.25; }
+  69.5% { opacity: 1; }
+  78%   { opacity: 1; }
+  81.5% { opacity: 0.25; }
+  88%   { opacity: 0.25; }
+  91.5% { opacity: 1; }
+  100%  { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="lightning"] [data-part] {
+    animation: none !important;
+  }
+}

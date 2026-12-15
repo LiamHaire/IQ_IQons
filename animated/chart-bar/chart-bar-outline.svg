@@ -1,0 +1,10 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path data-part="baseline" d="M3.75 19.5H20.25C20.6642 19.5 21 19.8358 21 20.25C21 20.6642 20.6642 21 20.25 21H3.75C3.33579 21 3 20.6642 3 20.25C3 19.8358 3.33579 19.5 3.75 19.5Z" fill="currentColor"/>
+<rect data-part="left-wall" x="3.75" y="12.15" width="1.5" height="7.6" fill="currentColor"/>
+<rect data-part="wall-lm" x="8.75" y="4.65" width="1.5" height="15.1" fill="currentColor"/>
+<rect data-part="wall-mr" x="13.75" y="4.65" width="1.5" height="15.1" fill="currentColor"/>
+<rect data-part="right-wall" x="18.75" y="9.15" width="1.5" height="10.6" fill="currentColor"/>
+<path data-part="left-cap" d="M3.75 12.25A1.75 1.75 0 0 1 5.5 10.5H8.5A1.75 1.75 0 0 1 10.25 12.25ZM5.25 12.25A0.25 0.25 0 0 1 5.5 12H8.5A0.25 0.25 0 0 1 8.75 12.25Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+<path data-part="mid-cap" d="M8.75 4.75A1.75 1.75 0 0 1 10.5 3H13.5A1.75 1.75 0 0 1 15.25 4.75ZM10.25 4.75A0.25 0.25 0 0 1 10.5 4.5H13.5A0.25 0.25 0 0 1 13.75 4.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+<path data-part="right-cap" d="M13.75 9.25A1.75 1.75 0 0 1 15.5 7.5H18.5A1.75 1.75 0 0 1 20.25 9.25ZM15.25 9.25A0.25 0.25 0 0 1 15.5 9H18.5A0.25 0.25 0 0 1 18.75 9.25Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+</svg>

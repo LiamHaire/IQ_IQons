@@ -1,0 +1,98 @@
+/* Task: timed and shaped from the Iconly "shopping bag check" preview (measured frame by frame, 20ms steps).
+   The tick wipes away, the clipboard shrinks and holds, then stretches tall and wide past its size while the tick draws in, and settles.
+   One-shot, 840ms; every animation runs 840ms so animationend fires together; plays only while data-playing="true".
+   - The tick is the original path from the Task icon, unchanged, so it is the same shape at rest and mid-animation. It is erased and drawn
+     with clip-path: inset() wipes from its left tip to its right, which fits its shape (left arm, bottom point, long arm: x only increases).
+   - The clipboard scales about (12, 14), the point the Iconly bag scales about, with x and y scaled separately: its height leads its width.
+   - Timeline (ms):  0 > 100    tick wipes away, left to right; the clipboard starts to shrink at 40
+                     40 > 200   clipboard shrinks to 0.82 (x) / 0.82 (y)
+                     200 > 280  hold, small and tickless
+                     280 > 420  height grows 0.815 > 1.13 (width held at 0.82 until 360, then it follows)
+                     370 > 495  tick wipes in, left to right, finishing as the clipboard reaches its widest
+                     420 > 500  width grows 1.0 > 1.128, height peaks at 1.13 (420 to 440), then eases down
+                     500 > 700  both ease down through 1.0 to a small dip (0.99 / 0.985), 800 back to 1.0, rest at 840
+   - The clipboard is 16 x 20 (x 4..20, y 2..22). Scaled about (12, 14) at the 1.13 peak it spans y 0.4..23.0 and, at 1.128, x 3..21, so it
+     stays inside the 24x24 frame. (About (12, 14) the most it could grow vertically is 1.16.)
+   - Fill weight: the tick is a hole in the clipboard, which cannot be wiped. A cover of the same colour and the identical shape
+     (data-part="tick-cover") wipes in over the hole as the tick is erased, and wipes out the same way as it is drawn. It is hidden at rest. */
+
+svg[data-iqon-animated="task"] [data-part="icon"] {
+  transform-box: view-box;
+  transform-origin: 12px 14px;
+}
+
+svg[data-iqon-animated="task"] [data-part="tick-cover"] {
+  clip-path: inset(-6% 100% -6% 0%) fill-box;
+}
+
+svg[data-iqon-animated="task"][data-playing="true"] [data-part="icon"] {
+  animation: iqon-task-icon 840ms linear;
+}
+
+svg[data-iqon-animated="task"][data-playing="true"] [data-part="tick"] {
+  animation: iqon-task-tick 840ms linear;
+}
+
+svg[data-iqon-animated="task"][data-playing="true"] [data-part="tick-cover"] {
+  animation: iqon-task-cover 840ms linear;
+}
+
+@keyframes iqon-task-icon {
+  0%     { scale: 1 1; }
+  4.76%  { scale: 1 1; }
+  7.14%  { scale: 0.99 0.985; }
+  9.52%  { scale: 0.975 0.97; }
+  11.9%  { scale: 0.93 0.925; }
+  14.29% { scale: 0.885 0.88; }
+  16.67% { scale: 0.852 0.853; }
+  19.05% { scale: 0.838 0.83; }
+  21.43% { scale: 0.828 0.822; }
+  23.81% { scale: 0.82 0.818; }
+  33.33% { scale: 0.82 0.815; }
+  35.71% { scale: 0.82 0.835; }
+  38.1%  { scale: 0.82 0.88; }
+  40.48% { scale: 0.82 0.94; }
+  42.86% { scale: 0.82 1.02; }
+  45.24% { scale: 0.862 1.075; }
+  47.62% { scale: 0.945 1.115; }
+  50%    { scale: 1 1.13; }
+  52.38% { scale: 1.064 1.13; }
+  54.76% { scale: 1.106 1.115; }
+  57.14% { scale: 1.128 1.105; }
+  59.52% { scale: 1.128 1.08; }
+  61.9%  { scale: 1.128 1.06; }
+  64.29% { scale: 1.115 1.045; }
+  66.67% { scale: 1.088 1.027; }
+  69.05% { scale: 1.07 1.012; }
+  71.43% { scale: 1.052 1; }
+  73.81% { scale: 1.034 0.995; }
+  76.19% { scale: 1.022 0.99; }
+  78.57% { scale: 1.01 0.986; }
+  80.95% { scale: 1 0.985; }
+  83.33% { scale: 0.992 0.985; }
+  90.48% { scale: 0.99 0.988; }
+  95.24% { scale: 0.995 0.998; }
+  100%   { scale: 1 1; }
+}
+
+@keyframes iqon-task-tick {
+  0%     { clip-path: inset(-6% -4% -6% -4%) fill-box; animation-timing-function: cubic-bezier(0.4, 0, 0.8, 0.8); }
+  11.9%  { clip-path: inset(-6% 0% -6% 100%) fill-box; animation-timing-function: linear; }
+  44.05% { clip-path: inset(-6% 100% -6% 0%) fill-box; animation-timing-function: cubic-bezier(0.6, 0, 0.3, 1); }
+  58.93% { clip-path: inset(-6% -4% -6% -4%) fill-box; }
+  100%   { clip-path: inset(-6% -4% -6% -4%) fill-box; }
+}
+
+@keyframes iqon-task-cover {
+  0%     { clip-path: inset(-6% 100% -6% 0%) fill-box; animation-timing-function: cubic-bezier(0.4, 0, 0.8, 0.8); }
+  11.9%  { clip-path: inset(-6% -4% -6% -4%) fill-box; }
+  44.05% { clip-path: inset(-6% -4% -6% -4%) fill-box; animation-timing-function: cubic-bezier(0.6, 0, 0.3, 1); }
+  58.93% { clip-path: inset(-6% 0% -6% 100%) fill-box; }
+  100%   { clip-path: inset(-6% 0% -6% 100%) fill-box; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="task"] [data-part] {
+    animation: none !important;
+  }
+}
