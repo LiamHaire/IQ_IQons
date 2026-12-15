@@ -1,0 +1,22 @@
+{
+  "base": "Workflow & productivity/task",
+  "category": "Workflow & productivity",
+  "description": "Animated task: the tick wipes away, the clipboard shrinks and pops back up, and the tick draws in again",
+  "keywords": [
+    "task",
+    "tasks",
+    "clipboard",
+    "complete",
+    "completed",
+    "done",
+    "tick",
+    "check",
+    "to-do",
+    "animated"
+  ],
+  "aliases": [
+    "task-done",
+    "task-complete",
+    "todo-done"
+  ]
+}

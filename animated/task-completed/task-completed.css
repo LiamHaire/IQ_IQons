@@ -1,0 +1,67 @@
+/* Task completed: modelled on the Iconly "shopping bag check". The tick wipes away, the clipboard shrinks, then pops back up
+   with a slight overshoot while the tick draws in, and settles. One-shot, 900ms; every animation runs 900ms so animationend fires together;
+   plays only while data-playing="true".
+   - The tick is the original path from the Task icon, unchanged, so it is the same shape at rest and mid-animation. It is erased and drawn
+     with clip-path: inset() wipes from its left tip to its right, which fits its shape (left arm, bottom point, long arm: x only increases).
+   - Timeline (ms):  0 clipboard 1.0, tick whole
+                     0 > 117  tick wipes away, left to right
+                     0 > 252  clipboard shrinks to 0.82
+                     252 > 432 clipboard pops back up: an ease-in with overshoot to 1.08 that peaks at about 1.1 around 390ms
+                     306 > 468 tick wipes in, left to right (starts as the clipboard starts to grow, done just after it peaks)
+                     432 > 576 clipboard settles with a small dip (0.985), 720 at 1.0, then holds until 900
+   - The clipboard is 16 x 20 (x 4..20, y 2..22) and scales about the frame centre (12, 12). At the 1.1 peak it spans y 1..23, inside
+     the 24x24 frame, and shrinking only makes it smaller. (The most it could grow is 1.2.)
+   - Fill weight: the tick is a hole in the clipboard, which cannot be wiped. A cover of the same colour and the identical shape
+     (data-part="tick-cover") wipes in over the hole as the tick is erased, and wipes out the same way as it is drawn. It is hidden at rest. */
+
+svg[data-iqon-animated="task-completed"] [data-part="icon"] {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+svg[data-iqon-animated="task-completed"] [data-part="tick-cover"] {
+  clip-path: inset(-6% 100% -6% 0%) fill-box;
+}
+
+svg[data-iqon-animated="task-completed"][data-playing="true"] [data-part="icon"] {
+  animation: iqon-task-completed-icon 900ms linear;
+}
+
+svg[data-iqon-animated="task-completed"][data-playing="true"] [data-part="tick"] {
+  animation: iqon-task-completed-tick 900ms linear;
+}
+
+svg[data-iqon-animated="task-completed"][data-playing="true"] [data-part="tick-cover"] {
+  animation: iqon-task-completed-cover 900ms linear;
+}
+
+@keyframes iqon-task-completed-icon {
+  0%   { scale: 1;     animation-timing-function: cubic-bezier(0.45, 0, 0.3, 1); }
+  28%  { scale: 0.82;  animation-timing-function: cubic-bezier(0.3, 0, 0.35, 1.45); }
+  48%  { scale: 1.08;  animation-timing-function: cubic-bezier(0.45, 0, 0.3, 1); }
+  64%  { scale: 0.985; animation-timing-function: cubic-bezier(0.45, 0, 0.3, 1); }
+  80%  { scale: 1; }
+  100% { scale: 1; }
+}
+
+@keyframes iqon-task-completed-tick {
+  0%   { clip-path: inset(-6% -4% -6% -4%) fill-box; animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6); }
+  13%  { clip-path: inset(-6% 0% -6% 100%) fill-box; animation-timing-function: linear; }
+  34%  { clip-path: inset(-6% 100% -6% 0%) fill-box; animation-timing-function: cubic-bezier(0.35, 0.3, 0.3, 1); }
+  52%  { clip-path: inset(-6% -4% -6% -4%) fill-box; }
+  100% { clip-path: inset(-6% -4% -6% -4%) fill-box; }
+}
+
+@keyframes iqon-task-completed-cover {
+  0%   { clip-path: inset(-6% 100% -6% 0%) fill-box; animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6); }
+  13%  { clip-path: inset(-6% -4% -6% -4%) fill-box; }
+  34%  { clip-path: inset(-6% -4% -6% -4%) fill-box; animation-timing-function: cubic-bezier(0.35, 0.3, 0.3, 1); }
+  52%  { clip-path: inset(-6% 0% -6% 100%) fill-box; }
+  100% { clip-path: inset(-6% 0% -6% 100%) fill-box; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="task-completed"] [data-part] {
+    animation: none !important;
+  }
+}
