@@ -1,0 +1,24 @@
+{
+  "base": "Settings & admin/customise",
+  "category": "Settings & admin",
+  "description": "Animated customise sliders: the left knob slides up, the middle down, then the right up, then they return in reverse order",
+  "keywords": [
+    "customise",
+    "customize",
+    "sliders",
+    "slide",
+    "sliding",
+    "adjust",
+    "preferences",
+    "settings",
+    "tune",
+    "controls",
+    "animated"
+  ],
+  "aliases": [
+    "sliders",
+    "adjust-settings",
+    "preferences-sliders",
+    "tune"
+  ]
+}

@@ -1,0 +1,14 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line data-part="line-0" x1="6" y1="3.75" x2="6" y2="20.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="7 4.5 5 100"/>
+<line data-part="line-1" x1="12" y1="3.75" x2="12" y2="20.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="1 4.5 11 100"/>
+<line data-part="line-2" x1="18" y1="3.75" x2="18" y2="20.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="10 4.5 2 100"/>
+<g data-part="knob-0">
+  <circle cx="6" cy="13" r="2.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</g>
+<g data-part="knob-1">
+  <circle cx="12" cy="7" r="2.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</g>
+<g data-part="knob-2">
+  <circle cx="18" cy="16" r="2.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</g>
+</svg>
