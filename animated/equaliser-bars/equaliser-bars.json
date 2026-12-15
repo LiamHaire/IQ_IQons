@@ -1,0 +1,31 @@
+{
+  "category": "Loading",
+  "description": "Looping loader: five bars rise and fall at their own pace like an audio equaliser, the tallest always brightest",
+  "loop": true,
+  "keywords": [
+    "loading",
+    "loader",
+    "spinner",
+    "progress",
+    "waiting",
+    "thinking",
+    "equaliser",
+    "equalizer",
+    "audio",
+    "sound",
+    "music",
+    "levels",
+    "spectrum",
+    "soundwave",
+    "bars",
+    "ai",
+    "animated"
+  ],
+  "aliases": [
+    "equalizer",
+    "audio-bars",
+    "sound-bars",
+    "levels",
+    "soundwave"
+  ]
+}

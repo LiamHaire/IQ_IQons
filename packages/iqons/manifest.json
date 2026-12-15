@@ -14,10 +14,9 @@
       "id": "acbs",
       "category": "Health",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "ACBS lettering, marking items on the Advisory Committee on Borderline Substances list for prescribing",
       "keywords": [
         "acbs",
@@ -1493,10 +1492,9 @@
       "id": "check",
       "category": "Workflow & productivity",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Tick mark, for confirming, completing or marking something as correct",
       "keywords": [
         "check",
@@ -1841,10 +1839,9 @@
       "id": "cross",
       "category": "Workflow & productivity",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Cross mark, for rejecting, cancelling or marking something as incorrect",
       "keywords": [
         "cross",
@@ -2163,10 +2160,9 @@
       "id": "dots-three-horizontal",
       "category": "Navigation",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Three dots in a row, for a more-actions menu",
       "keywords": [
         "ellipsis",
@@ -2194,10 +2190,9 @@
       "id": "dots-three-vertical",
       "category": "Navigation",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Three dots in a column, for a more-actions menu",
       "keywords": [
         "ellipsis",
@@ -2220,10 +2215,9 @@
       "id": "download",
       "category": "Documents & content",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Arrow pointing down into a tray, for downloading or saving a file to your device",
       "keywords": [
         "download",
@@ -3794,10 +3788,9 @@
       "id": "menu",
       "category": "Navigation",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Three horizontal lines, the hamburger menu",
       "keywords": [
         "menu",
@@ -3924,10 +3917,9 @@
       "id": "minus",
       "category": "Data Actions",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Minus sign, to subtract or remove",
       "keywords": [
         "subtract",
@@ -4408,10 +4400,9 @@
       "id": "plus",
       "category": "Data Actions",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Plus sign, to add or create",
       "keywords": [
         "add",
@@ -5251,10 +5242,9 @@
       "id": "signature",
       "category": "Finance",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Handwritten signature scrawl on a line, for signing or approving a document",
       "keywords": [
         "signature",
@@ -5303,10 +5293,9 @@
       "id": "sls",
       "category": "Health",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "SLS lettering, marking items on the Selected List Scheme for prescribing",
       "keywords": [
         "sls",
@@ -6229,10 +6218,9 @@
       "id": "upload",
       "category": "Documents & content",
       "weights": [
-        "regular",
-        "fill",
-        "duotone"
+        "regular"
       ],
+      "uniformWeights": true,
       "description": "Arrow pointing up out of a tray, for uploading or importing a file from your device",
       "keywords": [
         "upload",

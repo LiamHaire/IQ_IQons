@@ -1,0 +1,23 @@
+{
+  "base": "Communications/paper-plane",
+  "category": "Communications",
+  "description": "Animated paper plane that flies out to the right and springs back in from the left to confirm something was sent",
+  "keywords": [
+    "sent",
+    "send",
+    "paper plane",
+    "delivered",
+    "submit",
+    "dispatch",
+    "fly",
+    "bounce",
+    "spring",
+    "animated"
+  ],
+  "aliases": [
+    "send",
+    "sent",
+    "message-sent",
+    "delivered"
+  ]
+}

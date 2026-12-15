@@ -1,0 +1,129 @@
+/* Bell ringing: fast, organic ring over 1.5s, modelled on a ringing-bell reference. A burst of four quick swings of
+   uneven size, a pop to 1.1 as the swing calms, then one slow swing and a damped settle with a tiny overshoot.
+   - [data-part="bell"] swings and pops about the pivot (12, 2); the clapper rotates about the same pivot out of phase
+     with the body, so it lags each swing and overshoots on the way back.
+   - The marks tilt with the bell (same pivot) at 60% of its angle, so each arc stays roughly parallel to the bell's
+     side. They do not ride the pop and get no outward nudge, which keeps every arc inside the 24x24 frame, stroke
+     included, for the whole animation (arcs reach x 0.34..23.87; the clapper touches y=24.0 at the top of the pop).
+   - The marks flash on the side the bell is swinging towards: positive rotation swings the body left, so left at
+     11/22.7/40% and right at 17/28%, brightness following the swing size.
+   - Every animation runs 1.5s so animationend fires together. Plays only while data-playing="true". */
+
+svg[data-iqon-animated="bell-ringing"] {
+  overflow: visible;
+}
+
+svg[data-iqon-animated="bell-ringing"] [data-part="bell"],
+svg[data-iqon-animated="bell-ringing"] [data-part="clapper"],
+svg[data-iqon-animated="bell-ringing"] [data-part^="marks"] {
+  transform-box: view-box;
+  transform-origin: 12px 2px;
+}
+
+svg[data-iqon-animated="bell-ringing"][data-playing="true"] [data-part="bell"] {
+  animation:
+    iqon-bell-ringing-swing 1.5s ease-in-out,
+    iqon-bell-ringing-grow 1.5s ease-in-out;
+}
+
+svg[data-iqon-animated="bell-ringing"][data-playing="true"] [data-part="clapper"] {
+  animation: iqon-bell-ringing-clapper 1.5s ease-in-out;
+}
+
+svg[data-iqon-animated="bell-ringing"][data-playing="true"] [data-part="marks-left"] {
+  animation:
+    iqon-bell-ringing-marks-left 1.5s ease-in-out,
+    iqon-bell-ringing-marks-swing 1.5s ease-in-out;
+}
+
+svg[data-iqon-animated="bell-ringing"][data-playing="true"] [data-part="marks-right"] {
+  animation:
+    iqon-bell-ringing-marks-right 1.5s ease-in-out,
+    iqon-bell-ringing-marks-swing 1.5s ease-in-out;
+}
+
+@keyframes iqon-bell-ringing-swing {
+  0%      { rotate: 0deg; }
+  5.667%  { rotate: 4.3deg; }
+  11%     { rotate: 9.5deg; }
+  17%     { rotate: -12.4deg; }
+  22.667% { rotate: 9.5deg; }
+  28%     { rotate: -12.8deg; }
+  40%     { rotate: 7.6deg; }
+  53.333% { rotate: 1.4deg; }
+  65.333% { rotate: -0.8deg; }
+  83.333% { rotate: 0.1deg; }
+  100%    { rotate: 0deg; }
+}
+
+/* The swing at 60%. */
+@keyframes iqon-bell-ringing-marks-swing {
+  0%      { rotate: 0deg; }
+  5.667%  { rotate: 2.58deg; }
+  11%     { rotate: 5.7deg; }
+  17%     { rotate: -7.44deg; }
+  22.667% { rotate: 5.7deg; }
+  28%     { rotate: -7.68deg; }
+  40%     { rotate: 4.56deg; }
+  53.333% { rotate: 0.84deg; }
+  65.333% { rotate: -0.48deg; }
+  83.333% { rotate: 0.06deg; }
+  100%    { rotate: 0deg; }
+}
+
+@keyframes iqon-bell-ringing-grow {
+  0%      { scale: 1; }
+  22.667% { scale: 1; }
+  36%     { scale: 1.1; }
+  50.667% { scale: 1.006; }
+  61.333% { scale: 0.978; }
+  82.667% { scale: 1.004; }
+  100%    { scale: 1; }
+}
+
+/* Clapper angle relative to the body: roughly opposite to the body's angular velocity, so it trails each swing and
+   flips past centre as the body reverses. */
+@keyframes iqon-bell-ringing-clapper {
+  0%      { rotate: 0deg; }
+  5%      { rotate: -3deg; }
+  14%     { rotate: 4.5deg; }
+  20%     { rotate: -5deg; }
+  25.333% { rotate: 5deg; }
+  34%     { rotate: -4deg; }
+  46%     { rotate: 2.4deg; }
+  59%     { rotate: -1.4deg; }
+  72%     { rotate: 0.6deg; }
+  86%     { rotate: -0.2deg; }
+  100%    { rotate: 0deg; }
+}
+
+@keyframes iqon-bell-ringing-marks-left {
+  0%      { opacity: 0; }
+  7.5%    { opacity: 0; }
+  11%     { opacity: 1; }
+  17%     { opacity: 0; }
+  19.5%   { opacity: 0; }
+  22.667% { opacity: 1; }
+  28%     { opacity: 0; }
+  36%     { opacity: 0; }
+  40%     { opacity: 0.7; }
+  47%     { opacity: 0; }
+  100%    { opacity: 0; }
+}
+
+@keyframes iqon-bell-ringing-marks-right {
+  0%    { opacity: 0; }
+  12.5% { opacity: 0; }
+  17%   { opacity: 1; }
+  23%   { opacity: 0; }
+  25%   { opacity: 0; }
+  28%   { opacity: 1; }
+  34%   { opacity: 0; }
+  100%  { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="bell-ringing"] [data-part] {
+    animation: none !important;
+  }
+}

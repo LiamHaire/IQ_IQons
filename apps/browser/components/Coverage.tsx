@@ -20,7 +20,7 @@ export function Coverage({ manifest, required }: { manifest: ManifestIcon[]; req
       .filter((r) => !productOnly || r.scope === "product")
       .map((r) => {
         const hit = have.get(r.name);
-        return { ...r, built: !!hit, weights: hit?.icon.weights ?? [], builtAs: hit && hit.asName !== r.name ? hit.asName : null };
+        return { ...r, built: !!hit, weights: hit?.icon.uniformWeights ? ["same at every weight"] : hit?.icon.weights ?? [], builtAs: hit && hit.asName !== r.name ? hit.asName : null };
       });
   }, [manifest, required, productOnly]);
 

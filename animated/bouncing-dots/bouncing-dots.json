@@ -1,0 +1,24 @@
+{
+  "category": "Loading",
+  "description": "Looping loader: three dots take turns hopping along a row, two low hops and one high leap over the others",
+  "loop": true,
+  "keywords": [
+    "loading",
+    "loader",
+    "spinner",
+    "progress",
+    "waiting",
+    "thinking",
+    "bouncing",
+    "hopping",
+    "orbital",
+    "dots",
+    "animated"
+  ],
+  "aliases": [
+    "orbital-dots",
+    "dot-loader",
+    "bounce",
+    "typing"
+  ]
+}

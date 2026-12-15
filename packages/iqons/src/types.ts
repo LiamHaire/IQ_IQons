@@ -11,3 +11,10 @@ export interface IconProps extends ComponentPropsWithoutRef<"svg">, RefAttribute
 }
 
 export type Icon = ForwardRefExoticComponent<IconProps>;
+
+export interface AnimatedIconProps extends IconProps {
+  /** Plays the animation once when set to true. Set it back to false (e.g. from onAnimationEnd) to allow a replay. */
+  playing?: boolean;
+}
+
+export type AnimatedIcon = ForwardRefExoticComponent<AnimatedIconProps>;

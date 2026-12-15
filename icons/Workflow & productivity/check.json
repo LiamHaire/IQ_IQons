@@ -15,5 +15,6 @@
     "checkmark",
     "tick-mark",
     "done"
-  ]
+  ],
+  "uniformWeights": true
 }

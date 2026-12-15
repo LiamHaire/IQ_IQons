@@ -12,7 +12,8 @@ export function loadRequired(): RequiredIcon[] {
   return JSON.parse(readFileSync(join(repoRoot, "coverage/ix-required.json"), "utf8")).icons;
 }
 
-// Animated icons live in animated/<id>/<id>-{outline,fill,duotone}.svg + <id>.json, outside the flat icon pipeline.
+// Animated icons live in animated/<id>/, outside the flat icon pipeline. This reads only the <id>.json metadata;
+// the artwork and animation come from the generated <Name>Animation components in @iq/iqons/animated.
 export function loadAnimated(): AnimatedIcon[] {
   const dir = join(repoRoot, "animated");
   if (!existsSync(dir)) return [];
@@ -21,11 +22,6 @@ export function loadAnimated(): AnimatedIcon[] {
     .sort()
     .map((id) => {
       const side = JSON.parse(readFileSync(join(dir, id, `${id}.json`), "utf8"));
-      const svgs: AnimatedIcon["svgs"] = {};
-      for (const [weight, file] of [["regular", "outline"], ["fill", "fill"], ["duotone", "duotone"]] as const) {
-        const p = join(dir, id, `${id}-${file}.svg`);
-        if (existsSync(p)) svgs[weight] = readFileSync(p, "utf8");
-      }
-      return { id, base: side.base ?? "", category: side.category ?? "Uncategorised", description: side.description ?? "", keywords: side.keywords ?? [], aliases: side.aliases ?? [], svgs };
+      return { id, base: side.base ?? "", category: side.category ?? "Uncategorised", description: side.description ?? "", keywords: side.keywords ?? [], aliases: side.aliases ?? [], loop: side.loop === true };
     });
 }

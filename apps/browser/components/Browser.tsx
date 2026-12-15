@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { WEIGHT_LABELS } from "../lib/types";
+import { WEIGHT_LABELS, hasWeight } from "../lib/types";
 import type { AnimatedIcon, DisplayWeight, ManifestIcon, RequiredIcon } from "../lib/types";
 import { AnimatedBrowser } from "./AnimatedBrowser";
 import { IconDetail } from "./IconDetail";
@@ -72,6 +72,8 @@ export function Browser({ icons: manifest, required, animated = [], initialTab =
           sizeSteps={SIZE_STEPS}
           sizeIndex={sizeIndex}
           onSizeIndexChange={setSizeIndex}
+          dark={dark}
+          onToggleTheme={toggleTheme}
         />
       ) : (
         <div className="flex flex-1 min-h-0">
@@ -167,7 +169,7 @@ export function Browser({ icons: manifest, required, animated = [], initialTab =
 
 function IconCard({ icon, weight, size, onClick }: { icon: ManifestIcon; weight: DisplayWeight; size: number; onClick: () => void }) {
   const Cmp = icons[icon.name];
-  const fallback = !icon.weights.includes(weight);
+  const fallback = !hasWeight(icon, weight);
   return (
     <button
       onClick={onClick}

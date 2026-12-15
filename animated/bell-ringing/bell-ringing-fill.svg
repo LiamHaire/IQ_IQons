@@ -1,8 +1,16 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g data-part="bell">
 <g data-part="body">
 <path d="M12 2C15.5898 2 18.5 4.79515 18.5 8.24316V17H19.25C19.6642 17 20 17.3358 20 17.75C20 18.1642 19.6642 18.5 19.25 18.5H4.75C4.33579 18.5 4 18.1642 4 17.75C4 17.3358 4.33579 17 4.75 17H5.5V8.24316C5.50004 4.79515 8.41018 2 12 2Z" fill="currentColor"/>
 </g>
 <g data-part="clapper">
 <path d="M14 20C14 20.2626 13.9482 20.523 13.8477 20.7656C13.7471 21.0082 13.5997 21.2284 13.4141 21.4141C13.2284 21.5997 13.0082 21.7471 12.7656 21.8477C12.523 21.9482 12.2626 22 12 22C11.7374 22 11.477 21.9482 11.2344 21.8477C10.9918 21.7471 10.7716 21.5997 10.5859 21.4141C10.4003 21.2284 10.2529 21.0082 10.1523 20.7656C10.0518 20.523 10 20.2626 10 20H14Z" fill="currentColor"/>
+</g>
+</g>
+<g data-part="marks-left" opacity="0">
+<path d="M2.7 6Q0.3 9 2.7 12" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+</g>
+<g data-part="marks-right" opacity="0">
+<path d="M21.3 6Q23.7 9 21.3 12" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
 </g>
 </svg>

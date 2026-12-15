@@ -1,0 +1,24 @@
+{
+  "category": "Loading",
+  "description": "Looping loader: a 3x3 grid of dots where three are lit at a time and the lit dots twinkle across the grid",
+  "loop": true,
+  "keywords": [
+    "loading",
+    "loader",
+    "spinner",
+    "progress",
+    "waiting",
+    "thinking",
+    "twinkle",
+    "dots",
+    "grid",
+    "ai",
+    "animated"
+  ],
+  "aliases": [
+    "loading-dots",
+    "thinking",
+    "spinner",
+    "loader"
+  ]
+}

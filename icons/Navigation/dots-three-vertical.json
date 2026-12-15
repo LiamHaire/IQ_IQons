@@ -13,5 +13,6 @@
     "more-vertical",
     "kebab",
     "ellipsis-vertical"
-  ]
+  ],
+  "uniformWeights": true
 }

@@ -30,7 +30,7 @@ function parseAttrs(str) {
   return attrs;
 }
 
-function parseTree(markup, errors) {
+export function parseTree(markup, errors) {
   const root = { tag: "#root", attrs: {}, children: [] };
   const stack = [root];
   const re = /<(\/?)([A-Za-z][\w:.-]*)((?:"[^"]*"|'[^']*'|[^'">])*?)(\/?)>/g;

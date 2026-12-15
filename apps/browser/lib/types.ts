@@ -3,11 +3,16 @@ export type ManifestIcon = {
   id: string;
   category: string;
   weights: string[];
+  /** Deliberately one drawing at every weight (e.g. minus, menu), so no weight is a fallback. */
+  uniformWeights?: boolean;
   description: string;
   keywords: string[];
   aliases: string[];
   replaces: string[];
 };
+
+export const hasWeight = (icon: Pick<ManifestIcon, "weights" | "uniformWeights">, weight: string) =>
+  icon.uniformWeights === true || icon.weights.includes(weight);
 
 export type RequiredIcon = { name: string; phosphor: string; uses: number; scope: string };
 
@@ -26,5 +31,6 @@ export type AnimatedIcon = {
   description: string;
   keywords: string[];
   aliases: string[];
-  svgs: Partial<Record<DisplayWeight, string>>;
+  /** A loader: it runs for as long as it is playing and never ends on its own, so the app has to stop it. */
+  loop?: boolean;
 };

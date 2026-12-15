@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { WEIGHT_LABELS } from "../lib/types";
+import { WEIGHT_LABELS, hasWeight } from "../lib/types";
 import type { DisplayWeight, ManifestIcon } from "../lib/types";
 import { Chip } from "./Chip";
+import { CodeTabs } from "./CodeTabs";
+import { PACKAGE, installTabs } from "../lib/snippets";
 import { icons } from "../lib/icons";
 import { displayName } from "../lib/display-name";
 
@@ -66,7 +68,7 @@ export function IconDetail({ icon, initialWeight, dark, onToggleTheme, onClose }
             {WEIGHTS.map((w) => (
               <Chip key={w} active={weight === w} onClick={() => setWeight(w)}>
                 {WEIGHT_LABELS[w]}
-                {!icon.weights.includes(w) ? " (fallback)" : ""}
+                {!hasWeight(icon, w) ? " (fallback)" : ""}
               </Chip>
             ))}
           </div>
@@ -114,38 +116,16 @@ export function IconDetail({ icon, initialWeight, dark, onToggleTheme, onClose }
           ))}
         </div>
 
-        <Snippet label="Import" code={`import { ${icon.name} } from "@iq/iqons";`} />
-        <Snippet label="Use" code={usage} />
-        <Snippet label="SVG" code={svg} />
+        <CodeTabs
+          label="Use"
+          tabs={[
+            { id: "react", label: "React", code: `import { ${icon.name} } from "${PACKAGE}";\n\n${usage}`, accent: icon.name },
+            ...installTabs(),
+            { id: "svg", label: "SVG", code: svg, scroll: true },
+          ]}
+        />
       </div>
     </div>
   );
 }
 
-function Snippet({ label, code }: { label: string; code: string }) {
-  const [copied, setCopied] = useState(false);
-  return (
-    <div className="mt-5">
-      <div className="flex items-center justify-between mb-2">
-        <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>{label}</p>
-        <button
-          onClick={async () => {
-            await navigator.clipboard.writeText(code);
-            setCopied(true);
-            setTimeout(() => setCopied(false), 1200);
-          }}
-          className="text-xs"
-          style={{ color: "var(--text-link)", background: "none", border: "none", cursor: "pointer" }}
-        >
-          {copied ? "Copied" : "Copy"}
-        </button>
-      </div>
-      <pre
-        className="custom-scroll text-xs overflow-x-auto rounded-lg px-3 py-2.5"
-        style={{ background: "var(--surface)", border: "1px solid var(--border-default)", color: "var(--text-primary)", fontFamily: "var(--font-geist-mono), monospace", whiteSpace: "pre-wrap", wordBreak: "break-all" }}
-      >
-        {code}
-      </pre>
-    </div>
-  );
-}

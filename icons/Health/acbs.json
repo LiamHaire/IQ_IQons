@@ -14,5 +14,6 @@
     "borderline-substances",
     "acbs-item",
     "acbs-product"
-  ]
+  ],
+  "uniformWeights": true
 }

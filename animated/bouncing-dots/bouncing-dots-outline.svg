@@ -1,0 +1,5 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle data-part="dot-a" cx="5" cy="14" r="2" fill="currentColor"/>
+<circle data-part="dot-b" cx="12" cy="14" r="2" fill="currentColor"/>
+<circle data-part="dot-c" cx="19" cy="14" r="2" fill="currentColor"/>
+</svg>

@@ -14,5 +14,6 @@
     "nav-menu",
     "bars",
     "list"
-  ]
+  ],
+  "uniformWeights": true
 }

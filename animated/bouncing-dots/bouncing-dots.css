@@ -1,0 +1,100 @@
+/* Bouncing dots: a looping loader. Ported from the loading playground's option 01, "Orbital Dots", in our animated-icon style.
+   - Geometry is the Figma dot grid used by twinkling-dots: r=2 circles with centres at x 5, 12 and 19 (24x24 frame, 3px
+     padding, 18px wide content). At rest (data-playing="false", or reduced motion) they are a row at y=14.
+   - While data-playing="true" it LOOPS (animation-iteration-count: infinite) until the app sets playing back to false, so
+     animationend never fires for it and apps must not use onAnimationEnd to stop it. Stopping returns it to the resting row.
+   - Three dots, three positions (1 = x 5, 2 = x 12, 3 = x 19). The cycle is 2400ms: three 800ms hops. In each hop two dots
+     move one position right along a LOW arc and the third goes from position 3 back to position 1 along a HIGH arc,
+     over the others. After three hops every dot is back where it started, so the loop has no seam.
+       hop 1 (0-33%):   a 1>2 low,  b 2>3 low,  c 3>1 high
+       hop 2 (33-67%):  a 2>3 low,  b 3>1 high, c 1>2 low
+       hop 3 (67-100%): a 3>1 high, b 1>2 low,  c 2>3 low
+   - Scaled to the 24 frame: the dot pitch is 7 (the playground's was 10) and the arcs go up 2.77 (low) and 9 (high), so
+     pitch : low : high = 7 : 2.8 : 9, the playground's 10 : 4 : 13 (within 1%). The row sits at y=14 so the highest dot reaches
+     y=3, exactly the top padding. A row on the centre line (y=12) would leave the high arc only 7 and the leaping dot would
+     overlap the others as it passes (the dots stay 4 across while the pitch shrank from 10 to 7); at y=14 the closest two
+     dot centres get is 4.6, so they never touch, as in the playground.
+   - Each arc follows a half sine, y = -H sin(pi t): the first half eases out (sine), the second eases in (sine), within
+     about 3% of the exact curve. (The playground approximated each arc with five straight-line samples, which looks angular
+     when the icon is large.) The sideways movement is linear, as in the playground. They are two properties on the same
+     dot: `translate` for x and `transform` for y, so each has its own timing.
+   - Every dot's keyframes start and end on its resting spot. */
+
+svg[data-iqon-animated="bouncing-dots"][data-playing="true"] [data-part="dot-a"] {
+  animation:
+    iqon-bouncing-dots-a-x 2400ms linear infinite,
+    iqon-bouncing-dots-a-y 2400ms linear infinite;
+}
+
+svg[data-iqon-animated="bouncing-dots"][data-playing="true"] [data-part="dot-b"] {
+  animation:
+    iqon-bouncing-dots-b-x 2400ms linear infinite,
+    iqon-bouncing-dots-b-y 2400ms linear infinite;
+}
+
+svg[data-iqon-animated="bouncing-dots"][data-playing="true"] [data-part="dot-c"] {
+  animation:
+    iqon-bouncing-dots-c-x 2400ms linear infinite,
+    iqon-bouncing-dots-c-y 2400ms linear infinite;
+}
+
+/* x: offset from the dot's own resting x, one position = 7. a rests at 1, b at 2, c at 3. */
+@keyframes iqon-bouncing-dots-a-x {
+  0%      { translate: 0 0; }
+  33.333% { translate: 7px 0; }
+  66.667% { translate: 14px 0; }
+  100%    { translate: 0 0; }
+}
+
+@keyframes iqon-bouncing-dots-b-x {
+  0%      { translate: 0 0; }
+  33.333% { translate: 7px 0; }
+  66.667% { translate: -7px 0; }
+  100%    { translate: 0 0; }
+}
+
+@keyframes iqon-bouncing-dots-c-x {
+  0%      { translate: 0 0; }
+  33.333% { translate: -14px 0; }
+  66.667% { translate: -7px 0; }
+  100%    { translate: 0 0; }
+}
+
+/* y: one half-sine arc per hop (up on ease-out sine, down on ease-in sine). a: low, low, high. */
+@keyframes iqon-bouncing-dots-a-y {
+  0%      { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }
+  16.667% { transform: translateY(-2.77px); animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715); }
+  33.333% { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }
+  50%     { transform: translateY(-2.77px); animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715); }
+  66.667% { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }
+  83.333% { transform: translateY(-9px); animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715); }
+  100%    { transform: translateY(0); }
+}
+
+/* b: low, high, low. */
+@keyframes iqon-bouncing-dots-b-y {
+  0%      { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }
+  16.667% { transform: translateY(-2.77px); animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715); }
+  33.333% { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }
+  50%     { transform: translateY(-9px); animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715); }
+  66.667% { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }
+  83.333% { transform: translateY(-2.77px); animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715); }
+  100%    { transform: translateY(0); }
+}
+
+/* c: high, low, low. */
+@keyframes iqon-bouncing-dots-c-y {
+  0%      { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }
+  16.667% { transform: translateY(-9px); animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715); }
+  33.333% { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }
+  50%     { transform: translateY(-2.77px); animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715); }
+  66.667% { transform: translateY(0); animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1); }
+  83.333% { transform: translateY(-2.77px); animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715); }
+  100%    { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="bouncing-dots"] [data-part] {
+    animation: none !important;
+  }
+}

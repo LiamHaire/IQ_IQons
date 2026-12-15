@@ -13,5 +13,6 @@
     "sign-here",
     "e-signature",
     "signed-name"
-  ]
+  ],
+  "uniformWeights": true
 }

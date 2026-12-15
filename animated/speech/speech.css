@@ -1,0 +1,372 @@
+/* Speech: a looping loader with an obvious speech rhythm. Same bars, round ends and 18x18 box as equaliser-bars.
+   - Geometry is the same as equaliser-bars: five round-ended bars, 2 wide, x 3 7 11 15 19, centred on y=12, heights up to 18, filling the
+     18x18 content square of the 24x24 frame (3px padding all round) and never leaving it. Each bar is a vertical line y=4..20 with round
+     caps (stroke-width 2) and the bar you see is one centred dash of it, so the round ends stay true at every height; see equaliser-bars.css.
+   - Where equaliser-bars moves every bar independently, this one is built like a voice. A single loudness envelope drives all five bars:
+       * Syllables: short bursts. Each attacks fast (90ms) to a peak and decays away (about 110ms), like a spoken syllable.
+       * Words: the bursts come in groups with real pauses between them, so you hear "one two three, four five, six seven eight nine, ten".
+         Syllable peaks and loudness 0..1: 0ms 0.78, 290ms 1, 570ms 0.66, 1180ms 0.92, 1470ms 0.58, 2150ms 0.82, 2430ms 1, 2710ms 0.7, 2990ms 0.9, 3520ms 0.55. The cycle is 4000ms.
+       * Loudness: each syllable has its own, so the rhythm has stress, not a metronome.
+       * Shape: the bars take a share of the loudness of 0.4, 0.72, 1, 0.72, 0.4, so the centre bar is the tallest and the outer bars the lowest, a hill.
+       * Ripple: after the first syllable the centre bar starts each burst first and the outer bars follow (40, 20, 0, 20, 40ms),
+         and each bar peaks a little differently on every syllable (about -9% to +21%) so it is not mechanical.
+       * Pauses: between words the bars settle to a quiet level (loudness 0.12), a near flat row of short bars, then the next word starts.
+   - At rest (data-playing="false", or reduced motion) the bars are the first syllable held at its peak: heights 7.68, 11.42, 14.7, 11.42, 7.68.
+     The cycle starts on that and ends by attacking back into it, so there is no seam. The resting drawing is in the svg itself.
+   - While data-playing="true" it LOOPS (animation-iteration-count: infinite) until the app sets playing back to false, so animationend never
+     fires for it and apps must not use onAnimationEnd to stop it.
+   - Brightness is the same rule as equaliser-bars: at every instant the tallest bar is fully opaque, the shortest 25%, the rest in proportion.
+     Sampled from the sequence every 8ms and thinned to the points that matter (within 0.05, worst case checked 0.0494). */
+
+svg[data-iqon-animated="speech"][data-playing="true"] [data-part="bar-0"] {
+  animation:
+    iqon-speech-0-h 4000ms cubic-bezier(0.2, 0.7, 0.3, 1) infinite,
+    iqon-speech-0-o 4000ms linear infinite;
+}
+
+svg[data-iqon-animated="speech"][data-playing="true"] [data-part="bar-1"] {
+  animation:
+    iqon-speech-1-h 4000ms cubic-bezier(0.2, 0.7, 0.3, 1) infinite,
+    iqon-speech-1-o 4000ms linear infinite;
+}
+
+svg[data-iqon-animated="speech"][data-playing="true"] [data-part="bar-2"] {
+  animation:
+    iqon-speech-2-h 4000ms cubic-bezier(0.2, 0.7, 0.3, 1) infinite,
+    iqon-speech-2-o 4000ms linear infinite;
+}
+
+svg[data-iqon-animated="speech"][data-playing="true"] [data-part="bar-3"] {
+  animation:
+    iqon-speech-3-h 4000ms cubic-bezier(0.2, 0.7, 0.3, 1) infinite,
+    iqon-speech-3-o 4000ms linear infinite;
+}
+
+svg[data-iqon-animated="speech"][data-playing="true"] [data-part="bar-4"] {
+  animation:
+    iqon-speech-4-h 4000ms cubic-bezier(0.2, 0.7, 0.3, 1) infinite,
+    iqon-speech-4-o 4000ms linear infinite;
+}
+
+@keyframes iqon-speech-0-h {
+  0% { stroke-dasharray: 5.68 100; stroke-dashoffset: -5.16; }
+  6% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  8.25% { stroke-dasharray: 7.756 100; stroke-dashoffset: -4.122; }
+  13% { stroke-dasharray: 2.067 100; stroke-dashoffset: -6.967; }
+  15.25% { stroke-dasharray: 4.65 100; stroke-dashoffset: -5.675; }
+  28.25% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  30.5% { stroke-dasharray: 6.779 100; stroke-dashoffset: -4.611; }
+  35.5% { stroke-dasharray: 1.896 100; stroke-dashoffset: -7.052; }
+  37.75% { stroke-dasharray: 4.245 100; stroke-dashoffset: -5.877; }
+  52.5% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  54.75% { stroke-dasharray: 6.603 100; stroke-dashoffset: -4.698; }
+  59.5% { stroke-dasharray: 1.875 100; stroke-dashoffset: -7.063; }
+  61.75% { stroke-dasharray: 7.326 100; stroke-dashoffset: -4.337; }
+  66.5% { stroke-dasharray: 2.067 100; stroke-dashoffset: -6.967; }
+  68.75% { stroke-dasharray: 5.435 100; stroke-dashoffset: -5.282; }
+  73.5% { stroke-dasharray: 1.747 100; stroke-dashoffset: -7.127; }
+  75.75% { stroke-dasharray: 6.176 100; stroke-dashoffset: -4.912; }
+  86.75% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  89% { stroke-dasharray: 4.264 100; stroke-dashoffset: -5.868; }
+  97.75% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  100% { stroke-dasharray: 5.68 100; stroke-dashoffset: -5.16; }
+}
+
+@keyframes iqon-speech-0-o {
+  0% { opacity: 0.25; }
+  52.4% { opacity: 0.25; }
+  54.2% { opacity: 0.294; }
+  55% { opacity: 0.413; }
+  57.4% { opacity: 0.261; }
+  66.4% { opacity: 0.25; }
+  68% { opacity: 0.308; }
+  69% { opacity: 0.425; }
+  72.6% { opacity: 0.251; }
+  100% { opacity: 0.25; }
+}
+
+@keyframes iqon-speech-1-h {
+  0% { stroke-dasharray: 9.424 100; stroke-dashoffset: -3.288; }
+  5.5% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  7.75% { stroke-dasharray: 12.618 100; stroke-dashoffset: -1.691; }
+  12.5% { stroke-dasharray: 2.92 100; stroke-dashoffset: -6.54; }
+  14.75% { stroke-dasharray: 7.903 100; stroke-dashoffset: -4.048; }
+  27.75% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  30% { stroke-dasharray: 10.291 100; stroke-dashoffset: -2.855; }
+  35% { stroke-dasharray: 2.613 100; stroke-dashoffset: -6.694; }
+  37.25% { stroke-dasharray: 8.042 100; stroke-dashoffset: -3.979; }
+  52% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  54.25% { stroke-dasharray: 10.326 100; stroke-dashoffset: -2.837; }
+  59% { stroke-dasharray: 2.574 100; stroke-dashoffset: -6.713; }
+  61.25% { stroke-dasharray: 13.4 100; stroke-dashoffset: -1.3; }
+  66% { stroke-dasharray: 2.92 100; stroke-dashoffset: -6.54; }
+  68.25% { stroke-dasharray: 9.875 100; stroke-dashoffset: -3.063; }
+  73% { stroke-dasharray: 2.344 100; stroke-dashoffset: -6.828; }
+  75.25% { stroke-dasharray: 10.789 100; stroke-dashoffset: -2.606; }
+  86.25% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  88.5% { stroke-dasharray: 7.636 100; stroke-dashoffset: -4.182; }
+  97.75% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  100% { stroke-dasharray: 9.424 100; stroke-dashoffset: -3.288; }
+}
+
+@keyframes iqon-speech-1-o {
+  0% { opacity: 0.65; }
+  5% { opacity: 0.616; }
+  5.2% { opacity: 0.334; }
+  5.4% { opacity: 0.302; }
+  6% { opacity: 0.669; }
+  7.2% { opacity: 0.698; }
+  7.6% { opacity: 0.908; }
+  8.4% { opacity: 0.819; }
+  9.2% { opacity: 0.877; }
+  10.2% { opacity: 0.724; }
+  12% { opacity: 0.647; }
+  12.2% { opacity: 0.402; }
+  12.4% { opacity: 0.353; }
+  13% { opacity: 0.585; }
+  14.8% { opacity: 0.648; }
+  27.2% { opacity: 0.65; }
+  27.4% { opacity: 0.357; }
+  27.6% { opacity: 0.309; }
+  27.8% { opacity: 0.342; }
+  28.2% { opacity: 0.572; }
+  29.4% { opacity: 0.553; }
+  30% { opacity: 0.741; }
+  30.6% { opacity: 0.569; }
+  32% { opacity: 0.649; }
+  34.4% { opacity: 0.648; }
+  34.6% { opacity: 0.456; }
+  35% { opacity: 0.334; }
+  35.4% { opacity: 0.591; }
+  35.6% { opacity: 0.637; }
+  37.4% { opacity: 0.733; }
+  51.4% { opacity: 0.65; }
+  51.6% { opacity: 0.403; }
+  52% { opacity: 0.302; }
+  52.4% { opacity: 0.592; }
+  53.8% { opacity: 0.656; }
+  54.2% { opacity: 0.936; }
+  54.4% { opacity: 1; }
+  55% { opacity: 0.995; }
+  56% { opacity: 0.752; }
+  58.4% { opacity: 0.65; }
+  58.6% { opacity: 0.416; }
+  59% { opacity: 0.31; }
+  59.2% { opacity: 0.543; }
+  59.6% { opacity: 0.764; }
+  60.6% { opacity: 0.854; }
+  61% { opacity: 1; }
+  63% { opacity: 0.992; }
+  64% { opacity: 0.747; }
+  65.4% { opacity: 0.652; }
+  65.6% { opacity: 0.453; }
+  66% { opacity: 0.332; }
+  66.4% { opacity: 0.603; }
+  67.8% { opacity: 0.713; }
+  68.2% { opacity: 0.98; }
+  68.4% { opacity: 1; }
+  69.2% { opacity: 1; }
+  70.6% { opacity: 0.77; }
+  72.4% { opacity: 0.655; }
+  72.6% { opacity: 0.401; }
+  73% { opacity: 0.302; }
+  73.4% { opacity: 0.6; }
+  73.6% { opacity: 0.649; }
+  74.8% { opacity: 0.675; }
+  75.4% { opacity: 0.778; }
+  85.6% { opacity: 0.651; }
+  86% { opacity: 0.357; }
+  86.2% { opacity: 0.324; }
+  86.8% { opacity: 0.618; }
+  88% { opacity: 0.637; }
+  88.6% { opacity: 0.739; }
+  100% { opacity: 0.65; }
+}
+
+@keyframes iqon-speech-2-h {
+  0% { stroke-dasharray: 12.7 100; stroke-dashoffset: -1.65; }
+  5% { stroke-dasharray: 2.899 100; stroke-dashoffset: -6.55; }
+  7.25% { stroke-dasharray: 15.94 100; stroke-dashoffset: -0.03; }
+  12% { stroke-dasharray: 3.667 100; stroke-dashoffset: -6.167; }
+  14.25% { stroke-dasharray: 12.005 100; stroke-dashoffset: -1.997; }
+  27.25% { stroke-dasharray: 2.8 100; stroke-dashoffset: -6.6; }
+  29.5% { stroke-dasharray: 15.737 100; stroke-dashoffset: -0.131; }
+  34.5% { stroke-dasharray: 3.24 100; stroke-dashoffset: -6.38; }
+  36.75% { stroke-dasharray: 11.088 100; stroke-dashoffset: -2.456; }
+  51.5% { stroke-dasharray: 2.8 100; stroke-dashoffset: -6.6; }
+  53.75% { stroke-dasharray: 14.185 100; stroke-dashoffset: -0.907; }
+  58.5% { stroke-dasharray: 3.187 100; stroke-dashoffset: -6.407; }
+  60.75% { stroke-dasharray: 14.702 100; stroke-dashoffset: -0.649; }
+  65.5% { stroke-dasharray: 3.667 100; stroke-dashoffset: -6.167; }
+  67.75% { stroke-dasharray: 13.319 100; stroke-dashoffset: -1.341; }
+  72.5% { stroke-dasharray: 2.867 100; stroke-dashoffset: -6.567; }
+  74.75% { stroke-dasharray: 14.542 100; stroke-dashoffset: -0.729; }
+  85.75% { stroke-dasharray: 2.8 100; stroke-dashoffset: -6.6; }
+  88% { stroke-dasharray: 10.826 100; stroke-dashoffset: -2.587; }
+  97.75% { stroke-dasharray: 2.8 100; stroke-dashoffset: -6.6; }
+  100% { stroke-dasharray: 12.7 100; stroke-dashoffset: -1.65; }
+}
+
+@keyframes iqon-speech-2-o {
+  0% { opacity: 1; }
+  7.4% { opacity: 1; }
+  8.2% { opacity: 0.579; }
+  8.4% { opacity: 0.555; }
+  9.2% { opacity: 0.974; }
+  9.4% { opacity: 1; }
+  29.8% { opacity: 1; }
+  30.6% { opacity: 0.812; }
+  31.4% { opacity: 1; }
+  54.2% { opacity: 1; }
+  54.8% { opacity: 0.943; }
+  55% { opacity: 1; }
+  60.8% { opacity: 1; }
+  61% { opacity: 0.92; }
+  61.2% { opacity: 0.733; }
+  61.8% { opacity: 0.464; }
+  62.2% { opacity: 0.589; }
+  63% { opacity: 1; }
+  68.2% { opacity: 1; }
+  68.8% { opacity: 0.916; }
+  69.4% { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes iqon-speech-3-h {
+  0% { stroke-dasharray: 9.424 100; stroke-dashoffset: -3.288; }
+  5.5% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  7.75% { stroke-dasharray: 13.321 100; stroke-dashoffset: -1.34; }
+  12.5% { stroke-dasharray: 2.92 100; stroke-dashoffset: -6.54; }
+  14.75% { stroke-dasharray: 8.386 100; stroke-dashoffset: -3.807; }
+  27.75% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  30% { stroke-dasharray: 12.172 100; stroke-dashoffset: -1.914; }
+  35% { stroke-dasharray: 2.613 100; stroke-dashoffset: -6.694; }
+  37.25% { stroke-dasharray: 6.99 100; stroke-dashoffset: -4.505; }
+  52% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  54.25% { stroke-dasharray: 10.036 100; stroke-dashoffset: -2.982; }
+  59% { stroke-dasharray: 2.574 100; stroke-dashoffset: -6.713; }
+  61.25% { stroke-dasharray: 13.17 100; stroke-dashoffset: -1.415; }
+  66% { stroke-dasharray: 2.92 100; stroke-dashoffset: -6.54; }
+  68.25% { stroke-dasharray: 7.883 100; stroke-dashoffset: -4.059; }
+  73% { stroke-dasharray: 2.344 100; stroke-dashoffset: -6.828; }
+  75.25% { stroke-dasharray: 9.87 100; stroke-dashoffset: -3.065; }
+  86.25% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  88.5% { stroke-dasharray: 7.258 100; stroke-dashoffset: -4.371; }
+  97.75% { stroke-dasharray: 2.296 100; stroke-dashoffset: -6.852; }
+  100% { stroke-dasharray: 9.424 100; stroke-dashoffset: -3.288; }
+}
+
+@keyframes iqon-speech-3-o {
+  0% { opacity: 0.65; }
+  5% { opacity: 0.616; }
+  5.2% { opacity: 0.334; }
+  5.4% { opacity: 0.302; }
+  6% { opacity: 0.696; }
+  7.2% { opacity: 0.758; }
+  7.6% { opacity: 1; }
+  9.2% { opacity: 1; }
+  10.2% { opacity: 0.757; }
+  12% { opacity: 0.648; }
+  12.2% { opacity: 0.402; }
+  12.4% { opacity: 0.353; }
+  13% { opacity: 0.61; }
+  14.8% { opacity: 0.707; }
+  27.2% { opacity: 0.65; }
+  27.4% { opacity: 0.357; }
+  27.6% { opacity: 0.309; }
+  27.8% { opacity: 0.353; }
+  28.2% { opacity: 0.639; }
+  29.4% { opacity: 0.7; }
+  30% { opacity: 1; }
+  31.2% { opacity: 1; }
+  32.4% { opacity: 0.771; }
+  34.4% { opacity: 0.652; }
+  34.6% { opacity: 0.457; }
+  35% { opacity: 0.334; }
+  35.6% { opacity: 0.568; }
+  51.4% { opacity: 0.65; }
+  51.6% { opacity: 0.402; }
+  52% { opacity: 0.302; }
+  52.4% { opacity: 0.582; }
+  53.8% { opacity: 0.628; }
+  54.2% { opacity: 0.887; }
+  54.4% { opacity: 0.939; }
+  55.8% { opacity: 0.73; }
+  58.4% { opacity: 0.649; }
+  58.6% { opacity: 0.416; }
+  59% { opacity: 0.31; }
+  59.2% { opacity: 0.537; }
+  59.6% { opacity: 0.753; }
+  60.6% { opacity: 0.832; }
+  61% { opacity: 0.972; }
+  63% { opacity: 0.965; }
+  64% { opacity: 0.74; }
+  65.4% { opacity: 0.652; }
+  65.6% { opacity: 0.453; }
+  66% { opacity: 0.332; }
+  66.4% { opacity: 0.52; }
+  67.8% { opacity: 0.533; }
+  68.2% { opacity: 0.69; }
+  68.8% { opacity: 0.583; }
+  72.4% { opacity: 0.65; }
+  72.6% { opacity: 0.4; }
+  73% { opacity: 0.302; }
+  73.4% { opacity: 0.567; }
+  73.6% { opacity: 0.605; }
+  74.8% { opacity: 0.594; }
+  75.2% { opacity: 0.667; }
+  85.6% { opacity: 0.65; }
+  86% { opacity: 0.357; }
+  86.2% { opacity: 0.324; }
+  86.8% { opacity: 0.594; }
+  88% { opacity: 0.595; }
+  88.6% { opacity: 0.683; }
+  100% { opacity: 0.65; }
+}
+
+@keyframes iqon-speech-4-h {
+  0% { stroke-dasharray: 5.68 100; stroke-dashoffset: -5.16; }
+  6% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  8.25% { stroke-dasharray: 8.014 100; stroke-dashoffset: -3.993; }
+  13% { stroke-dasharray: 2.067 100; stroke-dashoffset: -6.967; }
+  15.25% { stroke-dasharray: 5.32 100; stroke-dashoffset: -5.34; }
+  28.25% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  30.5% { stroke-dasharray: 7.153 100; stroke-dashoffset: -4.424; }
+  35.5% { stroke-dasharray: 1.896 100; stroke-dashoffset: -7.052; }
+  37.75% { stroke-dasharray: 4.988 100; stroke-dashoffset: -5.506; }
+  52.5% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  54.75% { stroke-dasharray: 6.34 100; stroke-dashoffset: -4.83; }
+  59.5% { stroke-dasharray: 1.875 100; stroke-dashoffset: -7.063; }
+  61.75% { stroke-dasharray: 7.507 100; stroke-dashoffset: -4.246; }
+  66.5% { stroke-dasharray: 2.067 100; stroke-dashoffset: -6.967; }
+  68.75% { stroke-dasharray: 4.911 100; stroke-dashoffset: -5.544; }
+  73.5% { stroke-dasharray: 1.747 100; stroke-dashoffset: -7.127; }
+  75.75% { stroke-dasharray: 6.517 100; stroke-dashoffset: -4.741; }
+  86.75% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  89% { stroke-dasharray: 4.529 100; stroke-dashoffset: -5.736; }
+  97.75% { stroke-dasharray: 1.72 100; stroke-dashoffset: -7.14; }
+  100% { stroke-dasharray: 5.68 100; stroke-dashoffset: -5.16; }
+}
+
+@keyframes iqon-speech-4-o {
+  0% { opacity: 0.25; }
+  6% { opacity: 0.25; }
+  8.6% { opacity: 0.356; }
+  11.6% { opacity: 0.253; }
+  15.8% { opacity: 0.352; }
+  28.2% { opacity: 0.25; }
+  30.8% { opacity: 0.385; }
+  34.8% { opacity: 0.25; }
+  38% { opacity: 0.363; }
+  50.8% { opacity: 0.252; }
+  62% { opacity: 0.309; }
+  65.6% { opacity: 0.25; }
+  76.4% { opacity: 0.305; }
+  100% { opacity: 0.25; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="speech"] [data-part] {
+    animation: none !important;
+  }
+}

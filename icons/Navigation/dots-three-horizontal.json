@@ -19,5 +19,6 @@
   ],
   "replaces": [
     "DotsThreeIcon"
-  ]
+  ],
+  "uniformWeights": true
 }

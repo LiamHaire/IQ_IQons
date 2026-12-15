@@ -48,6 +48,8 @@ What the generator does to each SVG: strips colours so shapes inherit `currentCo
 
 For leaner output and to match the spec, export on a **256 x 256 grid** as outlined shapes with the duotone background at `opacity="0.2"`.
 
+**Icons that are deliberately the same at every weight** (minus, menu, check, ...): add `"uniformWeights": true` to the sidecar. The generator then skips the missing-weight and duotone warnings, emits the drawing once (every weight falls back to it), and lists the icon in the manifest as `weights: ["regular"]` with `uniformWeights: true`. The browser and `npm run check:coverage` treat it as having every weight. The flag is checked, not just trusted: if a fill or duotone file you added differs from the outline one, `npm run generate` fails and tells you which weight.
+
 ## Using the package
 
 ```tsx
@@ -58,6 +60,33 @@ import type { Icon, IconProps } from "@iq/iqons";
 ```
 
 Props, defaults and fallbacks match Phosphor 2.1.10 (`size` 1em, `color` currentColor, `weight`, `mirrored`, `alt`). Weights with no artwork (`thin`, `light`, `bold`, or a missing `fill`/`duotone`) fall back to `regular` instead of rendering blank. Per-icon imports are available as `@iq/iqons/icons/CheckCircleIcon`. `@iq/iqons/manifest.json` lists every icon.
+
+### Animated icons
+
+Animated icons are separate components on their own entry point, so the static exports stay exactly the manifest:
+
+```tsx
+import { BellRingingAnimation } from "@iq/iqons/animated";
+
+const [ringing, setRinging] = useState(false);
+<BellRingingAnimation playing={ringing} onAnimationEnd={() => setRinging(false)} />
+```
+
+They take the same props as static icons (`size`, `color`, `weight`, `mirrored`, `alt`) plus `playing`. **`playing` defaults to `false`: nothing animates on its own, and hover is not built in.** The animation runs once when `playing` becomes true (about 1.5s). Set it back to false, for example from `onAnimationEnd`, so the next change to true replays it. To play on hover, the consuming app wires that itself (`onMouseEnter={() => setRinging(true)}`). Reduced-motion users get no animation. The CSS ships inside the svg, so no stylesheet import is needed.
+
+**Naming.** Name an animation `<subject>-<action>` in kebab-case. The folder `animated/bell-ringing/` generates `BellRingingAnimation`. Static icons are `<Subject>Icon`, so the `Animation` suffix tells the two apart and they can never clash. Naming by action also leaves room for more than one animation per icon (`BellRingingAnimation`, a later `BellMutedAnimation`). The sidecar's `base` says which static icon it is drawn from.
+
+To add one, create `animated/<subject>-<action>/` with `<name>-outline.svg` (plus `-fill` / `-duotone`), `<name>.css` and `<name>.json`, then `npm run generate`. SVGs must be on the 24 grid, use only paths, shapes and groups, and name the groups the CSS animates with `data-part="..."`. Scope the CSS to `svg[data-iqon-animated="<name>"]` and gate every animation on `[data-playing="true"]`. Keep every animation the same duration so `animationend` fires once, together.
+
+**Loaders (looping animations).** `TwinklingDotsAnimation`, `BouncingDotsAnimation`, `EqualiserBarsAnimation` and `SpeechAnimation` loop: each runs for as long as `playing` is true and stops (back to its resting drawing) when you set it to false. Loaders keep to the same 18x18 content square inside the 24x24 frame (3px padding all round).
+
+```tsx
+import { TwinklingDotsAnimation } from "@iq/iqons/animated";
+
+<TwinklingDotsAnimation playing={isLoading} />
+```
+
+`animationend` never fires for a loop, so do not use `onAnimationEnd` to stop it; the app owns the flag. To make a looping animation, give its CSS `animation-iteration-count: infinite` and set `"loop": true` in its sidecar so the browser plays it while hovered (and offers Play / Stop) instead of expecting it to end. Its one-time fade-in does emit an `animationend`, which the browser ignores for loops. A loop with the same resting and starting state is seamless; make every dot's keyframes end on the value they start on.
 
 ### Installing in IX for the trial
 

@@ -13,5 +13,6 @@
     "selected-list",
     "selected-list-scheme",
     "sls-item"
-  ]
+  ],
+  "uniformWeights": true
 }

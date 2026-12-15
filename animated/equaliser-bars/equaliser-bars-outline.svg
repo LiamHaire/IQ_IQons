@@ -1,0 +1,7 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line data-part="bar-0" x1="4" y1="4" x2="4" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 100" stroke-dashoffset="-7.5" opacity="0.25"/>
+<line data-part="bar-1" x1="8" y1="4" x2="8" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 100" stroke-dashoffset="-4.5" opacity="0.55"/>
+<line data-part="bar-2" x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="16 100" stroke-dashoffset="0" opacity="1"/>
+<line data-part="bar-3" x1="16" y1="4" x2="16" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="11 100" stroke-dashoffset="-2.5" opacity="0.75"/>
+<line data-part="bar-4" x1="20" y1="4" x2="20" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 100" stroke-dashoffset="-7.5" opacity="0.25"/>
+</svg>

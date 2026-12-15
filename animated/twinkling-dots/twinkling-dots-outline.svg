@@ -1,0 +1,11 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle data-part="dot-0" cx="5" cy="5" r="2" fill="currentColor"/>
+<circle data-part="dot-1" cx="5" cy="12" r="2" fill="currentColor"/>
+<circle data-part="dot-2" cx="5" cy="19" r="2" fill="currentColor"/>
+<circle data-part="dot-3" cx="12" cy="5" r="2" fill="currentColor"/>
+<circle data-part="dot-4" cx="12" cy="12" r="2" fill="currentColor"/>
+<circle data-part="dot-5" cx="12" cy="19" r="2" fill="currentColor"/>
+<circle data-part="dot-6" cx="19" cy="5" r="2" fill="currentColor"/>
+<circle data-part="dot-7" cx="19" cy="12" r="2" fill="currentColor"/>
+<circle data-part="dot-8" cx="19" cy="19" r="2" fill="currentColor"/>
+</svg>

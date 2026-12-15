@@ -13,5 +13,6 @@
     "less",
     "decrease",
     "subtract"
-  ]
+  ],
+  "uniformWeights": true
 }

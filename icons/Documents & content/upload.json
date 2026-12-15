@@ -13,5 +13,6 @@
     "upload-file",
     "file-upload",
     "send-up"
-  ]
+  ],
+  "uniformWeights": true
 }

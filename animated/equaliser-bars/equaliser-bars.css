@@ -1,0 +1,265 @@
+/* Equaliser bars: a looping loader. Ported from the loading playground's option 11, "Soundwave", in our animated-icon style.
+   - Geometry is the playground's: five bars, 2 wide, x 3 7 11 15 19, centred on y=12, heights 2 to 18, now with fully rounded
+     ends (radius 1). The bars fill the 18x18 content square of the 24x24 frame (3px padding all round) and never leave it: the
+     tallest a bar gets is 18 (y 3 to 21) and x only spans 3 to 21.
+   - Each bar is a vertical line from y=4 to y=20 with a round cap and stroke-width 2, so its caps add 1 at each end (y 3 to 21).
+     The bar you see is one dash of that line, centred on y=12: its height is the dash length + 2, and the dash starts
+     (8 - dash/2) along the line. Animating the dash (stroke-dasharray and stroke-dashoffset together) grows and shrinks the bar
+     evenly from the middle while the round ends stay perfect semicircles at every height (scaling a rounded rect would squash them).
+   - At rest (data-playing="false", or reduced motion) the bars are the playground's opening frame: heights 3, 9, 18, 13, 3 with the
+     tallest at full opacity and the shortest at 25% (see below). The resting drawing is in the svg itself.
+   - While data-playing="true" it LOOPS (animation-iteration-count: infinite) until the app sets playing back to false, so
+     animationend never fires for it and apps must not use onAnimationEnd to stop it. Stopping returns it to the resting bars.
+   - The playground picks a random height for each bar, eases toward it at a random speed, holds a random moment and picks
+     again, forever. CSS cannot be random, so this is one fixed 4000ms sequence made the same way (seed 1): every bar moves
+     between random heights on its own timing, holds up to 0.4s, and ends the cycle back on its resting height, so the loop has
+     no seam. Each move starts fast and settles (cubic-bezier, matching the playground's per-frame easing toward a target).
+     This is 25% faster than the first cut (cycle 5000ms -> 4000ms, every move and hold x 0.8).
+       bar 0: 521ms>12  1601ms>17.7  2492ms>11.8  3463ms>3
+       bar 1: 684ms>17.9  1545ms>4.2  2188ms>9.8  3146ms>9
+       bar 2: 589ms>6.6  1413ms>11.4  2288ms>5.3  3307ms>18
+       bar 3: 780ms>5.1  1839ms>14.3  2571ms>4.5  3537ms>13
+       bar 4: 727ms>13.6  1316ms>6.2  2171ms>15.9  3366ms>3
+   - Brightness follows the playground: at every instant the tallest bar is fully opaque, the shortest is 25%, and the others are
+     placed in proportion between them. Because that depends on all five bars at once, the opacity keyframes are sampled from
+     the sequence above every 8ms and thinned to the points that matter (within 0.012 of the exact value, worst case checked
+     0.0118). */
+
+svg[data-iqon-animated="equaliser-bars"][data-playing="true"] [data-part="bar-0"] {
+  animation:
+    iqon-equaliser-bars-0-h 4000ms linear infinite,
+    iqon-equaliser-bars-0-o 4000ms linear infinite;
+}
+
+svg[data-iqon-animated="equaliser-bars"][data-playing="true"] [data-part="bar-1"] {
+  animation:
+    iqon-equaliser-bars-1-h 4000ms linear infinite,
+    iqon-equaliser-bars-1-o 4000ms linear infinite;
+}
+
+svg[data-iqon-animated="equaliser-bars"][data-playing="true"] [data-part="bar-2"] {
+  animation:
+    iqon-equaliser-bars-2-h 4000ms linear infinite,
+    iqon-equaliser-bars-2-o 4000ms linear infinite;
+}
+
+svg[data-iqon-animated="equaliser-bars"][data-playing="true"] [data-part="bar-3"] {
+  animation:
+    iqon-equaliser-bars-3-h 4000ms linear infinite,
+    iqon-equaliser-bars-3-o 4000ms linear infinite;
+}
+
+svg[data-iqon-animated="equaliser-bars"][data-playing="true"] [data-part="bar-4"] {
+  animation:
+    iqon-equaliser-bars-4-h 4000ms linear infinite,
+    iqon-equaliser-bars-4-o 4000ms linear infinite;
+}
+
+@keyframes iqon-equaliser-bars-0-h {
+  0% { stroke-dasharray: 1 100; stroke-dashoffset: -7.5; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  13.025% { stroke-dasharray: 10.033 100; stroke-dashoffset: -2.983; animation-timing-function: linear; }
+  18.299% { stroke-dasharray: 10.033 100; stroke-dashoffset: -2.983; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  40.014% { stroke-dasharray: 15.697 100; stroke-dashoffset: -0.152; animation-timing-function: linear; }
+  42.826% { stroke-dasharray: 15.697 100; stroke-dashoffset: -0.152; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  62.312% { stroke-dasharray: 9.805 100; stroke-dashoffset: -3.097; animation-timing-function: linear; }
+  66.57% { stroke-dasharray: 9.805 100; stroke-dashoffset: -3.097; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  86.57% { stroke-dasharray: 1 100; stroke-dashoffset: -7.5; animation-timing-function: linear; }
+  100% { stroke-dasharray: 1 100; stroke-dashoffset: -7.5; }
+}
+
+@keyframes iqon-equaliser-bars-0-o {
+  0% { opacity: 0.25; }
+  2.8% { opacity: 0.322; }
+  4% { opacity: 0.311; }
+  4.2% { opacity: 0.327; }
+  4.8% { opacity: 0.427; }
+  5.6% { opacity: 0.508; }
+  6.6% { opacity: 0.566; }
+  8% { opacity: 0.611; }
+  11.2% { opacity: 0.648; }
+  18.4% { opacity: 0.66; }
+  22% { opacity: 0.803; }
+  23.2% { opacity: 0.998; }
+  23.4% { opacity: 1; }
+  46.8% { opacity: 1; }
+  48.6% { opacity: 0.88; }
+  50.8% { opacity: 0.8; }
+  53.6% { opacity: 0.751; }
+  57.6% { opacity: 0.723; }
+  64.2% { opacity: 0.737; }
+  65.4% { opacity: 0.849; }
+  66.6% { opacity: 1; }
+  67.6% { opacity: 0.8; }
+  70.6% { opacity: 0.298; }
+  74.6% { opacity: 0.272; }
+  84.4% { opacity: 0.252; }
+  100% { opacity: 0.25; }
+}
+
+@keyframes iqon-equaliser-bars-1-h {
+  0% { stroke-dasharray: 7 100; stroke-dashoffset: -4.5; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  17.097% { stroke-dasharray: 15.917 100; stroke-dashoffset: -0.041; animation-timing-function: linear; }
+  21.985% { stroke-dasharray: 15.917 100; stroke-dashoffset: -0.041; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  38.619% { stroke-dasharray: 2.223 100; stroke-dashoffset: -6.889; animation-timing-function: linear; }
+  41.094% { stroke-dasharray: 2.223 100; stroke-dashoffset: -6.889; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  54.701% { stroke-dasharray: 7.826 100; stroke-dashoffset: -4.087; animation-timing-function: linear; }
+  58.647% { stroke-dasharray: 7.826 100; stroke-dashoffset: -4.087; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  78.647% { stroke-dasharray: 7 100; stroke-dashoffset: -4.5; animation-timing-function: linear; }
+  100% { stroke-dasharray: 7 100; stroke-dashoffset: -4.5; }
+}
+
+@keyframes iqon-equaliser-bars-1-o {
+  0% { opacity: 0.55; }
+  0.8% { opacity: 0.616; }
+  1.6% { opacity: 0.721; }
+  2% { opacity: 0.797; }
+  2.6% { opacity: 0.963; }
+  2.8% { opacity: 1; }
+  23.2% { opacity: 1; }
+  26% { opacity: 0.479; }
+  27.6% { opacity: 0.346; }
+  29.6% { opacity: 0.25; }
+  44% { opacity: 0.25; }
+  46.8% { opacity: 0.47; }
+  48.4% { opacity: 0.517; }
+  53.4% { opacity: 0.567; }
+  58.8% { opacity: 0.584; }
+  64.2% { opacity: 0.571; }
+  65.4% { opacity: 0.639; }
+  66.6% { opacity: 0.734; }
+  68.4% { opacity: 0.632; }
+  70.6% { opacity: 0.448; }
+  73.4% { opacity: 0.509; }
+  78% { opacity: 0.54; }
+  100% { opacity: 0.55; }
+}
+
+@keyframes iqon-equaliser-bars-2-h {
+  0% { stroke-dasharray: 16 100; stroke-dashoffset: 0; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  14.718% { stroke-dasharray: 4.574 100; stroke-dashoffset: -5.713; animation-timing-function: linear; }
+  15.145% { stroke-dasharray: 4.574 100; stroke-dashoffset: -5.713; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  35.333% { stroke-dasharray: 9.446 100; stroke-dashoffset: -3.277; animation-timing-function: linear; }
+  38.282% { stroke-dasharray: 9.446 100; stroke-dashoffset: -3.277; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  57.205% { stroke-dasharray: 3.288 100; stroke-dashoffset: -6.356; animation-timing-function: linear; }
+  62.666% { stroke-dasharray: 3.288 100; stroke-dashoffset: -6.356; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  82.666% { stroke-dasharray: 16 100; stroke-dashoffset: 0; animation-timing-function: linear; }
+  100% { stroke-dasharray: 16 100; stroke-dashoffset: 0; }
+}
+
+@keyframes iqon-equaliser-bars-2-o {
+  0% { opacity: 1; }
+  2.6% { opacity: 1; }
+  2.8% { opacity: 0.962; }
+  3.8% { opacity: 0.607; }
+  4.2% { opacity: 0.494; }
+  5.4% { opacity: 0.395; }
+  7.2% { opacity: 0.341; }
+  10.4% { opacity: 0.319; }
+  15.2% { opacity: 0.332; }
+  18.6% { opacity: 0.462; }
+  22% { opacity: 0.544; }
+  23.2% { opacity: 0.647; }
+  24% { opacity: 0.647; }
+  26% { opacity: 0.558; }
+  32.6% { opacity: 0.637; }
+  38.2% { opacity: 0.652; }
+  41.2% { opacity: 0.51; }
+  44.2% { opacity: 0.25; }
+  57.4% { opacity: 0.25; }
+  62.6% { opacity: 0.303; }
+  64.2% { opacity: 0.482; }
+  64.6% { opacity: 0.544; }
+  65.6% { opacity: 0.735; }
+  66.6% { opacity: 0.98; }
+  66.8% { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes iqon-equaliser-bars-3-h {
+  0% { stroke-dasharray: 11 100; stroke-dashoffset: -2.5; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  19.489% { stroke-dasharray: 3.085 100; stroke-dashoffset: -6.457; animation-timing-function: linear; }
+  24.03% { stroke-dasharray: 3.085 100; stroke-dashoffset: -6.457; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  45.981% { stroke-dasharray: 12.327 100; stroke-dashoffset: -1.837; animation-timing-function: linear; }
+  48.374% { stroke-dasharray: 12.327 100; stroke-dashoffset: -1.837; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  64.284% { stroke-dasharray: 2.452 100; stroke-dashoffset: -6.774; animation-timing-function: linear; }
+  68.416% { stroke-dasharray: 2.452 100; stroke-dashoffset: -6.774; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  88.416% { stroke-dasharray: 11 100; stroke-dashoffset: -2.5; animation-timing-function: linear; }
+  100% { stroke-dasharray: 11 100; stroke-dashoffset: -2.5; }
+}
+
+@keyframes iqon-equaliser-bars-3-o {
+  0% { opacity: 0.75; }
+  1.6% { opacity: 0.718; }
+  2.6% { opacity: 0.662; }
+  2.8% { opacity: 0.623; }
+  4% { opacity: 0.28; }
+  4.2% { opacity: 0.25; }
+  25.8% { opacity: 0.25; }
+  28.4% { opacity: 0.478; }
+  30.6% { opacity: 0.611; }
+  32.2% { opacity: 0.679; }
+  34.6% { opacity: 0.739; }
+  37.6% { opacity: 0.78; }
+  41% { opacity: 0.802; }
+  43% { opacity: 0.781; }
+  44% { opacity: 0.81; }
+  46.8% { opacity: 0.967; }
+  48.4% { opacity: 0.925; }
+  50.4% { opacity: 0.652; }
+  52.4% { opacity: 0.465; }
+  54% { opacity: 0.368; }
+  56% { opacity: 0.289; }
+  57.6% { opacity: 0.25; }
+  70.4% { opacity: 0.25; }
+  71.8% { opacity: 0.419; }
+  73.4% { opacity: 0.541; }
+  75.4% { opacity: 0.627; }
+  77.8% { opacity: 0.683; }
+  84.8% { opacity: 0.745; }
+  100% { opacity: 0.75; }
+}
+
+@keyframes iqon-equaliser-bars-4-h {
+  0% { stroke-dasharray: 1 100; stroke-dashoffset: -7.5; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  18.187% { stroke-dasharray: 11.618 100; stroke-dashoffset: -2.191; animation-timing-function: linear; }
+  19.459% { stroke-dasharray: 11.618 100; stroke-dashoffset: -2.191; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  32.898% { stroke-dasharray: 4.235 100; stroke-dashoffset: -5.883; animation-timing-function: linear; }
+  39.12% { stroke-dasharray: 4.235 100; stroke-dashoffset: -5.883; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  54.266% { stroke-dasharray: 13.852 100; stroke-dashoffset: -1.074; animation-timing-function: linear; }
+  64.16% { stroke-dasharray: 13.852 100; stroke-dashoffset: -1.074; animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1); }
+  84.16% { stroke-dasharray: 1 100; stroke-dashoffset: -7.5; animation-timing-function: linear; }
+  100% { stroke-dasharray: 1 100; stroke-dashoffset: -7.5; }
+}
+
+@keyframes iqon-equaliser-bars-4-o {
+  0% { opacity: 0.25; }
+  4% { opacity: 0.25; }
+  5.2% { opacity: 0.449; }
+  6.6% { opacity: 0.572; }
+  8.8% { opacity: 0.663; }
+  11.8% { opacity: 0.716; }
+  19.4% { opacity: 0.749; }
+  22% { opacity: 0.543; }
+  23.2% { opacity: 0.533; }
+  24% { opacity: 0.48; }
+  26% { opacity: 0.25; }
+  29.4% { opacity: 0.25; }
+  33.4% { opacity: 0.336; }
+  39.2% { opacity: 0.37; }
+  41% { opacity: 0.539; }
+  42.8% { opacity: 0.621; }
+  44% { opacity: 0.707; }
+  46.8% { opacity: 0.998; }
+  66.4% { opacity: 1; }
+  66.6% { opacity: 0.989; }
+  67.8% { opacity: 0.728; }
+  70.4% { opacity: 0.272; }
+  70.6% { opacity: 0.25; }
+  100% { opacity: 0.25; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="equaliser-bars"] [data-part] {
+    animation: none !important;
+  }
+}

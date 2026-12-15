@@ -15,5 +15,6 @@
     "cross-mark",
     "x-mark",
     "multiply"
-  ]
+  ],
+  "uniformWeights": true
 }

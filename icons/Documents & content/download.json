@@ -13,5 +13,6 @@
     "download-file",
     "save-download",
     "file-download"
-  ]
+  ],
+  "uniformWeights": true
 }

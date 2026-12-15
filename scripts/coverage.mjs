@@ -22,7 +22,7 @@ for (const i of manifest.icons) {
 const missing = wanted.filter((r) => !have.has(r.name));
 const incomplete = wanted
   .filter((r) => have.has(r.name))
-  .filter((r) => !["fill", "duotone"].every((w) => have.get(r.name).weights.includes(w)));
+  .filter((r) => !have.get(r.name).uniformWeights && !["fill", "duotone"].every((w) => have.get(r.name).weights.includes(w)));
 
 const covered = wanted.length - missing.length;
 console.log(`IX name coverage (${scope}): ${covered}/${wanted.length} (${((covered / wanted.length) * 100).toFixed(0)}%)`);
