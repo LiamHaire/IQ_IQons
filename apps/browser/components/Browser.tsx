@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { WEIGHT_LABELS, hasWeight } from "../lib/types";
 import type { AnimatedIcon, DisplayWeight, ManifestIcon, RequiredIcon } from "../lib/types";
 import { AnimatedBrowser } from "./AnimatedBrowser";
+import { ANIMATED_BUTTON_COUNT, ButtonsPanel } from "./ButtonsBrowser";
 import { IconDetail } from "./IconDetail";
 import { Coverage } from "./Coverage";
 import { Chip } from "./Chip";
@@ -18,7 +19,7 @@ import { displayName } from "../lib/display-name";
 const SIZE_STEPS = [14, 16, 18, 20, 24, 28, 32, 40, 48, 56];
 const WEIGHTS: DisplayWeight[] = ["regular", "duotone", "fill"];
 
-export type BrowserTab = "icons" | "animated" | "coverage";
+export type BrowserTab = "icons" | "animated" | "buttons" | "coverage";
 
 export function Browser({ icons: manifest, required, animated = [], initialTab = "icons" }: { icons: ManifestIcon[]; required: RequiredIcon[]; animated?: AnimatedIcon[]; initialTab?: BrowserTab }) {
   const [tab, setTab] = useState<BrowserTab>(initialTab);
@@ -49,6 +50,7 @@ export function Browser({ icons: manifest, required, animated = [], initialTab =
           <nav className="flex gap-1.5">
             <Chip active={tab === "icons"} onClick={() => setTab("icons")}>Flat icons ({manifest.length})</Chip>
             <Chip active={tab === "animated"} onClick={() => setTab("animated")}>Animated icons ({animated.length})</Chip>
+            <Chip active={tab === "buttons"} onClick={() => setTab("buttons")}>Animated buttons ({ANIMATED_BUTTON_COUNT})</Chip>
             <Chip active={tab === "coverage"} onClick={() => setTab("coverage")}>IX coverage</Chip>
           </nav>
         </div>
@@ -64,6 +66,8 @@ export function Browser({ icons: manifest, required, animated = [], initialTab =
 
       {tab === "coverage" ? (
         <Coverage manifest={manifest} required={required} />
+      ) : tab === "buttons" ? (
+        <ButtonsPanel />
       ) : tab === "animated" ? (
         <AnimatedBrowser
           icons={animated}

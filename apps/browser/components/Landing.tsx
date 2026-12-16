@@ -2,12 +2,15 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import type { ReactNode } from "react";
+import type { ElementType, ReactNode } from "react";
 import type { AnimatedIcon, ManifestIcon } from "../lib/types";
 import { icons } from "../lib/icons";
 import { prefersReducedMotion } from "../lib/motion";
 import { useTheme } from "../lib/theme";
+import { ApproveButton, DownloadButton, SendButton } from "@iq/iqons/buttons";
 import { AnimatedGlyph } from "./AnimatedGlyph";
+import { ANIMATED_BUTTON_COUNT } from "./ButtonsBrowser";
+import { DemoButtonLook } from "./DemoButton";
 
 const FLAT_PREVIEW = 12;
 const PREVIEW_IDS = ["search", "bell", "calendar", "user", "gear", "lock", "chart-bar", "folder", "wallet", "shield", "envelope", "scales"];
@@ -34,6 +37,58 @@ function ShowcaseIcon({ icon, delay }: { icon: AnimatedIcon; delay: number }) {
   return <AnimatedGlyph icon={icon} weight="regular" size={56} playing={playing} onFinished={icon.loop ? undefined : () => setPlaying(false)} />;
 }
 
+// The tile is a link, so the buttons in it are only look-alikes (spans, not buttons). Each plays its whole sequence on its own, over and over, the three
+// a little apart: idle for a while, then working, then done.
+interface ShowcaseSpec {
+  Button: ElementType;
+  label: string;
+  stages: [string, string, string];
+  /** How long it stays in each stage before the next. */
+  waits: [number, number, number];
+  /** Where it starts in the cycle, so the three do not move together. */
+  offset: number;
+}
+
+const SHOWCASE_BUTTONS: ShowcaseSpec[] = [
+  { Button: SendButton, label: "Send", stages: ["idle", "sending", "sent"], waits: [1500, 600, 2000], offset: 0 },
+  { Button: DownloadButton, label: "Download", stages: ["idle", "downloading", "downloaded"], waits: [1500, 1800, 2000], offset: 500 },
+  { Button: ApproveButton, label: "Approve", stages: ["idle", "approving", "approved"], waits: [1500, 500, 2000], offset: 1000 },
+];
+
+function ShowcaseButton({ spec }: { spec: ShowcaseSpec }) {
+  const [stage, setStage] = useState(0);
+  const [started, setStarted] = useState(false);
+
+  useEffect(() => {
+    if (prefersReducedMotion()) return;
+    const t = setTimeout(() => setStarted(true), spec.offset);
+    return () => clearTimeout(t);
+  }, [spec.offset]);
+
+  useEffect(() => {
+    if (!started) return;
+    const t = setTimeout(() => setStage((stage + 1) % 3), spec.waits[stage]);
+    return () => clearTimeout(t);
+  }, [started, stage, spec.waits]);
+
+  const Button = spec.Button;
+  return (
+    <Button button={DemoButtonLook} status={spec.stages[stage]} className="w-40">
+      {spec.label}
+    </Button>
+  );
+}
+
+function ButtonShowcase() {
+  return (
+    <div aria-hidden className="flex flex-col items-center gap-5">
+      {SHOWCASE_BUTTONS.map((spec) => (
+        <ShowcaseButton key={spec.label} spec={spec} />
+      ))}
+    </div>
+  );
+}
+
 export function Landing({ manifest, animated }: { manifest: ManifestIcon[]; animated: AnimatedIcon[] }) {
   const { dark, toggle } = useTheme();
   const categories = new Set(manifest.map((i) => i.category));
@@ -57,7 +112,7 @@ export function Landing({ manifest, animated }: { manifest: ManifestIcon[]; anim
       </header>
 
       <main className="custom-scroll page-scroll flex-1 overflow-y-auto pb-12 flex flex-col">
-        <div className="mx-auto my-auto w-full" style={{ maxWidth: 1080 }}>
+        <div className="mx-auto my-auto w-full" style={{ maxWidth: 1280 }}>
           <div className="flex flex-col items-center text-center mb-12">
             <h1>
               <img
@@ -109,6 +164,20 @@ export function Landing({ manifest, animated }: { manifest: ManifestIcon[]; anim
                   <ShowcaseIcon key={i.id} icon={i} delay={n * 350} />
                 ))}
               </div>
+            </Tile>
+
+            <Tile
+              href="/buttons"
+              badge={`${ANIMATED_BUTTON_COUNT} buttons`}
+              title="Animated buttons"
+              description="Design system buttons with the motion built in: send, download and approve, each confirming with a check in a circle."
+              stats={[
+                { value: ANIMATED_BUTTON_COUNT, label: "Buttons" },
+                { value: 3, label: "States each" },
+                { value: "CSS", label: "No runtime cost" },
+              ]}
+            >
+              <ButtonShowcase />
             </Tile>
           </div>
         </div>
