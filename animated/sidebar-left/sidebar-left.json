@@ -1,0 +1,22 @@
+{
+  "base": "Navigation/sidebar-left",
+  "category": "Navigation",
+  "description": "Animated left sidebar: the panel divider slides out from the left edge, then the two menu lines fade in as the icon pops",
+  "keywords": [
+    "sidebar",
+    "left",
+    "panel",
+    "open",
+    "expand",
+    "navigation",
+    "drawer",
+    "toggle",
+    "animated"
+  ],
+  "aliases": [
+    "sidebar-open",
+    "open-sidebar",
+    "panel-left-open",
+    "toggle-sidebar"
+  ]
+}

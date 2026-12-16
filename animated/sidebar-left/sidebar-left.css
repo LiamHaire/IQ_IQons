@@ -1,0 +1,137 @@
+/* Sidebar left: the panel divider slides out from the left edge, then the two menu lines fade in as the icon pops.
+   One-shot, 780ms; every animation runs 780ms so animationend fires together; plays only while data-playing="true".
+   Outline, fill and duotone. The frame, divider and lines are the Figma raw stroke geometry (frame at translate(2 4)), so at rest it is the static
+   SidebarLeftIcon: the divider is x 9.75..11.25, y 4..20 and the lines sit at y 8 and 11, x 5..8.5.
+   - Timeline (ms):  0 > 70     icon shrinks to 0.84
+                     40 > 340   divider slides 7.75 right, from the left border to its resting place, ease in and out (steep,
+                                so it is fastest through the middle)
+                     270 > 400  height grows 0.84 > 1.16 (leads)
+                     320 > 450  width grows 0.84 > 1.16 (follows)
+                     340 > 450  line 1 fades in
+                     390 > 500  line 2 fades in
+                     400 > 780  both ease down through 1.0 to a small dip (0.985) and rest
+     The height leads and the width follows, as in the Task animation (measured from the Iconly preview).
+   - The divider starts on top of the left border (x 2..3.5, centre 2.75) and is clipped to the frame's inner edge (inset 5.5 / 3.5, radius
+     5), so it is hidden against the border at first and never pokes out of the rounded corners. The clip sits on a still parent
+     (data-part="panel") so it stays put while the divider moves under it.
+   - Fill and duotone add a panel (data-part="panel-fill", in [data-part="fill-wipe"]) that is the sidebar itself, x 2..11. It is revealed by
+     a clip-path wipe whose right edge rides the divider (2.75 > 11, the same 40 > 340 timing and curve), so the panel grows with it. The
+     clip exists only in the wipe keyframes, so at rest the panel is unclipped.
+   - Fill: the two menu lines are holes in the panel, and a hole cannot fade. Two covers (data-part="cover-1" / "cover-2", the line shapes
+     in the panel colour) sit inside the wipe over the holes, are fully on while the panel grows, and fade out on the lines' timing to
+     reveal them. They are off at rest. Duotone fades the lines in as the outline does (they are solid over the 20% panel).
+   - The icon scales about (12, 12) on two nested groups so x and y have their own timing. At the 1.16 peak the frame spans x 0.4..23.6
+     and y 2.7..21.3, inside the 24x24 frame. */
+
+svg[data-iqon-animated="sidebar-left"] [data-part="pop-x"],
+svg[data-iqon-animated="sidebar-left"] [data-part="pop-y"] {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+svg[data-iqon-animated="sidebar-left"] [data-part="panel"] {
+  clip-path: inset(5.5px 3.5px 5.5px 3.5px round 5px) view-box;
+}
+
+svg[data-iqon-animated="sidebar-left"] [data-part="cover-1"],
+svg[data-iqon-animated="sidebar-left"] [data-part="cover-2"] {
+  opacity: 0;
+}
+
+svg[data-iqon-animated="sidebar-left"][data-playing="true"] [data-part="fill-wipe"] {
+  animation: iqon-sidebar-left-wipe 780ms linear;
+}
+
+svg[data-iqon-animated="sidebar-left"][data-playing="true"] [data-part="cover-1"] {
+  animation: iqon-sidebar-left-cover-1 780ms linear;
+}
+
+svg[data-iqon-animated="sidebar-left"][data-playing="true"] [data-part="cover-2"] {
+  animation: iqon-sidebar-left-cover-2 780ms linear;
+}
+
+svg[data-iqon-animated="sidebar-left"][data-playing="true"] [data-part="pop-x"] {
+  animation: iqon-sidebar-left-pop-x 780ms linear;
+}
+
+svg[data-iqon-animated="sidebar-left"][data-playing="true"] [data-part="pop-y"] {
+  animation: iqon-sidebar-left-pop-y 780ms linear;
+}
+
+svg[data-iqon-animated="sidebar-left"][data-playing="true"] [data-part="divider"] {
+  animation: iqon-sidebar-left-divider 780ms linear;
+}
+
+svg[data-iqon-animated="sidebar-left"][data-playing="true"] [data-part="line-1"] {
+  animation: iqon-sidebar-left-line-1 780ms linear;
+}
+
+svg[data-iqon-animated="sidebar-left"][data-playing="true"] [data-part="line-2"] {
+  animation: iqon-sidebar-left-line-2 780ms linear;
+}
+
+@keyframes iqon-sidebar-left-divider {
+  0%      { translate: -7.75px 0; animation-timing-function: linear; }
+  5.128% { translate: -7.75px 0; animation-timing-function: cubic-bezier(0.8, 0, 0.2, 1); }
+  43.59% { translate: 0 0; }
+  100%    { translate: 0 0; }
+}
+
+@keyframes iqon-sidebar-left-wipe {
+  0%      { clip-path: inset(0 21.25px 0 0) view-box; animation-timing-function: linear; }
+  5.128%  { clip-path: inset(0 21.25px 0 0) view-box; animation-timing-function: cubic-bezier(0.8, 0, 0.2, 1); }
+  43.59%  { clip-path: inset(0 13px 0 0) view-box; }
+  100%    { clip-path: inset(0 13px 0 0) view-box; }
+}
+
+@keyframes iqon-sidebar-left-cover-1 {
+  0%      { opacity: 1; }
+  43.59%  { opacity: 1; animation-timing-function: cubic-bezier(0.33, 0, 0.67, 1); }
+  57.692% { opacity: 0; }
+  100%    { opacity: 0; }
+}
+
+@keyframes iqon-sidebar-left-cover-2 {
+  0%      { opacity: 1; }
+  50%     { opacity: 1; animation-timing-function: cubic-bezier(0.33, 0, 0.67, 1); }
+  64.103% { opacity: 0; }
+  100%    { opacity: 0; }
+}
+
+@keyframes iqon-sidebar-left-line-1 {
+  0%      { opacity: 0; }
+  43.59% { opacity: 0; animation-timing-function: cubic-bezier(0.33, 0, 0.67, 1); }
+  57.692% { opacity: 1; }
+  100%    { opacity: 1; }
+}
+
+@keyframes iqon-sidebar-left-line-2 {
+  0%      { opacity: 0; }
+  50% { opacity: 0; animation-timing-function: cubic-bezier(0.33, 0, 0.67, 1); }
+  64.103% { opacity: 1; }
+  100%    { opacity: 1; }
+}
+
+@keyframes iqon-sidebar-left-pop-y {
+  0%      { scale: 1 1; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  8.974% { scale: 1 0.84; }
+  34.615% { scale: 1 0.84; animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1); }
+  51.282% { scale: 1 1.16; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
+  76.923% { scale: 1 0.985; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
+  100%    { scale: 1 1; }
+}
+
+@keyframes iqon-sidebar-left-pop-x {
+  0%      { scale: 1 1; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  8.974% { scale: 0.84 1; }
+  41.026% { scale: 0.84 1; animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1); }
+  57.692% { scale: 1.16 1; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
+  83.333% { scale: 0.985 1; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
+  100%    { scale: 1 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="sidebar-left"] [data-part] {
+    animation: none !important;
+  }
+}
