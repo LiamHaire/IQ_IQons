@@ -1,11 +1,27 @@
-/* Lightning: the bolt shoots in diagonally from the top-right corner of the frame, then flickers to 25% opacity three times.
-   One-shot, 800ms; both animations run 800ms so animationend fires together; plays only while data-playing="true".
+/* Lightning: the bolt shoots in diagonally from the top-right corner of the frame squeezed thin, widens as it lands and pops past full size
+   with a bounce, then settles while it flickers to 25% opacity three times.
+   One-shot, 800ms; every animation runs 800ms so animationend fires together; plays only while data-playing="true".
    - The 24x24 frame clips the entry (overflow is NOT visible). The bolt spans x 4..20, y 2..22, so starting 22 right and 22 up puts it
      fully outside the frame (its left edge at x 26, its bottom tip at y 0). It travels along the diagonal to its resting place.
-   - Timeline (ms):  0 > 256    shoots in from the top-right: a firm start, easing to a stop
+   - The squeeze follows the Paper plane sent animation: in flight the bolt is thin and a little tall (0.5 wide, 1.1 tall), the way the
+     plane is stretched thin; it widens as it arrives, then lands with one bounce (squash, pop, undershoot, rest). [data-part="icon"]
+     carries the travel and the flicker; [data-part="pop-x"] and [data-part="pop-y"] inside it carry the width and the height, scaled about
+     (12, 12), so each has its own timing.
+   - Timeline (ms):  0 > 256    shoots in from the top-right: a firm start, easing to a stop; thin (0.5 x 1.1) until 112, then widening
+                     112 > 330  width 0.5 > 1.14 (pop), reaching 0.9 or so as it arrives
+                     176 > 296  height 1.1 > 0.94 (squash on landing), 296 > 400 springs to 1.08 (pop)
+                     256 > 320  slides 1 px past its resting place along the diagonal, back by 544
+                     400 > 640  both ease down through a small undershoot (0.97 wide at 480, 0.985 tall at 520) and rest
                      272 > 736  three flickers, each 176ms apart: 28ms down to 0.25, held 52ms, 28ms back to 1, then a 68ms gap
                      736 > 800  rest at full opacity
+   - At the peaks the bolt stays inside the frame: 1.14 wide spans x 2.9..21.1, 1.08 tall spans y 1.2..22.8, plus the 1 px slide.
    - Opacity never goes below 0.25, so the bolt never fully disappears during the flicker. */
+
+svg[data-iqon-animated="lightning"] [data-part="pop-x"],
+svg[data-iqon-animated="lightning"] [data-part="pop-y"] {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
 
 svg[data-iqon-animated="lightning"][data-playing="true"] [data-part="icon"] {
   animation:
@@ -13,10 +29,39 @@ svg[data-iqon-animated="lightning"][data-playing="true"] [data-part="icon"] {
     iqon-lightning-flicker 800ms linear;
 }
 
+svg[data-iqon-animated="lightning"][data-playing="true"] [data-part="pop-x"] {
+  animation: iqon-lightning-pop-x 800ms linear;
+}
+
+svg[data-iqon-animated="lightning"][data-playing="true"] [data-part="pop-y"] {
+  animation: iqon-lightning-pop-y 800ms linear;
+}
+
 @keyframes iqon-lightning-shoot {
   0%   { translate: 22px -22px; animation-timing-function: cubic-bezier(0.3, 0.4, 0.25, 1); }
-  32%  { translate: 0 0; }
+  32%  { translate: 0 0; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  40%  { translate: -1px 1px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  68%  { translate: 0 0; }
   100% { translate: 0 0; }
+}
+
+@keyframes iqon-lightning-pop-x {
+  0%   { scale: 0.5 1; }
+  14%  { scale: 0.5 1; animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1); }
+  41%  { scale: 1.14 1; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  60%  { scale: 0.97 1; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  78%  { scale: 1 1; }
+  100% { scale: 1 1; }
+}
+
+@keyframes iqon-lightning-pop-y {
+  0%   { scale: 1 1.1; }
+  22%  { scale: 1 1.1; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  37%  { scale: 1 0.94; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  50%  { scale: 1 1.08; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  65%  { scale: 1 0.985; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  80%  { scale: 1 1; }
+  100% { scale: 1 1; }
 }
 
 @keyframes iqon-lightning-flicker {

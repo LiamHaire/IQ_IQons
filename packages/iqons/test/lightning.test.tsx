@@ -52,13 +52,33 @@ describe("lightning animation", () => {
     expect(dips).toHaveLength(3);
   });
 
-  it("plays once, only while playing: both animations last the same 0.8s, none repeats", () => {
+  it("plays once, only while playing: all four animations last the same 0.8s, none repeats", () => {
     const sheet = css();
-    expect(sheet.match(/\[data-playing="true"\][^{]*\{animation:/g)).toHaveLength(1);
-    expect(sheet.match(/ 800ms linear/g)).toHaveLength(2);
+    expect(sheet.match(/\[data-playing="true"\][^{]*\{animation:/g)).toHaveLength(3);
+    expect(sheet.match(/ 800ms linear/g)).toHaveLength(4);
     expect(sheet).not.toContain("infinite");
     const ungated = sheet.replace(/\[data-playing="true"\][^{]*\{animation:/g, "").replace(/@media.*$/, "");
     expect(ungated).not.toContain("animation:");
+  });
+
+  it("flies in squeezed thin, widens and pops past full size with one bounce, then rests at exactly full size", () => {
+    const scales = (name: string) => [...keyframes(name).matchAll(/([\d.]+)%\{scale: ([\d.]+) ([\d.]+);/g)].map((m) => ({ at: Number(m[1]), x: Number(m[2]), y: Number(m[3]) }));
+    const x = scales("iqon-lightning-pop-x");
+    const y = scales("iqon-lightning-pop-y");
+    expect(x[0]).toMatchObject({ at: 0, x: 0.5 });
+    expect(Math.max(...x.map((k) => k.x))).toBe(1.14);
+    expect(Math.min(...x.slice(x.findIndex((k) => k.x === 1.14)).map((k) => k.x))).toBeLessThan(1);
+    expect(y[0]).toMatchObject({ at: 0, y: 1.1 });
+    expect(y.some((k) => k.y < 1)).toBe(true);
+    expect(x[x.length - 1]).toMatchObject({ at: 100, x: 1, y: 1 });
+    expect(y[y.length - 1]).toMatchObject({ at: 100, x: 1, y: 1 });
+  });
+
+  it("stays inside the 24 frame at the peaks of the pop (the bolt spans x 4..20, y 2..22 about 12, 12, plus the 1px slide past rest)", () => {
+    expect(12 - 8 * 1.14).toBeGreaterThan(1);
+    expect(12 + 8 * 1.14 + 1).toBeLessThan(24);
+    expect(12 - 10 * 1.08 - 1).toBeGreaterThan(0);
+    expect(12 + 10 * 1.08 + 1).toBeLessThan(24);
   });
 
   it("respects reduced motion", () => {

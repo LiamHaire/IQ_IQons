@@ -3,7 +3,7 @@
      padding, 18px wide content). At rest (data-playing="false", or reduced motion) they are a row at y=14.
    - While data-playing="true" it LOOPS (animation-iteration-count: infinite) until the app sets playing back to false, so
      animationend never fires for it and apps must not use onAnimationEnd to stop it. Stopping returns it to the resting row.
-   - Three dots, three positions (1 = x 5, 2 = x 12, 3 = x 19). The cycle is 2400ms: three 800ms hops. In each hop two dots
+   - Three dots, three positions (1 = x 5, 2 = x 12, 3 = x 19). The cycle is 1800ms: three 600ms hops. In each hop two dots
      move one position right along a LOW arc and the third goes from position 3 back to position 1 along a HIGH arc,
      over the others. After three hops every dot is back where it started, so the loop has no seam.
        hop 1 (0-33%):   a 1>2 low,  b 2>3 low,  c 3>1 high
@@ -22,20 +22,20 @@
 
 svg[data-iqon-animated="bouncing-dots"][data-playing="true"] [data-part="dot-a"] {
   animation:
-    iqon-bouncing-dots-a-x 2400ms linear infinite,
-    iqon-bouncing-dots-a-y 2400ms linear infinite;
+    iqon-bouncing-dots-a-x 1800ms linear infinite,
+    iqon-bouncing-dots-a-y 1800ms linear infinite;
 }
 
 svg[data-iqon-animated="bouncing-dots"][data-playing="true"] [data-part="dot-b"] {
   animation:
-    iqon-bouncing-dots-b-x 2400ms linear infinite,
-    iqon-bouncing-dots-b-y 2400ms linear infinite;
+    iqon-bouncing-dots-b-x 1800ms linear infinite,
+    iqon-bouncing-dots-b-y 1800ms linear infinite;
 }
 
 svg[data-iqon-animated="bouncing-dots"][data-playing="true"] [data-part="dot-c"] {
   animation:
-    iqon-bouncing-dots-c-x 2400ms linear infinite,
-    iqon-bouncing-dots-c-y 2400ms linear infinite;
+    iqon-bouncing-dots-c-x 1800ms linear infinite,
+    iqon-bouncing-dots-c-y 1800ms linear infinite;
 }
 
 /* x: offset from the dot's own resting x, one position = 7. a rests at 1, b at 2, c at 3. */
