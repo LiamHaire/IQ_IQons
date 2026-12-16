@@ -1,0 +1,24 @@
+{
+  "base": "Communications/microphone",
+  "category": "Communications",
+  "description": "Animated microphone: the icon pops while a level moves up and down inside the mic body, as if picking up sound, then returns to rest",
+  "keywords": [
+    "microphone",
+    "mic",
+    "audio",
+    "voice",
+    "speak",
+    "speaking",
+    "listening",
+    "recording",
+    "sound",
+    "level",
+    "animated"
+  ],
+  "aliases": [
+    "mic-listening",
+    "voice-input",
+    "speaking",
+    "recording-audio"
+  ]
+}
