@@ -9,6 +9,7 @@ export default defineConfig({
   resolve: {
     alias: [
       { find: /^@iq\/iqons\/animated$/, replacement: src("animated.ts") },
+      { find: /^@iq\/iqons\/buttons$/, replacement: src("buttons.ts") },
       { find: /^@iq\/iqons$/, replacement: src("index.ts") },
     ],
   },

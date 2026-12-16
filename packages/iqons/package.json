@@ -17,6 +17,10 @@
       "types": "./dist/animated.d.ts",
       "import": "./dist/animated.js"
     },
+    "./buttons": {
+      "types": "./dist/buttons.d.ts",
+      "import": "./dist/buttons.js"
+    },
     "./icons/*": {
       "types": "./dist/generated/*.d.ts",
       "import": "./dist/generated/*.js"
