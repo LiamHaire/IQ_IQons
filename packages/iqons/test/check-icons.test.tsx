@@ -1,4 +1,6 @@
 import { describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { render } from "@testing-library/react";
 import { CheckCircleAnimation, CheckSquareAnimation } from "../src/animated.js";
 
@@ -12,6 +14,14 @@ const kinds = {
   "check-circle": CheckCircleAnimation,
   "check-square": CheckSquareAnimation,
 } as const;
+
+// each animation is built from the static icon of the same name, and the shape is this far from the centre to its side (the circle's radius)
+const statics = {
+  "check-circle": { dir: "Status & feedback", reach: 10 },
+  "check-square": { dir: "Workflow & productivity", reach: 9 },
+} as const;
+const staticD = (id: keyof typeof statics, weight: string) =>
+  [...readFileSync(resolve(__dirname, `../../../icons/${statics[id].dir}/${id}-${weight}.svg`), "utf8").matchAll(/ d="([^"]*)"/g)].map((m) => m[1]);
 
 type Stop = { t: number; raw: string };
 const stops = (css: string, name: string): Stop[] => {
@@ -46,6 +56,20 @@ for (const [id, Cmp] of Object.entries(kinds)) {
         expect(s.querySelector('[data-part="spin"]')).toBeNull();
         expect(s.hasAttribute("data-iqon-animated")).toBe(true);
       }
+    });
+
+    it("is the static icon of the same name, unchanged: the same ring, tick, tint and fill, so it rests exactly as that icon", () => {
+      const key = id as keyof typeof statics;
+      const ds = (el: Element | null) => [...(el?.querySelectorAll("path") ?? [])].map((p) => p.getAttribute("d"));
+      // outline: static is [tick, ring]; the animation draws [ring, tick]
+      const [tickD, ringD] = staticD(key, "outline");
+      expect(ds(mount("regular"))).toEqual([ringD, tickD]);
+      // duotone: static is [tint, tick, ring]; the animation draws [tint, ring, tick]
+      const [tintD, dTick, dRing] = staticD(key, "duotone");
+      expect(ds(mount("duotone"))).toEqual([tintD, dRing, dTick]);
+      // fill: the one static path (the shape with the tick cut out), then the cover, which is the tick
+      const [fillD] = staticD(key, "fill");
+      expect(ds(mount("fill"))).toEqual([fillD, tickD]);
     });
 
     it("draws the tick as a part of its own, outside the shape, in outline and duotone; in fill it is a hole with a cover inside the shape", () => {
@@ -91,10 +115,10 @@ for (const [id, Cmp] of Object.entries(kinds)) {
       expect(cov.map((s) => [Math.round(s.t), clip(s)])).toEqual([[0, FULL], [190, FULL], [D, ERASED]]);
     });
 
-    it("keeps the shape inside the 24 frame at its largest: 9 units from the centre to a side, times 1.14", () => {
+    it("keeps the shape inside the 24 frame at its largest: its own distance from the centre to a side, times 1.14", () => {
       const biggest = Math.max(...track("shape").map(scale));
       expect(biggest).toBe(1.14);
-      expect(9 * biggest).toBeLessThan(12);
+      expect(statics[id as keyof typeof statics].reach * biggest).toBeLessThan(12);
     });
 
     it("only plays while playing, every animation lasts the same 470ms, and none repeats", () => {
