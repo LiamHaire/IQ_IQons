@@ -11,9 +11,9 @@
     "confirmed"
   ],
   "aliases": [
-    "check-circle",
     "tick-circle",
     "success-circle",
-    "done-circle"
+    "done-circle",
+    "success"
   ]
 }

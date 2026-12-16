@@ -978,13 +978,6 @@
       "category": "Status & feedback",
       "kind": "decide"
     },
-    "success": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "SuccessIcon",
-      "category": "Status & feedback",
-      "kind": "decide"
-    },
     "circle-dashed": {
       "decision": "accept",
       "phosphor": [
@@ -1887,6 +1880,15 @@
       ],
       "iqons": "GraduationCapIcon",
       "category": "Education",
+      "kind": "same-name"
+    },
+    "check-circle": {
+      "decision": "accept",
+      "phosphor": [
+        "CheckCircleIcon"
+      ],
+      "iqons": "CheckCircleIcon",
+      "category": "Status & feedback",
       "kind": "same-name"
     }
   }

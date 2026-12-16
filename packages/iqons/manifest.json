@@ -1488,6 +1488,34 @@
       "replaces": []
     },
     {
+      "name": "CheckCircleIcon",
+      "id": "check-circle",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Circle containing a tick, for a successful, completed or approved outcome",
+      "keywords": [
+        "success",
+        "successful",
+        "tick",
+        "check",
+        "done",
+        "complete",
+        "approved",
+        "confirmed"
+      ],
+      "aliases": [
+        "tick-circle",
+        "success-circle",
+        "done-circle",
+        "success"
+      ],
+      "replaces": []
+    },
+    {
       "name": "CheckIcon",
       "id": "check",
       "category": "Workflow & productivity",
@@ -5583,34 +5611,6 @@
         "shop",
         "app-store",
         "marketplace"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "SuccessIcon",
-      "id": "success",
-      "category": "Status & feedback",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Circle containing a tick, for a successful, completed or approved outcome",
-      "keywords": [
-        "success",
-        "successful",
-        "tick",
-        "check",
-        "done",
-        "complete",
-        "approved",
-        "confirmed"
-      ],
-      "aliases": [
-        "check-circle",
-        "tick-circle",
-        "success-circle",
-        "done-circle"
       ],
       "replaces": []
     },
