@@ -1,0 +1,21 @@
+{
+  "base": "Workflow & productivity/check-square",
+  "category": "Workflow & productivity",
+  "description": "Animated check square: it starts empty, the square pops in past its size and settles, then the tick draws in",
+  "keywords": [
+    "check",
+    "square",
+    "checkbox",
+    "tick",
+    "done",
+    "complete",
+    "selected",
+    "animated"
+  ],
+  "aliases": [
+    "tick-square",
+    "checkbox-checked",
+    "check-box",
+    "square-check"
+  ]
+}

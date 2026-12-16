@@ -1,0 +1,24 @@
+{
+  "base": "Documents & content/download",
+  "category": "Documents & content",
+  "description": "Looping download: the arrow rolls down into the line and disappears into it, comes back in from the top and keeps rolling down without a pause, the line dipping as the head lands",
+  "loop": true,
+  "keywords": [
+    "download",
+    "save",
+    "arrow",
+    "down",
+    "tray",
+    "line",
+    "loading",
+    "progress",
+    "downloading",
+    "animated"
+  ],
+  "aliases": [
+    "downloading",
+    "download-arrow",
+    "download-progress",
+    "save-download"
+  ]
+}

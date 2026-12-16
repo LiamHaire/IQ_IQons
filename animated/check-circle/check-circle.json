@@ -1,0 +1,22 @@
+{
+  "base": "Workflow & productivity/check-circle",
+  "category": "Workflow & productivity",
+  "description": "Animated check circle: it starts empty, the circle pops in past its size and settles, then the tick draws in",
+  "keywords": [
+    "check",
+    "circle",
+    "tick",
+    "done",
+    "complete",
+    "success",
+    "confirm",
+    "approved",
+    "animated"
+  ],
+  "aliases": [
+    "tick-circle",
+    "check-circle",
+    "success",
+    "done-circle"
+  ]
+}

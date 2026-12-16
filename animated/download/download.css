@@ -1,0 +1,102 @@
+/* Download: the arrow rolls down into the line and is swallowed by it, comes back in from the top of the frame and keeps rolling down, without a
+   pause, again and again; each time its head lands on the line the line dips 1px and springs back. The standard pop plays once as it starts.
+   LOOPS (animation-iteration-count: infinite) while data-playing="true" and stops, back at rest, when it is false; animationend never fires for the
+   loop, so apps must not use it to stop it. The pop is one-shot.
+   - Geometry is the static Download icon, unchanged: the arrow is 2 to 18.33 tall, the line is 20.5 to 22, on the 24 frame.
+   - One speed all the way, linear: 19 units in 400ms, so there is no slowing and no rest anywhere in the arrow's travel.
+       0 > 100      the arrow stays in its place while the icon shrinks
+       100 > 500    it drops from its place into the line (the first pass)
+       500 on     the loop: 800ms a pass, from above the frame, down through the frame, into the line, and straight round again. It is hidden at both
+                  ends of a pass (above the frame, and inside the line), so the jump from the end of a pass to the start of the next cannot be seen.
+   - Its head reaches the line 2.17 units into a drop: at 146ms the first time, then 446ms into every pass. From then on the arrow is
+     clipped at the top of the line, so it disappears into it.
+   - The line: it dips 1px (70ms), springs back past its place (-0.35 at +170ms), 0.12 at +260ms, and is still at +340ms. It has its own 800ms loop,
+     started 300ms in, so that its first dip is the first landing and every later dip is a landing.
+   - The clip on the arrow (data-part="arrow-clip", a still group) follows the line: its bottom edge is the top of the line, so the arrow always meets the
+     line and never leaves a gap or goes through it.
+   - Pop (666ms, once): shrink to 0.84 by 70ms, hold, then as the head first lands the height grows to 1.16 and the width follows, dip 0.985, rest. The icon
+     scales about (12, 12) on two nested groups so x and y have their own timing; at 1.16 it spans y 0.4 to 23.6, inside the frame. */
+
+svg[data-iqon-animated="download"] [data-part="pop-x"],
+svg[data-iqon-animated="download"] [data-part="pop-y"] {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+svg[data-iqon-animated="download"][data-playing="true"] [data-part="arrow"] {
+  animation:
+    iqon-download-drop 400ms linear 100ms both,
+    iqon-download-pass 800ms linear 500ms infinite;
+}
+
+svg[data-iqon-animated="download"][data-playing="true"] [data-part="line"] {
+  animation: iqon-download-line 800ms linear -300ms infinite;
+}
+
+svg[data-iqon-animated="download"][data-playing="true"] [data-part="arrow-clip"] {
+  animation: iqon-download-clip 800ms linear -300ms infinite;
+}
+
+svg[data-iqon-animated="download"][data-playing="true"] [data-part="pop-x"] {
+  animation: iqon-download-pop-x 666ms linear;
+}
+
+svg[data-iqon-animated="download"][data-playing="true"] [data-part="pop-y"] {
+  animation: iqon-download-pop-y 666ms linear;
+}
+
+@keyframes iqon-download-drop {
+  from { translate: 0 0; }
+  to   { translate: 0 19px; }
+}
+
+@keyframes iqon-download-pass {
+  from { translate: 0 -19px; }
+  to   { translate: 0 19px; }
+}
+
+@keyframes iqon-download-line {
+  0% { translate: 0 0px; }
+  55.75% { translate: 0 0px; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  64.5% { translate: 0 1px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  77% { translate: 0 -0.35px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  88.25% { translate: 0 0.12px; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  98.25% { translate: 0 0px; }
+  100% { translate: 0 0px; }
+}
+
+@keyframes iqon-download-clip {
+  0% { clip-path: inset(0 0 3.5px 0) view-box; }
+  55.75% { clip-path: inset(0 0 3.5px 0) view-box; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  64.5% { clip-path: inset(0 0 2.5px 0) view-box; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  77% { clip-path: inset(0 0 3.85px 0) view-box; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  88.25% { clip-path: inset(0 0 3.38px 0) view-box; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  98.25% { clip-path: inset(0 0 3.5px 0) view-box; }
+  100% { clip-path: inset(0 0 3.5px 0) view-box; }
+}
+
+@keyframes iqon-download-pop-y {
+  0% { scale: 1 1; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  10.511% { scale: 1 0.84; }
+  21.922% { scale: 1 0.84; animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1); }
+  41.441% { scale: 1 1.16; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
+  71.471% { scale: 1 0.985; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
+  92.492% { scale: 1 1; }
+  100% { scale: 1 1; }
+}
+
+@keyframes iqon-download-pop-x {
+  0% { scale: 1 1; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  10.511% { scale: 0.84 1; }
+  29.429% { scale: 0.84 1; animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1); }
+  48.949% { scale: 1.16 1; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
+  78.979% { scale: 0.985 1; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
+  100% { scale: 1 1; }
+  100% { scale: 1 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="download"] [data-part] {
+    animation: none !important;
+  }
+}

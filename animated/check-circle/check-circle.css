@@ -1,0 +1,63 @@
+/* Check circle: the animation is the confirm stage of the Send button. It starts empty; the circle pops in, and then the tick draws in.
+   One-shot, 470ms; every animation runs 470ms so animationend fires together; plays only while data-playing="true".
+   - Timeline (ms):  0 > 253    the circle fades in as it grows from 0.4 to 1.14
+                     253 > 368  it dips back to 0.97
+                     368 > 460  it settles on 1
+                     190 > 470  the tick draws in, left to right, sine in and out (the tick is not scaled: only the circle pops)
+   - [data-part="shape"] holds everything but the tick: the circle, and in duotone its 20% tint. It scales about (12, 12): 1.14 of 9 units is
+     10.3, so the circle stays inside the 24 frame.
+   - The tick is the static check-square icon's tick, unchanged, drawn with a clip-path wipe along its length (a left arm, a point, a long arm:
+     x only increases), as in the Task icon.
+   - Fill weight: the tick is a hole in the circle, which cannot be drawn. A cover of the same colour and shape (data-part="tick-cover") sits
+     inside the shape over the hole, and wipes away left to right from 190ms, which draws the tick. It is hidden at rest. */
+
+svg[data-iqon-animated="check-circle"] [data-part="shape"] {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+svg[data-iqon-animated="check-circle"] [data-part="tick"] {
+  clip-path: inset(-6% -4% -6% -4%) fill-box;
+}
+
+svg[data-iqon-animated="check-circle"] [data-part="tick-cover"] {
+  clip-path: inset(-6% 100% -6% 0%) fill-box;
+}
+
+svg[data-iqon-animated="check-circle"][data-playing="true"] [data-part="shape"] {
+  animation: iqon-check-circle-shape 470ms linear;
+}
+
+svg[data-iqon-animated="check-circle"][data-playing="true"] [data-part="tick"] {
+  animation: iqon-check-circle-tick 470ms linear;
+}
+
+svg[data-iqon-animated="check-circle"][data-playing="true"] [data-part="tick-cover"] {
+  animation: iqon-check-circle-cover 470ms linear;
+}
+
+@keyframes iqon-check-circle-shape {
+  0% { opacity: 0; scale: 0.4; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
+  53.83% { opacity: 1; scale: 1.14; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  78.298% { opacity: 1; scale: 0.97; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  97.872% { opacity: 1; scale: 1; }
+  100% { opacity: 1; scale: 1; }
+}
+
+@keyframes iqon-check-circle-tick {
+  0% { clip-path: inset(-6% 100% -6% 0%) fill-box; }
+  40.426% { clip-path: inset(-6% 100% -6% 0%) fill-box; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  100% { clip-path: inset(-6% -4% -6% -4%) fill-box; }
+}
+
+@keyframes iqon-check-circle-cover {
+  0% { clip-path: inset(-6% -4% -6% -4%) fill-box; }
+  40.426% { clip-path: inset(-6% -4% -6% -4%) fill-box; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  100% { clip-path: inset(-6% 0% -6% 100%) fill-box; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  svg[data-iqon-animated="check-circle"] [data-part] {
+    animation: none !important;
+  }
+}
