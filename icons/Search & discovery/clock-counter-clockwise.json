@@ -1,0 +1,19 @@
+{
+  "description": "Clock with an anticlockwise arrow, for recent activity, previous versions or past records",
+  "keywords": [
+    "history",
+    "recent",
+    "past",
+    "undo",
+    "previous",
+    "activity",
+    "revisions",
+    "timeline"
+  ],
+  "aliases": [
+    "recent-activity",
+    "version-history",
+    "activity-history",
+    "history"
+  ]
+}

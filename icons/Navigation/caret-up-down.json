@@ -1,0 +1,21 @@
+{
+  "description": "An upward chevron above a downward chevron, for a select or dropdown that opens in either direction, or for reordering",
+  "keywords": [
+    "chevron",
+    "up",
+    "down",
+    "select",
+    "dropdown",
+    "combobox",
+    "picker",
+    "vertical",
+    "sort"
+  ],
+  "aliases": [
+    "chevrons-up-down",
+    "select",
+    "combobox",
+    "chevron-up-down"
+  ],
+  "uniformWeights": true
+}

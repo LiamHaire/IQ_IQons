@@ -1,0 +1,19 @@
+{
+  "description": "Stack of server units with status lights, for servers, hosting or back-end infrastructure",
+  "keywords": [
+    "server",
+    "hosting",
+    "infrastructure",
+    "rack",
+    "back end",
+    "hardware",
+    "data centre",
+    "host"
+  ],
+  "aliases": [
+    "server-rack",
+    "host-server",
+    "data-centre",
+    "server"
+  ]
+}

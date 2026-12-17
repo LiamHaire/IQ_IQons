@@ -1,0 +1,19 @@
+{
+  "description": "Speaker with sound waves, for unmuting audio or turning sound on",
+  "keywords": [
+    "sound",
+    "on",
+    "unmute",
+    "audio",
+    "volume",
+    "speaker",
+    "audio on",
+    "loud"
+  ],
+  "aliases": [
+    "speaker-simple-high",
+    "speaker-waves",
+    "audio-on",
+    "sound-on"
+  ]
+}

@@ -1,13 +1,6 @@
 {
   "phosphorVersion": "2.1.10",
   "decisions": {
-    "menu": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "MenuIcon",
-      "category": "Navigation",
-      "kind": "decide"
-    },
     "align-bottom": {
       "decision": "accept",
       "phosphor": [
@@ -44,78 +37,6 @@
       "category": "Layout",
       "kind": "same-name"
     },
-    "arrow-down": {
-      "decision": "accept",
-      "phosphor": [
-        "ArrowDownIcon"
-      ],
-      "iqons": "ArrowDownIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "arrow-down-left": {
-      "decision": "accept",
-      "phosphor": [
-        "ArrowDownLeftIcon"
-      ],
-      "iqons": "ArrowDownLeftIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "arrow-down-right": {
-      "decision": "accept",
-      "phosphor": [
-        "ArrowDownRightIcon"
-      ],
-      "iqons": "ArrowDownRightIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "arrow-left": {
-      "decision": "accept",
-      "phosphor": [
-        "ArrowLeftIcon"
-      ],
-      "iqons": "ArrowLeftIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "arrow-right": {
-      "decision": "accept",
-      "phosphor": [
-        "ArrowRightIcon"
-      ],
-      "iqons": "ArrowRightIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "arrow-up": {
-      "decision": "accept",
-      "phosphor": [
-        "ArrowUpIcon"
-      ],
-      "iqons": "ArrowUpIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "arrow-up-left": {
-      "decision": "accept",
-      "phosphor": [
-        "ArrowUpLeftIcon"
-      ],
-      "iqons": "ArrowUpLeftIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "arrow-up-right": {
-      "decision": "accept",
-      "phosphor": [
-        "ArrowUpRightIcon"
-      ],
-      "iqons": "ArrowUpRightIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
     "calendar": {
       "decision": "accept",
       "phosphor": [
@@ -132,15 +53,6 @@
       ],
       "iqons": "ClockIcon",
       "category": "Calendar & scheduling",
-      "kind": "same-name"
-    },
-    "layout": {
-      "decision": "accept",
-      "phosphor": [
-        "LayoutIcon"
-      ],
-      "iqons": "LayoutIcon",
-      "category": "Navigation",
       "kind": "same-name"
     },
     "magnifying-glass-minus": {
@@ -161,24 +73,6 @@
       "category": "Layout",
       "kind": "same-name"
     },
-    "sign-out": {
-      "decision": "accept",
-      "phosphor": [
-        "SignOutIcon"
-      ],
-      "iqons": "SignOutIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "swap": {
-      "decision": "accept",
-      "phosphor": [
-        "SwapIcon"
-      ],
-      "iqons": "SwapIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
     "rotate-left": {
       "decision": "decline",
       "phosphor": [],
@@ -191,13 +85,6 @@
       "phosphor": [],
       "iqons": "RotateRightIcon",
       "category": "Layout",
-      "kind": "decide"
-    },
-    "sidebar-left": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "SidebarLeftIcon",
-      "category": "Navigation",
       "kind": "decide"
     },
     "sidebar-right": {
@@ -228,20 +115,6 @@
       "category": "Calendar & scheduling",
       "kind": "decide"
     },
-    "grid": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "GridIcon",
-      "category": "Navigation",
-      "kind": "decide"
-    },
-    "fullscreen": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "FullscreenIcon",
-      "category": "Navigation",
-      "kind": "decide"
-    },
     "calendar-dot": {
       "decision": "accept",
       "phosphor": [
@@ -260,42 +133,6 @@
       "category": "Calendar & scheduling",
       "kind": "same-name"
     },
-    "caret-down": {
-      "decision": "accept",
-      "phosphor": [
-        "CaretDownIcon"
-      ],
-      "iqons": "CaretDownIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "caret-left": {
-      "decision": "accept",
-      "phosphor": [
-        "CaretLeftIcon"
-      ],
-      "iqons": "CaretLeftIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "caret-right": {
-      "decision": "accept",
-      "phosphor": [
-        "CaretRightIcon"
-      ],
-      "iqons": "CaretRightIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "caret-up": {
-      "decision": "accept",
-      "phosphor": [
-        "CaretUpIcon"
-      ],
-      "iqons": "CaretUpIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
     "coffee": {
       "decision": "accept",
       "phosphor": [
@@ -305,15 +142,6 @@
       "category": "Calendar & scheduling",
       "kind": "same-name"
     },
-    "dots-three-vertical": {
-      "decision": "accept",
-      "phosphor": [
-        "DotsThreeVerticalIcon"
-      ],
-      "iqons": "DotsThreeVerticalIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
     "calendar-star": {
       "decision": "accept",
       "phosphor": [
@@ -321,33 +149,6 @@
       ],
       "iqons": "CalendarStarIcon",
       "category": "Calendar & scheduling",
-      "kind": "same-name"
-    },
-    "house": {
-      "decision": "accept",
-      "phosphor": [
-        "HouseIcon"
-      ],
-      "iqons": "HouseIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "storefront": {
-      "decision": "accept",
-      "phosphor": [
-        "StorefrontIcon"
-      ],
-      "iqons": "StorefrontIcon",
-      "category": "Navigation",
-      "kind": "same-name"
-    },
-    "arrow-square-out": {
-      "decision": "accept",
-      "phosphor": [
-        "ArrowSquareOutIcon"
-      ],
-      "iqons": "ArrowSquareOutIcon",
-      "category": "Navigation",
       "kind": "same-name"
     },
     "repeat": {
@@ -378,14 +179,11 @@
       "kind": "same-name"
     },
     "dots-three-horizontal": {
-      "decision": "accept",
-      "phosphor": [
-        "DotsThreeIcon"
-      ],
+      "decision": "decline",
+      "phosphor": [],
       "iqons": "DotsThreeHorizontalIcon",
       "category": "Navigation",
-      "kind": "mapped",
-      "renameTo": "dots-three-horizontal"
+      "kind": "decide"
     },
     "chat": {
       "decision": "accept",
@@ -529,20 +327,6 @@
       "category": "Communications",
       "kind": "same-name"
     },
-    "duplicate": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "DuplicateIcon",
-      "category": "Data Actions",
-      "kind": "decide"
-    },
-    "paste": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "PasteIcon",
-      "category": "Data Actions",
-      "kind": "decide"
-    },
     "restore": {
       "decision": "decline",
       "phosphor": [],
@@ -676,13 +460,6 @@
       "category": "Data Actions",
       "kind": "same-name"
     },
-    "import": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "ImportIcon",
-      "category": "Sharing",
-      "kind": "decide"
-    },
     "merge": {
       "decision": "decline",
       "phosphor": [],
@@ -735,147 +512,10 @@
       "category": "Sharing",
       "kind": "same-name"
     },
-    "notes": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "NotesIcon",
-      "category": "Documents & content",
-      "kind": "decide"
-    },
-    "clipboard": {
-      "decision": "accept",
-      "phosphor": [
-        "ClipboardIcon"
-      ],
-      "iqons": "ClipboardIcon",
-      "category": "Documents & content",
-      "kind": "same-name"
-    },
-    "download": {
-      "decision": "accept",
-      "phosphor": [
-        "DownloadIcon"
-      ],
-      "iqons": "DownloadIcon",
-      "category": "Documents & content",
-      "kind": "same-name"
-    },
-    "folder": {
-      "decision": "accept",
-      "phosphor": [
-        "FolderIcon"
-      ],
-      "iqons": "FolderIcon",
-      "category": "Documents & content",
-      "kind": "same-name"
-    },
-    "paragraph": {
-      "decision": "accept",
-      "phosphor": [
-        "ParagraphIcon"
-      ],
-      "iqons": "ParagraphIcon",
-      "category": "Documents & content",
-      "kind": "same-name"
-    },
-    "ticket": {
-      "decision": "accept",
-      "phosphor": [
-        "TicketIcon"
-      ],
-      "iqons": "TicketIcon",
-      "category": "Documents & content",
-      "kind": "same-name"
-    },
-    "upload": {
-      "decision": "accept",
-      "phosphor": [
-        "UploadIcon"
-      ],
-      "iqons": "UploadIcon",
-      "category": "Documents & content",
-      "kind": "same-name"
-    },
-    "file-audio": {
-      "decision": "accept",
-      "phosphor": [
-        "FileAudioIcon"
-      ],
-      "iqons": "FileAudioIcon",
-      "category": "Documents & content",
-      "kind": "same-name"
-    },
-    "file-image": {
-      "decision": "accept",
-      "phosphor": [
-        "FileImageIcon"
-      ],
-      "iqons": "FileImageIcon",
-      "category": "Documents & content",
-      "kind": "same-name"
-    },
-    "file-video": {
-      "decision": "accept",
-      "phosphor": [
-        "FileVideoIcon"
-      ],
-      "iqons": "FileVideoIcon",
-      "category": "Documents & content",
-      "kind": "same-name"
-    },
-    "group": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "GroupIcon",
-      "category": "User & ID",
-      "kind": "decide"
-    },
-    "id-badge": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "IdBadgeIcon",
-      "category": "User & ID",
-      "kind": "decide"
-    },
-    "organisation": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "OrganisationIcon",
-      "category": "User & ID",
-      "kind": "decide"
-    },
-    "permissions": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "PermissionsIcon",
-      "category": "User & ID",
-      "kind": "decide"
-    },
     "team": {
       "decision": "decline",
       "phosphor": [],
       "iqons": "TeamIcon",
-      "category": "User & ID",
-      "kind": "decide"
-    },
-    "user-add": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "UserAddIcon",
-      "category": "User & ID",
-      "kind": "decide"
-    },
-    "user-edit": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "UserEditIcon",
-      "category": "User & ID",
-      "kind": "decide"
-    },
-    "user-remove": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "UserRemoveIcon",
       "category": "User & ID",
       "kind": "decide"
     },
@@ -914,27 +554,6 @@
       "iqons": "UserSquareIcon",
       "category": "User & ID",
       "kind": "same-name"
-    },
-    "alert": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "AlertIcon",
-      "category": "Status & feedback",
-      "kind": "decide"
-    },
-    "error": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "ErrorIcon",
-      "category": "Status & feedback",
-      "kind": "decide"
-    },
-    "help": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "HelpIcon",
-      "category": "Status & feedback",
-      "kind": "decide"
     },
     "priority-high": {
       "decision": "decline",
@@ -1048,38 +667,10 @@
       "category": "Security & access",
       "kind": "decide"
     },
-    "authentication": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "AuthenticationIcon",
-      "category": "Security & access",
-      "kind": "decide"
-    },
     "incognito": {
       "decision": "decline",
       "phosphor": [],
       "iqons": "IncognitoIcon",
-      "category": "Security & access",
-      "kind": "decide"
-    },
-    "privacy": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "PrivacyIcon",
-      "category": "Security & access",
-      "kind": "decide"
-    },
-    "shield-alert": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "ShieldAlertIcon",
-      "category": "Security & access",
-      "kind": "decide"
-    },
-    "unlock": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "UnlockIcon",
       "category": "Security & access",
       "kind": "decide"
     },
@@ -1230,41 +821,6 @@
       "category": "Analytics & reports",
       "kind": "same-name"
     },
-    "filter": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "FilterIcon",
-      "category": "Search & discovery",
-      "kind": "decide"
-    },
-    "find": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "FindIcon",
-      "category": "Search & discovery",
-      "kind": "decide"
-    },
-    "history": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "HistoryIcon",
-      "category": "Search & discovery",
-      "kind": "decide"
-    },
-    "location": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "LocationIcon",
-      "category": "Search & discovery",
-      "kind": "decide"
-    },
-    "search": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "SearchIcon",
-      "category": "Search & discovery",
-      "kind": "decide"
-    },
     "bookmark": {
       "decision": "accept",
       "phosphor": [
@@ -1318,34 +874,6 @@
       "iqons": "TargetIcon",
       "category": "Search & discovery",
       "kind": "same-name"
-    },
-    "accessibility": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "AccessibilityIcon",
-      "category": "Systems & utility",
-      "kind": "decide"
-    },
-    "print": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "PrintIcon",
-      "category": "Systems & utility",
-      "kind": "decide"
-    },
-    "sound-off": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "SoundOffIcon",
-      "category": "Systems & utility",
-      "kind": "decide"
-    },
-    "sound-on": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "SoundOnIcon",
-      "category": "Systems & utility",
-      "kind": "decide"
     },
     "storage": {
       "decision": "decline",
@@ -1404,27 +932,6 @@
       "category": "Settings & admin",
       "kind": "decide"
     },
-    "dark": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "DarkIcon",
-      "category": "Settings & admin",
-      "kind": "decide"
-    },
-    "customise": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "CustomiseIcon",
-      "category": "Settings & admin",
-      "kind": "decide"
-    },
-    "light": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "LightIcon",
-      "category": "Settings & admin",
-      "kind": "decide"
-    },
     "logs": {
       "decision": "decline",
       "phosphor": [],
@@ -1436,20 +943,6 @@
       "decision": "decline",
       "phosphor": [],
       "iqons": "PolicyIcon",
-      "category": "Settings & admin",
-      "kind": "decide"
-    },
-    "server": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "ServerIcon",
-      "category": "Settings & admin",
-      "kind": "decide"
-    },
-    "tools": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "ToolsIcon",
       "category": "Settings & admin",
       "kind": "decide"
     },
@@ -1496,20 +989,6 @@
       "category": "Workflow & productivity",
       "kind": "decide"
     },
-    "checklist": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "ChecklistIcon",
-      "category": "Workflow & productivity",
-      "kind": "decide"
-    },
-    "cross-square": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "CrossSquareIcon",
-      "category": "Workflow & productivity",
-      "kind": "decide"
-    },
     "in-progress": {
       "decision": "decline",
       "phosphor": [],
@@ -1524,24 +1003,10 @@
       "category": "Workflow & productivity",
       "kind": "decide"
     },
-    "task-new": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "TaskNewIcon",
-      "category": "Workflow & productivity",
-      "kind": "decide"
-    },
     "timeline": {
       "decision": "decline",
       "phosphor": [],
       "iqons": "TimelineIcon",
-      "category": "Workflow & productivity",
-      "kind": "decide"
-    },
-    "workflow": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "WorkflowIcon",
       "category": "Workflow & productivity",
       "kind": "decide"
     },
@@ -1560,15 +1025,6 @@
         "CheckSquareIcon"
       ],
       "iqons": "CheckSquareIcon",
-      "category": "Workflow & productivity",
-      "kind": "same-name"
-    },
-    "cross": {
-      "decision": "accept",
-      "phosphor": [
-        "CrossIcon"
-      ],
-      "iqons": "CrossIcon",
       "category": "Workflow & productivity",
       "kind": "same-name"
     },
@@ -1633,13 +1089,6 @@
       "category": "Workflow & productivity",
       "kind": "decide"
     },
-    "acbs": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "AcbsIcon",
-      "category": "Health",
-      "kind": "decide"
-    },
     "allergies": {
       "decision": "decline",
       "phosphor": [],
@@ -1686,13 +1135,6 @@
       "decision": "decline",
       "phosphor": [],
       "iqons": "ImmunisationIcon",
-      "category": "Health",
-      "kind": "decide"
-    },
-    "medication-add": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "MedicationAddIcon",
       "category": "Health",
       "kind": "decide"
     },
@@ -1746,20 +1188,6 @@
       "iqons": "AmbulanceIcon",
       "category": "Health",
       "kind": "same-name"
-    },
-    "agent": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "AgentIcon",
-      "category": "AI",
-      "kind": "decide"
-    },
-    "agent-new": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "AgentNewIcon",
-      "category": "AI",
-      "kind": "decide"
     },
     "core": {
       "decision": "decline",
@@ -1816,13 +1244,6 @@
       "category": "Education",
       "kind": "same-name"
     },
-    "piggybank": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "PiggybankIcon",
-      "category": "Finance",
-      "kind": "decide"
-    },
     "purchasing": {
       "decision": "decline",
       "phosphor": [],
@@ -1866,13 +1287,6 @@
       "category": "Legal",
       "kind": "same-name"
     },
-    "script": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "ScriptIcon",
-      "category": "Legal",
-      "kind": "decide"
-    },
     "graduation-cap": {
       "decision": "accept",
       "phosphor": [
@@ -1889,6 +1303,717 @@
       ],
       "iqons": "CheckCircleIcon",
       "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "clipboard": {
+      "decision": "accept",
+      "phosphor": [
+        "ClipboardIcon"
+      ],
+      "iqons": "ClipboardIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "download": {
+      "decision": "accept",
+      "phosphor": [
+        "DownloadIcon"
+      ],
+      "iqons": "DownloadIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-audio": {
+      "decision": "accept",
+      "phosphor": [
+        "FileAudioIcon"
+      ],
+      "iqons": "FileAudioIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-image": {
+      "decision": "accept",
+      "phosphor": [
+        "FileImageIcon"
+      ],
+      "iqons": "FileImageIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-video": {
+      "decision": "accept",
+      "phosphor": [
+        "FileVideoIcon"
+      ],
+      "iqons": "FileVideoIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "folder": {
+      "decision": "accept",
+      "phosphor": [
+        "FolderIcon"
+      ],
+      "iqons": "FolderIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "paragraph": {
+      "decision": "accept",
+      "phosphor": [
+        "ParagraphIcon"
+      ],
+      "iqons": "ParagraphIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "ticket": {
+      "decision": "accept",
+      "phosphor": [
+        "TicketIcon"
+      ],
+      "iqons": "TicketIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "upload": {
+      "decision": "accept",
+      "phosphor": [
+        "UploadIcon"
+      ],
+      "iqons": "UploadIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "note": {
+      "decision": "accept",
+      "phosphor": [
+        "NoteIcon"
+      ],
+      "iqons": "NoteIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-text": {
+      "decision": "accept",
+      "phosphor": [
+        "FileTextIcon"
+      ],
+      "iqons": "FileTextIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "folder-plus": {
+      "decision": "accept",
+      "phosphor": [
+        "FolderPlusIcon"
+      ],
+      "iqons": "FolderPlusIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-plus": {
+      "decision": "accept",
+      "phosphor": [
+        "FilePlusIcon"
+      ],
+      "iqons": "FilePlusIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file": {
+      "decision": "accept",
+      "phosphor": [
+        "FileIcon"
+      ],
+      "iqons": "FileIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "paperclip": {
+      "decision": "accept",
+      "phosphor": [
+        "PaperclipIcon"
+      ],
+      "iqons": "PaperclipIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "dashboard": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "DashboardIcon",
+      "category": "Navigation",
+      "kind": "decide"
+    },
+    "grid": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "GridIcon",
+      "category": "Navigation",
+      "kind": "decide"
+    },
+    "restore-down": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "RestoreDownIcon",
+      "category": "Navigation",
+      "kind": "decide"
+    },
+    "corners-out": {
+      "decision": "accept",
+      "phosphor": [
+        "CornersOutIcon"
+      ],
+      "iqons": "CornersOutIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "squares-four": {
+      "decision": "accept",
+      "phosphor": [
+        "SquaresFourIcon"
+      ],
+      "iqons": "SquaresFourIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrows-left-right": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowsLeftRightIcon"
+      ],
+      "iqons": "ArrowsLeftRightIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrows-down-up": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowsDownUpIcon"
+      ],
+      "iqons": "ArrowsDownUpIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "list-bullets": {
+      "decision": "accept",
+      "phosphor": [
+        "ListBulletsIcon"
+      ],
+      "iqons": "ListBulletsIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrow-down": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowDownIcon"
+      ],
+      "iqons": "ArrowDownIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrow-down-left": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowDownLeftIcon"
+      ],
+      "iqons": "ArrowDownLeftIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrow-down-right": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowDownRightIcon"
+      ],
+      "iqons": "ArrowDownRightIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrow-left": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowLeftIcon"
+      ],
+      "iqons": "ArrowLeftIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrow-right": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowRightIcon"
+      ],
+      "iqons": "ArrowRightIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrow-square-out": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowSquareOutIcon"
+      ],
+      "iqons": "ArrowSquareOutIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrow-up": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowUpIcon"
+      ],
+      "iqons": "ArrowUpIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrow-up-left": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowUpLeftIcon"
+      ],
+      "iqons": "ArrowUpLeftIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrow-up-right": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowUpRightIcon"
+      ],
+      "iqons": "ArrowUpRightIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "caret-down": {
+      "decision": "accept",
+      "phosphor": [
+        "CaretDownIcon"
+      ],
+      "iqons": "CaretDownIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "caret-left": {
+      "decision": "accept",
+      "phosphor": [
+        "CaretLeftIcon"
+      ],
+      "iqons": "CaretLeftIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "caret-right": {
+      "decision": "accept",
+      "phosphor": [
+        "CaretRightIcon"
+      ],
+      "iqons": "CaretRightIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "caret-up": {
+      "decision": "accept",
+      "phosphor": [
+        "CaretUpIcon"
+      ],
+      "iqons": "CaretUpIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "dots-three-vertical": {
+      "decision": "accept",
+      "phosphor": [
+        "DotsThreeVerticalIcon"
+      ],
+      "iqons": "DotsThreeVerticalIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "house": {
+      "decision": "accept",
+      "phosphor": [
+        "HouseIcon"
+      ],
+      "iqons": "HouseIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "layout": {
+      "decision": "accept",
+      "phosphor": [
+        "LayoutIcon"
+      ],
+      "iqons": "LayoutIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "sign-out": {
+      "decision": "accept",
+      "phosphor": [
+        "SignOutIcon"
+      ],
+      "iqons": "SignOutIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "storefront": {
+      "decision": "accept",
+      "phosphor": [
+        "StorefrontIcon"
+      ],
+      "iqons": "StorefrontIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "caret-up-down": {
+      "decision": "accept",
+      "phosphor": [
+        "CaretUpDownIcon"
+      ],
+      "iqons": "CaretUpDownIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "caret-left-right": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "CaretLeftRightIcon",
+      "category": "Navigation",
+      "kind": "decide"
+    },
+    "agent": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AgentIcon",
+      "category": "AI",
+      "kind": "decide"
+    },
+    "list": {
+      "decision": "accept",
+      "phosphor": [
+        "ListIcon"
+      ],
+      "iqons": "ListIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "copy-simple": {
+      "decision": "accept",
+      "phosphor": [
+        "CopySimpleIcon"
+      ],
+      "iqons": "CopySimpleIcon",
+      "category": "Data Actions",
+      "kind": "same-name"
+    },
+    "download-simple": {
+      "decision": "accept",
+      "phosphor": [
+        "DownloadSimpleIcon"
+      ],
+      "iqons": "DownloadSimpleIcon",
+      "category": "Sharing",
+      "kind": "same-name"
+    },
+    "users-three": {
+      "decision": "accept",
+      "phosphor": [
+        "UsersThreeIcon"
+      ],
+      "iqons": "UsersThreeIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "identification-card": {
+      "decision": "accept",
+      "phosphor": [
+        "IdentificationCardIcon"
+      ],
+      "iqons": "IdentificationCardIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "tree-structure": {
+      "decision": "accept",
+      "phosphor": [
+        "TreeStructureIcon"
+      ],
+      "iqons": "TreeStructureIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "user-circle-check": {
+      "decision": "accept",
+      "phosphor": [
+        "UserCircleCheckIcon"
+      ],
+      "iqons": "UserCircleCheckIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "user-plus": {
+      "decision": "accept",
+      "phosphor": [
+        "UserPlusIcon"
+      ],
+      "iqons": "UserPlusIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "user-minus": {
+      "decision": "accept",
+      "phosphor": [
+        "UserMinusIcon"
+      ],
+      "iqons": "UserMinusIcon",
+      "category": "User & ID",
+      "kind": "same-name"
+    },
+    "warning-circle": {
+      "decision": "accept",
+      "phosphor": [
+        "WarningCircleIcon"
+      ],
+      "iqons": "WarningCircleIcon",
+      "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "x-circle": {
+      "decision": "accept",
+      "phosphor": [
+        "XCircleIcon"
+      ],
+      "iqons": "XCircleIcon",
+      "category": "Status & feedback",
+      "kind": "same-name",
+      "renameTo": "x-circle"
+    },
+    "question": {
+      "decision": "accept",
+      "phosphor": [
+        "QuestionIcon"
+      ],
+      "iqons": "QuestionIcon",
+      "category": "Status & feedback",
+      "kind": "same-name"
+    },
+    "key": {
+      "decision": "accept",
+      "phosphor": [
+        "KeyIcon"
+      ],
+      "iqons": "KeyIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "eye-slash": {
+      "decision": "accept",
+      "phosphor": [
+        "EyeSlashIcon"
+      ],
+      "iqons": "EyeSlashIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "shield-warning": {
+      "decision": "accept",
+      "phosphor": [
+        "ShieldWarningIcon"
+      ],
+      "iqons": "ShieldWarningIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "lock-open": {
+      "decision": "accept",
+      "phosphor": [
+        "LockOpenIcon"
+      ],
+      "iqons": "LockOpenIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "funnel-simple": {
+      "decision": "accept",
+      "phosphor": [
+        "FunnelSimpleIcon"
+      ],
+      "iqons": "FunnelSimpleIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "list-magnifying-glass": {
+      "decision": "accept",
+      "phosphor": [
+        "ListMagnifyingGlassIcon"
+      ],
+      "iqons": "ListMagnifyingGlassIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "clock-counter-clockwise": {
+      "decision": "accept",
+      "phosphor": [
+        "ClockCounterClockwiseIcon"
+      ],
+      "iqons": "ClockCounterClockwiseIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "map-pin": {
+      "decision": "accept",
+      "phosphor": [
+        "MapPinIcon"
+      ],
+      "iqons": "MapPinIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "magnifying-glass": {
+      "decision": "accept",
+      "phosphor": [
+        "MagnifyingGlassIcon"
+      ],
+      "iqons": "MagnifyingGlassIcon",
+      "category": "Search & discovery",
+      "kind": "same-name"
+    },
+    "person-simple-circle": {
+      "decision": "accept",
+      "phosphor": [
+        "PersonSimpleCircleIcon"
+      ],
+      "iqons": "PersonSimpleCircleIcon",
+      "category": "Systems & utility",
+      "kind": "same-name"
+    },
+    "printer": {
+      "decision": "accept",
+      "phosphor": [
+        "PrinterIcon"
+      ],
+      "iqons": "PrinterIcon",
+      "category": "Systems & utility",
+      "kind": "same-name"
+    },
+    "speaker-slash": {
+      "decision": "accept",
+      "phosphor": [
+        "SpeakerSlashIcon"
+      ],
+      "iqons": "SpeakerSlashIcon",
+      "category": "Systems & utility",
+      "kind": "same-name"
+    },
+    "speaker-high": {
+      "decision": "accept",
+      "phosphor": [
+        "SpeakerHighIcon"
+      ],
+      "iqons": "SpeakerHighIcon",
+      "category": "Systems & utility",
+      "kind": "same-name"
+    },
+    "moon": {
+      "decision": "accept",
+      "phosphor": [
+        "MoonIcon"
+      ],
+      "iqons": "MoonIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "sliders": {
+      "decision": "accept",
+      "phosphor": [
+        "SlidersIcon"
+      ],
+      "iqons": "SlidersIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "sun": {
+      "decision": "accept",
+      "phosphor": [
+        "SunIcon"
+      ],
+      "iqons": "SunIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "hard-drives": {
+      "decision": "accept",
+      "phosphor": [
+        "HardDrivesIcon"
+      ],
+      "iqons": "HardDrivesIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "wrench": {
+      "decision": "accept",
+      "phosphor": [
+        "WrenchIcon"
+      ],
+      "iqons": "WrenchIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "list-checks": {
+      "decision": "accept",
+      "phosphor": [
+        "ListChecksIcon"
+      ],
+      "iqons": "ListChecksIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "scroll": {
+      "decision": "accept",
+      "phosphor": [
+        "ScrollIcon"
+      ],
+      "iqons": "ScrollIcon",
+      "category": "Legal",
+      "kind": "same-name"
+    },
+    "x-square": {
+      "decision": "accept",
+      "phosphor": [
+        "XSquareIcon"
+      ],
+      "iqons": "XSquareIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "x": {
+      "decision": "accept",
+      "phosphor": [
+        "XIcon"
+      ],
+      "iqons": "XIcon",
+      "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "piggy-bank": {
+      "decision": "accept",
+      "phosphor": [
+        "PiggyBankIcon"
+      ],
+      "iqons": "PiggyBankIcon",
+      "category": "Finance",
+      "kind": "same-name"
+    },
+    "flow-arrow": {
+      "decision": "accept",
+      "phosphor": [
+        "FlowArrowIcon"
+      ],
+      "iqons": "FlowArrowIcon",
+      "category": "Workflow & productivity",
       "kind": "same-name"
     }
   }

@@ -1,0 +1,19 @@
+{
+  "description": "Magnifying glass over a list of lines, for finding an entry within a list or document",
+  "keywords": [
+    "find",
+    "find in list",
+    "look up",
+    "locate",
+    "list search",
+    "lookup",
+    "search results",
+    "magnifier"
+  ],
+  "aliases": [
+    "find-in-list",
+    "lookup",
+    "search-list",
+    "find"
+  ]
+}

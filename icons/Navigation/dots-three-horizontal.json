@@ -17,8 +17,5 @@
     "meatballs",
     "ellipsis-horizontal"
   ],
-  "replaces": [
-    "DotsThreeIcon"
-  ],
   "uniformWeights": true
 }

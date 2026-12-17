@@ -1,0 +1,20 @@
+{
+  "description": "Angle brackets breaking out of a rounded square, for a block of code, a snippet or an embed",
+  "keywords": [
+    "code",
+    "block",
+    "snippet",
+    "source",
+    "embed",
+    "brackets",
+    "developer",
+    "script",
+    "markup"
+  ],
+  "aliases": [
+    "code-snippet",
+    "source-code",
+    "embed-code",
+    "code-embed"
+  ]
+}

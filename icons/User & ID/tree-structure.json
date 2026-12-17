@@ -1,0 +1,19 @@
+{
+  "description": "Hierarchy of connected nodes, for an organisation structure or reporting lines",
+  "keywords": [
+    "organisation",
+    "organization",
+    "org chart",
+    "hierarchy",
+    "structure",
+    "reporting lines",
+    "company",
+    "branches"
+  ],
+  "aliases": [
+    "tree-view",
+    "org-chart",
+    "organisation-chart",
+    "organisation"
+  ]
+}

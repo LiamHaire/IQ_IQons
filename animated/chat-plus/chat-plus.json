@@ -1,0 +1,22 @@
+{
+  "base": "Communications/chat-plus",
+  "category": "Communications",
+  "description": "Animated new chat: the icon disappears, a small ring grows into a chat bubble, a typing indicator steps across three dots twice, then the empty bubble pops back up with the plus",
+  "keywords": [
+    "chat",
+    "new",
+    "start",
+    "conversation",
+    "typing",
+    "dots",
+    "bubble",
+    "plus",
+    "pop",
+    "animated"
+  ],
+  "aliases": [
+    "new-chat",
+    "start-chat",
+    "chat-typing"
+  ]
+}

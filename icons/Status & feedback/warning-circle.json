@@ -1,0 +1,18 @@
+{
+  "description": "Circle containing an exclamation mark, for drawing attention to something that needs the user's notice",
+  "keywords": [
+    "alert",
+    "attention",
+    "exclamation",
+    "notice",
+    "notification",
+    "important",
+    "caution circle"
+  ],
+  "aliases": [
+    "alert-circle",
+    "exclamation-circle",
+    "attention-circle",
+    "alert"
+  ]
+}

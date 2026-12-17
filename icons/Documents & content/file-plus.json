@@ -1,0 +1,17 @@
+{
+  "description": "Document page with a plus sign, for creating or adding a new document",
+  "keywords": [
+    "document",
+    "new",
+    "add document",
+    "create document",
+    "file",
+    "plus",
+    "blank"
+  ],
+  "aliases": [
+    "new-document",
+    "new-file",
+    "document-new"
+  ]
+}

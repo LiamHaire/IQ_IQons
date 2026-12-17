@@ -1,0 +1,20 @@
+{
+  "description": "Capsule with a plus sign, for adding a medication to a record or prescription",
+  "keywords": [
+    "medication",
+    "add",
+    "new medication",
+    "add medicine",
+    "prescribe",
+    "new prescription",
+    "add drug",
+    "capsule"
+  ],
+  "aliases": [
+    "add-medication",
+    "add-medicine",
+    "new-medication",
+    "add-capsule",
+    "medication-add"
+  ]
+}

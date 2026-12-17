@@ -1,0 +1,17 @@
+{
+  "description": "Document page with lines of text, for a file, record or written content",
+  "keywords": [
+    "document",
+    "file",
+    "page",
+    "paper",
+    "text",
+    "record",
+    "sheet"
+  ],
+  "aliases": [
+    "document-page",
+    "text-file",
+    "document"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "base": "Navigation/squares-four",
+  "category": "Navigation",
+  "description": "Animated apps: the four tiles wind up, then turn a quarter turn counter-clockwise with an elastic overshoot and a pop, each landing in the next tile's place",
+  "keywords": [
+    "apps",
+    "launcher",
+    "app switcher",
+    "tiles",
+    "grid",
+    "rotate",
+    "spin",
+    "spring",
+    "animated"
+  ],
+  "aliases": [
+    "app-launcher",
+    "app-switcher",
+    "grid-menu",
+    "squares-four"
+  ]
+}

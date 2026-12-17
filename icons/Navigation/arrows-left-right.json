@@ -1,0 +1,22 @@
+{
+  "description": "Two horizontal arrows pointing in opposite directions, to swap, switch or transfer between two things",
+  "keywords": [
+    "arrow",
+    "left",
+    "right",
+    "swap",
+    "switch",
+    "exchange",
+    "reverse",
+    "toggle",
+    "transfer"
+  ],
+  "aliases": [
+    "swap",
+    "exchange",
+    "switch",
+    "reverse",
+    "toggle-direction",
+    "arrow-left-right"
+  ]
+}

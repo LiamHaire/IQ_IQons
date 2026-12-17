@@ -1,0 +1,17 @@
+{
+  "description": "Speech bubble with a cross, to close or end a chat",
+  "keywords": [
+    "chat",
+    "close",
+    "end",
+    "cross",
+    "dismiss",
+    "conversation"
+  ],
+  "aliases": [
+    "close-chat",
+    "end-chat",
+    "chat-circle-x",
+    "chat-close"
+  ]
+}

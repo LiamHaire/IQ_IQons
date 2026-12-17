@@ -1,0 +1,20 @@
+{
+  "description": "Two nodes joined by a connecting line, for a workflow or a flow between steps",
+  "keywords": [
+    "workflow",
+    "flow",
+    "process",
+    "steps",
+    "pipeline",
+    "connect",
+    "nodes",
+    "sequence"
+  ],
+  "aliases": [
+    "process-flow",
+    "node-link",
+    "pipeline",
+    "step-flow",
+    "workflow"
+  ]
+}

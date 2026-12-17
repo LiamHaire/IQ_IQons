@@ -28,8 +28,8 @@ releases/               Versioned tarballs (npm run pack)
 **From a Figma-style export** (`<Category>/<IconName>/{Outline,Fill,Duotone}.svg`):
 
 ```
-npm run import -- "C:path	oLayout"      # one category; category = folder name
-npm run import -- "C:path	oIcons"       # a folder of category folders
+npm run import -- "C:\path\to\Layout"      # one category; category = folder name
+npm run import -- "C:\path\to\Icons"       # a folder of category folders
 ```
 
 The importer converts names to kebab-case (`AlignLeftIcon` becomes `align-left`), copies the SVGs into `icons/<Category>/`, and creates a starter `<name>.json` sidecar. Then add synonyms to the sidecar and run `npm run generate`.
@@ -66,17 +66,17 @@ Props, defaults and fallbacks match Phosphor 2.1.10 (`size` 1em, `color` current
 Animated icons are separate components on their own entry point, so the static exports stay exactly the manifest:
 
 ```tsx
-import { BellRingingAnimation } from "@iq/iqons/animated";
+import { BellAnimation } from "@iq/iqons/animated";
 
 const [ringing, setRinging] = useState(false);
-<BellRingingAnimation playing={ringing} onAnimationEnd={() => setRinging(false)} />
+<BellAnimation playing={ringing} onAnimationEnd={() => setRinging(false)} />
 ```
 
 They take the same props as static icons (`size`, `color`, `weight`, `mirrored`, `alt`) plus `playing`. **`playing` defaults to `false`: nothing animates on its own, and hover is not built in.** The animation runs once when `playing` becomes true (about 1.5s). Set it back to false, for example from `onAnimationEnd`, so the next change to true replays it. To play on hover, the consuming app wires that itself (`onMouseEnter={() => setRinging(true)}`). Reduced-motion users get no animation. The CSS ships inside the svg, so no stylesheet import is needed.
 
-**Naming.** Name an animation `<subject>-<action>` in kebab-case. The folder `animated/bell-ringing/` generates `BellRingingAnimation`. Static icons are `<Subject>Icon`, so the `Animation` suffix tells the two apart and they can never clash. Naming by action also leaves room for more than one animation per icon (`BellRingingAnimation`, a later `BellMutedAnimation`). The sidecar's `base` says which static icon it is drawn from.
+**Naming.** An animation takes the id of the flat icon it is drawn from, in kebab-case: the folder `animated/bell/` generates `BellAnimation` and is based on `BellIcon`, and `animated/chat-plus/` generates `ChatPlusAnimation` from `ChatPlusIcon`. Rename the animation whenever its flat icon is renamed, and keep the sidecar's `base` (`Category/id`) pointing at it. Static icons are `<Subject>Icon`, so the `Animation` suffix tells the two apart and they can never clash. Loaders that are not drawn from a flat icon (`bouncing-dots`, `twinkling-dots`, `equaliser-bars`, `speech`) keep a descriptive name and have no `base`.
 
-To add one, create `animated/<subject>-<action>/` with `<name>-outline.svg` (plus `-fill` / `-duotone`), `<name>.css` and `<name>.json`, then `npm run generate`. SVGs must be on the 24 grid, use only paths, shapes and groups, and name the groups the CSS animates with `data-part="..."`. Scope the CSS to `svg[data-iqon-animated="<name>"]` and gate every animation on `[data-playing="true"]`. Keep every animation the same duration so `animationend` fires once, together.
+To add one, create `animated/<flat-icon-id>/` with `<name>-outline.svg` (plus `-fill` / `-duotone`), `<name>.css` and `<name>.json`, then `npm run generate`. SVGs must be on the 24 grid, use only paths, shapes and groups, and name the groups the CSS animates with `data-part="..."`. Scope the CSS to `svg[data-iqon-animated="<name>"]` and gate every animation on `[data-playing="true"]`. Keep every animation the same duration so `animationend` fires once, together.
 
 **Loaders (looping animations).** `TwinklingDotsAnimation`, `BouncingDotsAnimation`, `EqualiserBarsAnimation` and `SpeechAnimation` loop: each runs for as long as `playing` is true and stops (back to its resting drawing) when you set it to false. Loaders keep to the same 18x18 content square inside the 24x24 frame (3px padding all round).
 

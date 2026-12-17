@@ -1,0 +1,19 @@
+{
+  "description": "Speaker with a diagonal slash, for muting audio or turning sound off",
+  "keywords": [
+    "sound",
+    "off",
+    "mute",
+    "muted",
+    "silent",
+    "audio off",
+    "volume",
+    "speaker"
+  ],
+  "aliases": [
+    "speaker-simple-slash",
+    "mute-speaker",
+    "audio-off",
+    "sound-off"
+  ]
+}

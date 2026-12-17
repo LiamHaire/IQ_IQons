@@ -1,5 +1,5 @@
 {
-  "count": 244,
+  "count": 251,
   "weights": [
     "thin",
     "light",
@@ -32,34 +32,6 @@
         "borderline-substances",
         "acbs-item",
         "acbs-product"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "AccessibilityIcon",
-      "id": "accessibility",
-      "category": "Systems & utility",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Person with arms outstretched inside a circle, for accessibility options and assistive settings",
-      "keywords": [
-        "accessibility",
-        "a11y",
-        "inclusive",
-        "assistive",
-        "disability",
-        "universal access",
-        "person",
-        "wcag"
-      ],
-      "aliases": [
-        "person-simple-circle",
-        "accessibility-person",
-        "universal-access",
-        "a11y-person"
       ],
       "replaces": []
     },
@@ -116,8 +88,8 @@
       "replaces": []
     },
     {
-      "name": "AgentNewIcon",
-      "id": "agent-new",
+      "name": "AgentPlusIcon",
+      "id": "agent-plus",
       "category": "AI",
       "weights": [
         "regular",
@@ -137,7 +109,8 @@
       "aliases": [
         "new-agent",
         "add-agent",
-        "create-bot"
+        "create-bot",
+        "agent-new"
       ],
       "replaces": []
     },
@@ -165,33 +138,6 @@
         "alert",
         "nudge",
         "reminder"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "AlertIcon",
-      "id": "alert",
-      "category": "Status & feedback",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Circle containing an exclamation mark, for drawing attention to something that needs the user's notice",
-      "keywords": [
-        "alert",
-        "attention",
-        "exclamation",
-        "notice",
-        "notification",
-        "important",
-        "caution circle"
-      ],
-      "aliases": [
-        "warning-circle",
-        "alert-circle",
-        "exclamation-circle",
-        "attention-circle"
       ],
       "replaces": []
     },
@@ -398,33 +344,6 @@
       "replaces": []
     },
     {
-      "name": "AppsIcon",
-      "id": "apps",
-      "category": "Navigation",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Grid of app tiles for an app launcher",
-      "keywords": [
-        "apps",
-        "launcher",
-        "app switcher",
-        "tiles",
-        "waffle",
-        "modules"
-      ],
-      "aliases": [
-        "app-launcher",
-        "app-switcher",
-        "waffle",
-        "grid-menu",
-        "squares-four"
-      ],
-      "replaces": []
-    },
-    {
       "name": "ArchiveIcon",
       "id": "archive",
       "category": "Data Actions",
@@ -622,6 +541,67 @@
       "replaces": []
     },
     {
+      "name": "ArrowsDownUpIcon",
+      "id": "arrows-down-up",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two vertical arrows pointing in opposite directions, an up arrow beside a down arrow, for reordering, sorting or moving in both directions",
+      "keywords": [
+        "arrow",
+        "up",
+        "down",
+        "sort",
+        "order",
+        "reorder",
+        "swap",
+        "vertical",
+        "transfer"
+      ],
+      "aliases": [
+        "arrows-up-down",
+        "sort",
+        "reorder",
+        "swap-vertical",
+        "arrow-up-down"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ArrowsLeftRightIcon",
+      "id": "arrows-left-right",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two horizontal arrows pointing in opposite directions, to swap, switch or transfer between two things",
+      "keywords": [
+        "arrow",
+        "left",
+        "right",
+        "swap",
+        "switch",
+        "exchange",
+        "reverse",
+        "toggle",
+        "transfer"
+      ],
+      "aliases": [
+        "swap",
+        "exchange",
+        "switch",
+        "reverse",
+        "toggle-direction",
+        "arrow-left-right"
+      ],
+      "replaces": []
+    },
+    {
       "name": "ArrowSquareOutIcon",
       "id": "arrow-square-out",
       "category": "Navigation",
@@ -718,32 +698,6 @@
       "replaces": []
     },
     {
-      "name": "AttachIcon",
-      "id": "attach",
-      "category": "Documents & content",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Paperclip, for attaching a file or document to a record or message",
-      "keywords": [
-        "attach",
-        "attachment",
-        "paperclip",
-        "clip",
-        "add file",
-        "link file",
-        "enclose"
-      ],
-      "aliases": [
-        "paperclip",
-        "attach-file",
-        "attachment-clip"
-      ],
-      "replaces": []
-    },
-    {
       "name": "AuditIcon",
       "id": "audit",
       "category": "Security & access",
@@ -768,34 +722,6 @@
         "file-search",
         "audit-trail",
         "audit-log"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "AuthenticationIcon",
-      "id": "authentication",
-      "category": "Security & access",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Key, for signing in, verifying identity or granting access",
-      "keywords": [
-        "authentication",
-        "key",
-        "sign in",
-        "login",
-        "verify",
-        "identity",
-        "credentials",
-        "access"
-      ],
-      "aliases": [
-        "key",
-        "auth",
-        "sign-in-key",
-        "login-key"
       ],
       "replaces": []
     },
@@ -1172,6 +1098,34 @@
       "replaces": []
     },
     {
+      "name": "CaretLeftRightIcon",
+      "id": "caret-left-right",
+      "category": "Navigation",
+      "weights": [
+        "regular"
+      ],
+      "uniformWeights": true,
+      "description": "A left-pointing and a right-pointing chevron side by side, to expand sideways, show code or move in either direction",
+      "keywords": [
+        "chevron",
+        "left",
+        "right",
+        "horizontal",
+        "expand",
+        "brackets",
+        "angle",
+        "code",
+        "resize"
+      ],
+      "aliases": [
+        "chevron-left-right",
+        "chevrons-left-right",
+        "angle-brackets",
+        "expand-horizontal"
+      ],
+      "replaces": []
+    },
+    {
       "name": "CaretRightIcon",
       "id": "caret-right",
       "category": "Navigation",
@@ -1193,6 +1147,34 @@
       "aliases": [
         "angle-right",
         "chevron-right"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CaretUpDownIcon",
+      "id": "caret-up-down",
+      "category": "Navigation",
+      "weights": [
+        "regular"
+      ],
+      "uniformWeights": true,
+      "description": "An upward chevron above a downward chevron, for a select or dropdown that opens in either direction, or for reordering",
+      "keywords": [
+        "chevron",
+        "up",
+        "down",
+        "select",
+        "dropdown",
+        "combobox",
+        "picker",
+        "vertical",
+        "sort"
+      ],
+      "aliases": [
+        "chevrons-up-down",
+        "select",
+        "combobox",
+        "chevron-up-down"
       ],
       "replaces": []
     },
@@ -1353,32 +1335,6 @@
       "replaces": []
     },
     {
-      "name": "ChatCloseIcon",
-      "id": "chat-close",
-      "category": "Communications",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Speech bubble with a cross, to close or end a chat",
-      "keywords": [
-        "chat",
-        "close",
-        "end",
-        "cross",
-        "dismiss",
-        "conversation"
-      ],
-      "aliases": [
-        "close-chat",
-        "end-chat",
-        "chat-x",
-        "chat-circle-x"
-      ],
-      "replaces": []
-    },
-    {
       "name": "ChatHistoryIcon",
       "id": "chat-history",
       "category": "Communications",
@@ -1433,8 +1389,8 @@
       "replaces": []
     },
     {
-      "name": "ChatNewIcon",
-      "id": "chat-new",
+      "name": "ChatPlusIcon",
+      "id": "chat-plus",
       "category": "Communications",
       "weights": [
         "regular",
@@ -1455,7 +1411,8 @@
         "new-chat",
         "start-chat",
         "add-chat",
-        "chat-circle-plus"
+        "chat-circle-plus",
+        "chat-new"
       ],
       "replaces": []
     },
@@ -1484,6 +1441,32 @@
         "feedback",
         "annotation",
         "comment"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ChatXIcon",
+      "id": "chat-x",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Speech bubble with a cross, to close or end a chat",
+      "keywords": [
+        "chat",
+        "close",
+        "end",
+        "cross",
+        "dismiss",
+        "conversation"
+      ],
+      "aliases": [
+        "close-chat",
+        "end-chat",
+        "chat-circle-x",
+        "chat-close"
       ],
       "replaces": []
     },
@@ -1539,34 +1522,6 @@
         "checkmark",
         "tick-mark",
         "done"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "ChecklistIcon",
-      "id": "checklist",
-      "category": "Workflow & productivity",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "List of lines each with a tick, for a checklist of items to complete or verify",
-      "keywords": [
-        "checklist",
-        "list",
-        "ticks",
-        "to-do",
-        "to do list",
-        "items",
-        "verify",
-        "steps"
-      ],
-      "aliases": [
-        "list-checks",
-        "tick-list",
-        "to-do-list",
-        "todo-list"
       ],
       "replaces": []
     },
@@ -1681,6 +1636,34 @@
       "replaces": []
     },
     {
+      "name": "ClockCounterClockwiseIcon",
+      "id": "clock-counter-clockwise",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Clock with an anticlockwise arrow, for recent activity, previous versions or past records",
+      "keywords": [
+        "history",
+        "recent",
+        "past",
+        "undo",
+        "previous",
+        "activity",
+        "revisions",
+        "timeline"
+      ],
+      "aliases": [
+        "recent-activity",
+        "version-history",
+        "activity-history",
+        "history"
+      ],
+      "replaces": []
+    },
+    {
       "name": "ClockIcon",
       "id": "clock",
       "category": "Calendar & scheduling",
@@ -1727,6 +1710,35 @@
       "aliases": [
         "cloud-storage",
         "online-storage"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CodeBlockIcon",
+      "id": "code-block",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Angle brackets breaking out of a rounded square, for a block of code, a snippet or an embed",
+      "keywords": [
+        "code",
+        "block",
+        "snippet",
+        "source",
+        "embed",
+        "brackets",
+        "developer",
+        "script",
+        "markup"
+      ],
+      "aliases": [
+        "code-snippet",
+        "source-code",
+        "embed-code",
+        "code-embed"
       ],
       "replaces": []
     },
@@ -1837,6 +1849,32 @@
       "replaces": []
     },
     {
+      "name": "CopySimpleIcon",
+      "id": "copy-simple",
+      "category": "Data Actions",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two overlapping rounded squares, to duplicate or clone",
+      "keywords": [
+        "duplicate",
+        "clone",
+        "copy",
+        "double",
+        "overlap",
+        "layers"
+      ],
+      "aliases": [
+        "clone",
+        "copy-shapes",
+        "overlap",
+        "duplicate"
+      ],
+      "replaces": []
+    },
+    {
       "name": "CoreIcon",
       "id": "core",
       "category": "AI",
@@ -1863,112 +1901,28 @@
       "replaces": []
     },
     {
-      "name": "CrossIcon",
-      "id": "cross",
-      "category": "Workflow & productivity",
-      "weights": [
-        "regular"
-      ],
-      "uniformWeights": true,
-      "description": "Cross mark, for rejecting, cancelling or marking something as incorrect",
-      "keywords": [
-        "cross",
-        "x",
-        "wrong",
-        "reject",
-        "incorrect",
-        "fail",
-        "cancel",
-        "no"
-      ],
-      "aliases": [
-        "x",
-        "cross-mark",
-        "x-mark",
-        "multiply"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "CrossSquareIcon",
-      "id": "cross-square",
-      "category": "Workflow & productivity",
+      "name": "CornersOutIcon",
+      "id": "corners-out",
+      "category": "Navigation",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Cross inside a square, for a failed or rejected item or a crossed-out checkbox",
+      "description": "Corner brackets pointing outwards, to enter full screen",
       "keywords": [
-        "cross",
-        "square",
-        "x",
-        "rejected",
-        "failed",
-        "unchecked",
-        "crossed box",
-        "declined"
+        "fullscreen",
+        "expand",
+        "maximise",
+        "enlarge",
+        "full screen"
       ],
       "aliases": [
-        "x-square",
-        "square-x",
-        "crossed-box",
-        "close-square"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "CustomiseIcon",
-      "id": "customise",
-      "category": "Settings & admin",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Three vertical sliders with adjustable knobs, for customising preferences or tuning display options",
-      "keywords": [
-        "customise",
-        "customize",
-        "adjust",
-        "preferences",
-        "sliders",
-        "personalise",
-        "controls",
-        "tune"
-      ],
-      "aliases": [
-        "sliders",
-        "adjust-settings",
-        "preferences-sliders",
-        "tune"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "DarkIcon",
-      "id": "dark",
-      "category": "Settings & admin",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Crescent moon, for switching to dark mode or a night-time appearance",
-      "keywords": [
-        "dark",
-        "dark mode",
-        "night",
-        "moon",
-        "night mode",
-        "low light",
-        "appearance"
-      ],
-      "aliases": [
-        "moon",
-        "dark-mode",
-        "night-mode",
-        "crescent-moon"
+        "maximise",
+        "maximize",
+        "expand-screen",
+        "enter-fullscreen",
+        "fullscreen"
       ],
       "replaces": []
     },
@@ -2132,58 +2086,6 @@
       "replaces": []
     },
     {
-      "name": "DocumentIcon",
-      "id": "document",
-      "category": "Documents & content",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Document page with lines of text, for a file, record or written content",
-      "keywords": [
-        "document",
-        "file",
-        "page",
-        "paper",
-        "text",
-        "record",
-        "sheet"
-      ],
-      "aliases": [
-        "file",
-        "document-page",
-        "text-file"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "DocumentNewIcon",
-      "id": "document-new",
-      "category": "Documents & content",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Document page with a plus sign, for creating or adding a new document",
-      "keywords": [
-        "document",
-        "new",
-        "add document",
-        "create document",
-        "file",
-        "plus",
-        "blank"
-      ],
-      "aliases": [
-        "file-plus",
-        "new-document",
-        "new-file"
-      ],
-      "replaces": []
-    },
-    {
       "name": "DotsThreeHorizontalIcon",
       "id": "dots-three-horizontal",
       "category": "Navigation",
@@ -2209,9 +2111,7 @@
         "meatballs",
         "ellipsis-horizontal"
       ],
-      "replaces": [
-        "DotsThreeIcon"
-      ]
+      "replaces": []
     },
     {
       "name": "DotsThreeVerticalIcon",
@@ -2260,6 +2160,32 @@
         "download-file",
         "save-download",
         "file-download"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "DownloadSimpleIcon",
+      "id": "download-simple",
+      "category": "Sharing",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Tray with a downward arrow, to import or bring data in",
+      "keywords": [
+        "import",
+        "download",
+        "bring in",
+        "input",
+        "receive",
+        "tray"
+      ],
+      "aliases": [
+        "download",
+        "bring-in",
+        "tray-arrow-down",
+        "import"
       ],
       "replaces": []
     },
@@ -2316,32 +2242,6 @@
       "replaces": []
     },
     {
-      "name": "DuplicateIcon",
-      "id": "duplicate",
-      "category": "Data Actions",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Two overlapping rounded squares, to duplicate or clone",
-      "keywords": [
-        "duplicate",
-        "clone",
-        "copy",
-        "double",
-        "overlap",
-        "layers"
-      ],
-      "aliases": [
-        "copy-simple",
-        "clone",
-        "copy-shapes",
-        "overlap"
-      ],
-      "replaces": []
-    },
-    {
       "name": "EnvelopeIcon",
       "id": "envelope",
       "category": "Communications",
@@ -2364,34 +2264,6 @@
         "letter",
         "message",
         "mail"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "ErrorIcon",
-      "id": "error",
-      "category": "Status & feedback",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Circle containing a cross, for an error, failure or something that could not be completed",
-      "keywords": [
-        "error",
-        "failed",
-        "failure",
-        "cross",
-        "invalid",
-        "problem",
-        "rejected",
-        "x"
-      ],
-      "aliases": [
-        "x-circle",
-        "error-circle",
-        "failed-circle",
-        "cross-circle"
       ],
       "replaces": []
     },
@@ -2450,6 +2322,34 @@
       "replaces": []
     },
     {
+      "name": "EyeSlashIcon",
+      "id": "eye-slash",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Eye with a diagonal slash, for privacy, hidden content or hiding sensitive information",
+      "keywords": [
+        "privacy",
+        "hidden",
+        "hide",
+        "private",
+        "conceal",
+        "not visible",
+        "confidential",
+        "invisible"
+      ],
+      "aliases": [
+        "hide-content",
+        "hidden-eye",
+        "visibility-off",
+        "privacy"
+      ],
+      "replaces": []
+    },
+    {
       "name": "FileAudioIcon",
       "id": "file-audio",
       "category": "Documents & content",
@@ -2472,6 +2372,32 @@
         "audio-file",
         "sound-file",
         "music-file"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FileIcon",
+      "id": "file",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Document page with lines of text, for a file, record or written content",
+      "keywords": [
+        "document",
+        "file",
+        "page",
+        "paper",
+        "text",
+        "record",
+        "sheet"
+      ],
+      "aliases": [
+        "document-page",
+        "text-file",
+        "document"
       ],
       "replaces": []
     },
@@ -2502,6 +2428,61 @@
       "replaces": []
     },
     {
+      "name": "FilePlusIcon",
+      "id": "file-plus",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Document page with a plus sign, for creating or adding a new document",
+      "keywords": [
+        "document",
+        "new",
+        "add document",
+        "create document",
+        "file",
+        "plus",
+        "blank"
+      ],
+      "aliases": [
+        "new-document",
+        "new-file",
+        "document-new"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FileTextIcon",
+      "id": "file-text",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Document page with a folded corner and two lines of text, for a text document, note or written file",
+      "keywords": [
+        "document",
+        "text",
+        "file",
+        "page",
+        "paper",
+        "lines",
+        "written",
+        "note",
+        "content"
+      ],
+      "aliases": [
+        "text-file",
+        "text-document",
+        "document-lines",
+        "document-text"
+      ],
+      "replaces": []
+    },
+    {
       "name": "FileVideoIcon",
       "id": "file-video",
       "category": "Documents & content",
@@ -2524,62 +2505,6 @@
         "video-file",
         "movie-file",
         "film-file"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "FilterIcon",
-      "id": "filter",
-      "category": "Search & discovery",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Funnel, for narrowing a list or table down by criteria",
-      "keywords": [
-        "filter",
-        "funnel",
-        "refine",
-        "narrow",
-        "criteria",
-        "show only",
-        "limit",
-        "condition"
-      ],
-      "aliases": [
-        "funnel-simple",
-        "funnel",
-        "filter-results",
-        "refine-results"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "FindIcon",
-      "id": "find",
-      "category": "Search & discovery",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Magnifying glass over a list of lines, for finding an entry within a list or document",
-      "keywords": [
-        "find",
-        "find in list",
-        "look up",
-        "locate",
-        "list search",
-        "lookup",
-        "search results",
-        "magnifier"
-      ],
-      "aliases": [
-        "list-magnifying-glass",
-        "find-in-list",
-        "lookup",
-        "search-list"
       ],
       "replaces": []
     },
@@ -2638,6 +2563,35 @@
       "replaces": []
     },
     {
+      "name": "FlowArrowIcon",
+      "id": "flow-arrow",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two nodes joined by a connecting line, for a workflow or a flow between steps",
+      "keywords": [
+        "workflow",
+        "flow",
+        "process",
+        "steps",
+        "pipeline",
+        "connect",
+        "nodes",
+        "sequence"
+      ],
+      "aliases": [
+        "process-flow",
+        "node-link",
+        "pipeline",
+        "step-flow",
+        "workflow"
+      ],
+      "replaces": []
+    },
+    {
       "name": "FolderIcon",
       "id": "folder",
       "category": "Documents & content",
@@ -2664,8 +2618,8 @@
       "replaces": []
     },
     {
-      "name": "FolderNewIcon",
-      "id": "folder-new",
+      "name": "FolderPlusIcon",
+      "id": "folder-plus",
       "category": "Documents & content",
       "weights": [
         "regular",
@@ -2683,9 +2637,9 @@
         "new directory"
       ],
       "aliases": [
-        "folder-plus",
         "folder-simple-plus",
-        "new-folder"
+        "new-folder",
+        "folder-new"
       ],
       "replaces": []
     },
@@ -2716,28 +2670,30 @@
       "replaces": []
     },
     {
-      "name": "FullscreenIcon",
-      "id": "fullscreen",
-      "category": "Navigation",
+      "name": "FunnelSimpleIcon",
+      "id": "funnel-simple",
+      "category": "Search & discovery",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Corner brackets pointing outwards, to enter full screen",
+      "description": "Funnel, for narrowing a list or table down by criteria",
       "keywords": [
-        "fullscreen",
-        "expand",
-        "maximise",
-        "enlarge",
-        "full screen"
+        "filter",
+        "funnel",
+        "refine",
+        "narrow",
+        "criteria",
+        "show only",
+        "limit",
+        "condition"
       ],
       "aliases": [
-        "maximise",
-        "maximize",
-        "expand-screen",
-        "enter-fullscreen",
-        "corners-out"
+        "funnel",
+        "filter-results",
+        "refine-results",
+        "filter"
       ],
       "replaces": []
     },
@@ -2852,29 +2808,30 @@
       "replaces": []
     },
     {
-      "name": "GroupIcon",
-      "id": "group",
-      "category": "User & ID",
+      "name": "HardDrivesIcon",
+      "id": "hard-drives",
+      "category": "Settings & admin",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Several people side by side, for a set of users or a user group",
+      "description": "Stack of server units with status lights, for servers, hosting or back-end infrastructure",
       "keywords": [
-        "group",
-        "users",
-        "people",
-        "members",
-        "user group",
-        "audience",
-        "crowd"
+        "server",
+        "hosting",
+        "infrastructure",
+        "rack",
+        "back end",
+        "hardware",
+        "data centre",
+        "host"
       ],
       "aliases": [
-        "users-three",
-        "user-group",
-        "people-group",
-        "group-of-users"
+        "server-rack",
+        "host-server",
+        "data-centre",
+        "server"
       ],
       "replaces": []
     },
@@ -2902,62 +2859,6 @@
         "medical-bag",
         "first-aid-case",
         "health-bag"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "HelpIcon",
-      "id": "help",
-      "category": "Status & feedback",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Circle containing a question mark, for help, guidance or support",
-      "keywords": [
-        "help",
-        "question",
-        "support",
-        "guidance",
-        "faq",
-        "assistance",
-        "question mark",
-        "how to"
-      ],
-      "aliases": [
-        "question",
-        "help-circle",
-        "question-circle",
-        "support-circle"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "HistoryIcon",
-      "id": "history",
-      "category": "Search & discovery",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Clock with an anticlockwise arrow, for recent activity, previous versions or past records",
-      "keywords": [
-        "history",
-        "recent",
-        "past",
-        "undo",
-        "previous",
-        "activity",
-        "revisions",
-        "timeline"
-      ],
-      "aliases": [
-        "clock-counter-clockwise",
-        "recent-activity",
-        "version-history",
-        "activity-history"
       ],
       "replaces": []
     },
@@ -3019,8 +2920,8 @@
       "replaces": []
     },
     {
-      "name": "IdBadgeIcon",
-      "id": "id-badge",
+      "name": "IdentificationCardIcon",
+      "id": "identification-card",
       "category": "User & ID",
       "weights": [
         "regular",
@@ -3039,10 +2940,10 @@
         "lanyard"
       ],
       "aliases": [
-        "identification-card",
         "staff-badge",
         "name-badge",
-        "id-card"
+        "id-card",
+        "id-badge"
       ],
       "replaces": []
     },
@@ -3070,32 +2971,6 @@
         "vaccine",
         "jab",
         "injection"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "ImportIcon",
-      "id": "import",
-      "category": "Sharing",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Tray with a downward arrow, to import or bring data in",
-      "keywords": [
-        "import",
-        "download",
-        "bring in",
-        "input",
-        "receive",
-        "tray"
-      ],
-      "aliases": [
-        "download",
-        "download-simple",
-        "bring-in",
-        "tray-arrow-down"
       ],
       "replaces": []
     },
@@ -3183,6 +3058,34 @@
       "replaces": []
     },
     {
+      "name": "KeyIcon",
+      "id": "key",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Key, for signing in, verifying identity or granting access",
+      "keywords": [
+        "authentication",
+        "key",
+        "sign in",
+        "login",
+        "verify",
+        "identity",
+        "credentials",
+        "access"
+      ],
+      "aliases": [
+        "auth",
+        "sign-in-key",
+        "login-key",
+        "authentication"
+      ],
+      "replaces": []
+    },
+    {
       "name": "LayoutIcon",
       "id": "layout",
       "category": "Navigation",
@@ -3231,33 +3134,6 @@
         "light-bulb",
         "idea-bulb",
         "tip-bulb"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "LightIcon",
-      "id": "light",
-      "category": "Settings & admin",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Sun with rays, for switching to light mode or a bright appearance",
-      "keywords": [
-        "light",
-        "light mode",
-        "sun",
-        "day",
-        "daylight",
-        "bright",
-        "appearance"
-      ],
-      "aliases": [
-        "sun",
-        "light-mode",
-        "day-mode",
-        "sunny"
       ],
       "replaces": []
     },
@@ -3341,8 +3217,8 @@
       "replaces": []
     },
     {
-      "name": "ListIcon",
-      "id": "list",
+      "name": "ListBulletsIcon",
+      "id": "list-bullets",
       "category": "Navigation",
       "weights": [
         "regular",
@@ -3360,35 +3236,89 @@
       ],
       "aliases": [
         "list-view",
-        "list-bullets"
+        "list"
       ],
       "replaces": []
     },
     {
-      "name": "LocationIcon",
-      "id": "location",
+      "name": "ListChecksIcon",
+      "id": "list-checks",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "List of lines each with a tick, for a checklist of items to complete or verify",
+      "keywords": [
+        "checklist",
+        "list",
+        "ticks",
+        "to-do",
+        "to do list",
+        "items",
+        "verify",
+        "steps"
+      ],
+      "aliases": [
+        "tick-list",
+        "to-do-list",
+        "todo-list",
+        "checklist"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ListIcon",
+      "id": "list",
+      "category": "Navigation",
+      "weights": [
+        "regular"
+      ],
+      "uniformWeights": true,
+      "description": "Three horizontal lines, the hamburger menu",
+      "keywords": [
+        "menu",
+        "hamburger",
+        "navigation",
+        "drawer",
+        "nav",
+        "options"
+      ],
+      "aliases": [
+        "hamburger",
+        "hamburger-menu",
+        "nav-menu",
+        "bars",
+        "menu"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ListMagnifyingGlassIcon",
+      "id": "list-magnifying-glass",
       "category": "Search & discovery",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Map pin, for a place, address or store location",
+      "description": "Magnifying glass over a list of lines, for finding an entry within a list or document",
       "keywords": [
-        "location",
-        "map pin",
-        "place",
-        "address",
-        "position",
-        "marker",
-        "store locator",
-        "where"
+        "find",
+        "find in list",
+        "look up",
+        "locate",
+        "list search",
+        "lookup",
+        "search results",
+        "magnifier"
       ],
       "aliases": [
-        "map-pin",
-        "pin",
-        "location-pin",
-        "place-marker"
+        "find-in-list",
+        "lookup",
+        "search-list",
+        "find"
       ],
       "replaces": []
     },
@@ -3417,6 +3347,34 @@
         "locked",
         "secure-lock",
         "lock-closed"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "LockOpenIcon",
+      "id": "lock-open",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Open padlock, for unlocked, accessible or editable items",
+      "keywords": [
+        "unlock",
+        "unlocked",
+        "open padlock",
+        "access",
+        "unsecured",
+        "release",
+        "open",
+        "permit"
+      ],
+      "aliases": [
+        "lock-simple-open",
+        "lock-key-open",
+        "padlock-open",
+        "unlock"
       ],
       "replaces": []
     },
@@ -3472,6 +3430,33 @@
         "magic-stick",
         "sparkle-wand",
         "auto-fix"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "MagnifyingGlassIcon",
+      "id": "magnifying-glass",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Magnifying glass, for searching or opening a search field",
+      "keywords": [
+        "search",
+        "magnifying glass",
+        "find",
+        "look up",
+        "query",
+        "magnifier",
+        "explore",
+        "lookup"
+      ],
+      "aliases": [
+        "search-icon",
+        "search-glass",
+        "search"
       ],
       "replaces": []
     },
@@ -3536,6 +3521,34 @@
       "replaces": []
     },
     {
+      "name": "MapPinIcon",
+      "id": "map-pin",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Map pin, for a place, address or store location",
+      "keywords": [
+        "location",
+        "map pin",
+        "place",
+        "address",
+        "position",
+        "marker",
+        "store locator",
+        "where"
+      ],
+      "aliases": [
+        "pin",
+        "location-pin",
+        "place-marker",
+        "location"
+      ],
+      "replaces": []
+    },
+    {
       "name": "MapTrifoldIcon",
       "id": "map-trifold",
       "category": "Systems & utility",
@@ -3560,34 +3573,6 @@
         "paper-map",
         "map-fold",
         "location-map"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "MedicationAddIcon",
-      "id": "medication-add",
-      "category": "Health",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Capsule with a plus sign, for adding a medication to a record or prescription",
-      "keywords": [
-        "medication",
-        "add",
-        "new medication",
-        "add medicine",
-        "prescribe",
-        "new prescription",
-        "add drug",
-        "capsule"
-      ],
-      "aliases": [
-        "add-medication",
-        "add-medicine",
-        "new-medication",
-        "add-capsule"
       ],
       "replaces": []
     },
@@ -3701,6 +3686,35 @@
       "replaces": []
     },
     {
+      "name": "MedicationPlusIcon",
+      "id": "medication-plus",
+      "category": "Health",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Capsule with a plus sign, for adding a medication to a record or prescription",
+      "keywords": [
+        "medication",
+        "add",
+        "new medication",
+        "add medicine",
+        "prescribe",
+        "new prescription",
+        "add drug",
+        "capsule"
+      ],
+      "aliases": [
+        "add-medication",
+        "add-medicine",
+        "new-medication",
+        "add-capsule",
+        "medication-add"
+      ],
+      "replaces": []
+    },
+    {
       "name": "MedicationUnlicensedIcon",
       "id": "medication-unlicensed",
       "category": "Health",
@@ -3808,32 +3822,6 @@
         "ai-memory",
         "ai-chip",
         "memory-chip"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "MenuIcon",
-      "id": "menu",
-      "category": "Navigation",
-      "weights": [
-        "regular"
-      ],
-      "uniformWeights": true,
-      "description": "Three horizontal lines, the hamburger menu",
-      "keywords": [
-        "menu",
-        "hamburger",
-        "navigation",
-        "drawer",
-        "nav",
-        "options"
-      ],
-      "aliases": [
-        "hamburger",
-        "hamburger-menu",
-        "nav-menu",
-        "bars",
-        "list"
       ],
       "replaces": []
     },
@@ -3991,6 +3979,33 @@
       "replaces": []
     },
     {
+      "name": "MoonIcon",
+      "id": "moon",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Crescent moon, for switching to dark mode or a night-time appearance",
+      "keywords": [
+        "dark",
+        "dark mode",
+        "night",
+        "moon",
+        "night mode",
+        "low light",
+        "appearance"
+      ],
+      "aliases": [
+        "dark-mode",
+        "night-mode",
+        "crescent-moon",
+        "dark"
+      ],
+      "replaces": []
+    },
+    {
       "name": "NewspaperIcon",
       "id": "newspaper",
       "category": "Communications",
@@ -4014,6 +4029,32 @@
         "press",
         "headlines",
         "news"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "NoteIcon",
+      "id": "note",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Note page with lines of writing, for jotted notes, comments or free-text records",
+      "keywords": [
+        "notes",
+        "note",
+        "memo",
+        "jotter",
+        "comment",
+        "write",
+        "text"
+      ],
+      "aliases": [
+        "memo-pad",
+        "notepad",
+        "notes"
       ],
       "replaces": []
     },
@@ -4047,60 +4088,6 @@
       "replaces": []
     },
     {
-      "name": "NotesIcon",
-      "id": "notes",
-      "category": "Documents & content",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Note page with lines of writing, for jotted notes, comments or free-text records",
-      "keywords": [
-        "notes",
-        "note",
-        "memo",
-        "jotter",
-        "comment",
-        "write",
-        "text"
-      ],
-      "aliases": [
-        "note",
-        "memo-pad",
-        "notepad"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "OrganisationIcon",
-      "id": "organisation",
-      "category": "User & ID",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Hierarchy of connected nodes, for an organisation structure or reporting lines",
-      "keywords": [
-        "organisation",
-        "organization",
-        "org chart",
-        "hierarchy",
-        "structure",
-        "reporting lines",
-        "company",
-        "branches"
-      ],
-      "aliases": [
-        "tree-view",
-        "tree-structure",
-        "org-chart",
-        "organisation-chart"
-      ],
-      "replaces": []
-    },
-    {
       "name": "PaletteIcon",
       "id": "palette",
       "category": "Workflow & productivity",
@@ -4125,6 +4112,32 @@
         "paint-palette",
         "theme-colours",
         "swatches"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PaperclipIcon",
+      "id": "paperclip",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Paperclip, for attaching a file or document to a record or message",
+      "keywords": [
+        "attach",
+        "attachment",
+        "paperclip",
+        "clip",
+        "add file",
+        "link file",
+        "enclose"
+      ],
+      "aliases": [
+        "attach-file",
+        "attachment-clip",
+        "attach"
       ],
       "replaces": []
     },
@@ -4288,36 +4301,36 @@
       "replaces": []
     },
     {
-      "name": "PermissionsIcon",
-      "id": "permissions",
-      "category": "User & ID",
+      "name": "PersonSimpleCircleIcon",
+      "id": "person-simple-circle",
+      "category": "Systems & utility",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Person with an approval mark, for user access rights and granted permissions",
+      "description": "Person with arms outstretched inside a circle, for accessibility options and assistive settings",
       "keywords": [
-        "permissions",
-        "access",
-        "rights",
-        "authorised",
-        "approved",
-        "user access",
-        "roles",
-        "privileges"
+        "accessibility",
+        "a11y",
+        "inclusive",
+        "assistive",
+        "disability",
+        "universal access",
+        "person",
+        "wcag"
       ],
       "aliases": [
-        "user-circle-check",
-        "access-rights",
-        "user-permissions",
-        "user-access"
+        "accessibility-person",
+        "universal-access",
+        "a11y-person",
+        "accessibility"
       ],
       "replaces": []
     },
     {
-      "name": "PiggybankIcon",
-      "id": "piggybank",
+      "name": "PiggyBankIcon",
+      "id": "piggy-bank",
       "category": "Finance",
       "weights": [
         "regular",
@@ -4335,9 +4348,9 @@
         "deposit"
       ],
       "aliases": [
-        "piggy-bank",
         "savings-pot",
-        "money-box"
+        "money-box",
+        "piggybank"
       ],
       "replaces": []
     },
@@ -4503,8 +4516,8 @@
       "replaces": []
     },
     {
-      "name": "PrintIcon",
-      "id": "print",
+      "name": "PrinterIcon",
+      "id": "printer",
       "category": "Systems & utility",
       "weights": [
         "regular",
@@ -4522,10 +4535,10 @@
         "output"
       ],
       "aliases": [
-        "printer",
         "print-document",
         "printer-icon",
-        "print-page"
+        "print-page",
+        "print"
       ],
       "replaces": []
     },
@@ -4610,34 +4623,6 @@
       "replaces": []
     },
     {
-      "name": "PrivacyIcon",
-      "id": "privacy",
-      "category": "Security & access",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Eye with a diagonal slash, for privacy, hidden content or hiding sensitive information",
-      "keywords": [
-        "privacy",
-        "hidden",
-        "hide",
-        "private",
-        "conceal",
-        "not visible",
-        "confidential",
-        "invisible"
-      ],
-      "aliases": [
-        "eye-slash",
-        "hide-content",
-        "hidden-eye",
-        "visibility-off"
-      ],
-      "replaces": []
-    },
-    {
       "name": "PurchasingIcon",
       "id": "purchasing",
       "category": "Finance",
@@ -4660,6 +4645,34 @@
         "purchase-order",
         "procurement",
         "buying-order"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "QuestionIcon",
+      "id": "question",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Circle containing a question mark, for help, guidance or support",
+      "keywords": [
+        "help",
+        "question",
+        "support",
+        "guidance",
+        "faq",
+        "assistance",
+        "question mark",
+        "how to"
+      ],
+      "aliases": [
+        "help-circle",
+        "question-circle",
+        "support-circle",
+        "help"
       ],
       "replaces": []
     },
@@ -4935,8 +4948,8 @@
       "replaces": []
     },
     {
-      "name": "ScriptIcon",
-      "id": "script",
+      "name": "ScrollIcon",
+      "id": "scroll",
       "category": "Legal",
       "weights": [
         "regular",
@@ -4956,62 +4969,8 @@
       "aliases": [
         "legal-script",
         "scroll-document",
-        "legal-scroll"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "SearchIcon",
-      "id": "search",
-      "category": "Search & discovery",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Magnifying glass, for searching or opening a search field",
-      "keywords": [
-        "search",
-        "magnifying glass",
-        "find",
-        "look up",
-        "query",
-        "magnifier",
-        "explore",
-        "lookup"
-      ],
-      "aliases": [
-        "magnifying-glass",
-        "search-icon",
-        "search-glass"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "ServerIcon",
-      "id": "server",
-      "category": "Settings & admin",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Stack of server units with status lights, for servers, hosting or back-end infrastructure",
-      "keywords": [
-        "server",
-        "hosting",
-        "infrastructure",
-        "rack",
-        "back end",
-        "hardware",
-        "data centre",
-        "host"
-      ],
-      "aliases": [
-        "hard-drives",
-        "server-rack",
-        "host-server",
-        "data-centre"
+        "legal-scroll",
+        "script"
       ],
       "replaces": []
     },
@@ -5043,30 +5002,31 @@
       "replaces": []
     },
     {
-      "name": "ShieldAlertIcon",
-      "id": "shield-alert",
+      "name": "ShieldCheckIcon",
+      "id": "shield-check",
       "category": "Security & access",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Shield with an exclamation mark, for a security warning or protection issue that needs attention",
+      "description": "Shield with a tick, for a verified, protected or approved security state",
       "keywords": [
         "shield",
-        "alert",
-        "security warning",
-        "threat",
-        "risk",
-        "vulnerability",
-        "exclamation",
-        "caution"
+        "check",
+        "tick",
+        "verified",
+        "protected",
+        "secure",
+        "safe",
+        "approved",
+        "compliant"
       ],
       "aliases": [
-        "shield-warning",
-        "security-alert",
-        "security-warning",
-        "shield-caution"
+        "shield-tick",
+        "verified-shield",
+        "secure",
+        "protected"
       ],
       "replaces": []
     },
@@ -5094,6 +5054,34 @@
         "security-shield",
         "protection-shield",
         "guard-shield"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "ShieldWarningIcon",
+      "id": "shield-warning",
+      "category": "Security & access",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Shield with an exclamation mark, for a security warning or protection issue that needs attention",
+      "keywords": [
+        "shield",
+        "alert",
+        "security warning",
+        "threat",
+        "risk",
+        "vulnerability",
+        "exclamation",
+        "caution"
+      ],
+      "aliases": [
+        "security-alert",
+        "security-warning",
+        "shield-caution",
+        "shield-alert"
       ],
       "replaces": []
     },
@@ -5317,6 +5305,64 @@
       "replaces": []
     },
     {
+      "name": "SlidersHorizontalIcon",
+      "id": "sliders-horizontal",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Three horizontal sliders with adjustable knobs, for filters, settings or fine-tuning options",
+      "keywords": [
+        "sliders",
+        "horizontal",
+        "adjust",
+        "filters",
+        "settings",
+        "controls",
+        "options",
+        "preferences",
+        "tune",
+        "equaliser"
+      ],
+      "aliases": [
+        "settings-sliders",
+        "filter-sliders",
+        "adjust-settings",
+        "controls"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SlidersIcon",
+      "id": "sliders",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Three vertical sliders with adjustable knobs, for customising preferences or tuning display options",
+      "keywords": [
+        "customise",
+        "customize",
+        "adjust",
+        "preferences",
+        "sliders",
+        "personalise",
+        "controls",
+        "tune"
+      ],
+      "aliases": [
+        "adjust-settings",
+        "preferences-sliders",
+        "tune",
+        "customise"
+      ],
+      "replaces": []
+    },
+    {
       "name": "SlsIcon",
       "id": "sls",
       "category": "Health",
@@ -5396,62 +5442,6 @@
       "replaces": []
     },
     {
-      "name": "SoundOffIcon",
-      "id": "sound-off",
-      "category": "Systems & utility",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Speaker with a diagonal slash, for muting audio or turning sound off",
-      "keywords": [
-        "sound",
-        "off",
-        "mute",
-        "muted",
-        "silent",
-        "audio off",
-        "volume",
-        "speaker"
-      ],
-      "aliases": [
-        "speaker-slash",
-        "speaker-simple-slash",
-        "mute-speaker",
-        "audio-off"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "SoundOnIcon",
-      "id": "sound-on",
-      "category": "Systems & utility",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Speaker with sound waves, for unmuting audio or turning sound on",
-      "keywords": [
-        "sound",
-        "on",
-        "unmute",
-        "audio",
-        "volume",
-        "speaker",
-        "audio on",
-        "loud"
-      ],
-      "aliases": [
-        "speaker-high",
-        "speaker-simple-high",
-        "speaker-waves",
-        "audio-on"
-      ],
-      "replaces": []
-    },
-    {
       "name": "SparkleIcon",
       "id": "sparkle",
       "category": "Communications",
@@ -5481,6 +5471,62 @@
       "replaces": []
     },
     {
+      "name": "SpeakerHighIcon",
+      "id": "speaker-high",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Speaker with sound waves, for unmuting audio or turning sound on",
+      "keywords": [
+        "sound",
+        "on",
+        "unmute",
+        "audio",
+        "volume",
+        "speaker",
+        "audio on",
+        "loud"
+      ],
+      "aliases": [
+        "speaker-simple-high",
+        "speaker-waves",
+        "audio-on",
+        "sound-on"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SpeakerSlashIcon",
+      "id": "speaker-slash",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Speaker with a diagonal slash, for muting audio or turning sound off",
+      "keywords": [
+        "sound",
+        "off",
+        "mute",
+        "muted",
+        "silent",
+        "audio off",
+        "volume",
+        "speaker"
+      ],
+      "aliases": [
+        "speaker-simple-slash",
+        "mute-speaker",
+        "audio-off",
+        "sound-off"
+      ],
+      "replaces": []
+    },
+    {
       "name": "SpeechIcon",
       "id": "speech",
       "category": "AI",
@@ -5503,6 +5549,33 @@
         "sound-wave",
         "voice-wave",
         "audio-waveform"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "SquaresFourIcon",
+      "id": "squares-four",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Grid of app tiles for an app launcher",
+      "keywords": [
+        "apps",
+        "launcher",
+        "app switcher",
+        "tiles",
+        "waffle",
+        "modules"
+      ],
+      "aliases": [
+        "app-launcher",
+        "app-switcher",
+        "waffle",
+        "grid-menu",
+        "apps"
       ],
       "replaces": []
     },
@@ -5615,29 +5688,29 @@
       "replaces": []
     },
     {
-      "name": "SwapIcon",
-      "id": "swap",
-      "category": "Navigation",
+      "name": "SunIcon",
+      "id": "sun",
+      "category": "Settings & admin",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Two arrows pointing in opposite directions, to swap or switch two things",
+      "description": "Sun with rays, for switching to light mode or a bright appearance",
       "keywords": [
-        "swap",
-        "switch",
-        "exchange",
-        "reverse",
-        "toggle",
-        "transfer"
+        "light",
+        "light mode",
+        "sun",
+        "day",
+        "daylight",
+        "bright",
+        "appearance"
       ],
       "aliases": [
-        "exchange",
-        "switch",
-        "arrows-left-right",
-        "reverse",
-        "toggle-direction"
+        "light-mode",
+        "day-mode",
+        "sunny",
+        "light"
       ],
       "replaces": []
     },
@@ -5750,8 +5823,8 @@
       "replaces": []
     },
     {
-      "name": "TaskNewIcon",
-      "id": "task-new",
+      "name": "TaskPlusIcon",
+      "id": "task-plus",
       "category": "Workflow & productivity",
       "weights": [
         "regular",
@@ -5772,7 +5845,8 @@
       "aliases": [
         "add-task",
         "new-task",
-        "clipboard-plus"
+        "clipboard-plus",
+        "task-new"
       ],
       "replaces": []
     },
@@ -6024,34 +6098,6 @@
       "replaces": []
     },
     {
-      "name": "ToolsIcon",
-      "id": "tools",
-      "category": "Settings & admin",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Wrench, for maintenance, utilities or configuring system tools",
-      "keywords": [
-        "tools",
-        "wrench",
-        "spanner",
-        "maintenance",
-        "utilities",
-        "repair",
-        "fix",
-        "configure"
-      ],
-      "aliases": [
-        "wrench",
-        "spanner",
-        "maintenance-tools",
-        "utilities-wrench"
-      ],
-      "replaces": []
-    },
-    {
       "name": "TrashIcon",
       "id": "trash",
       "category": "Data Actions",
@@ -6134,6 +6180,34 @@
       "replaces": []
     },
     {
+      "name": "TreeStructureIcon",
+      "id": "tree-structure",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Hierarchy of connected nodes, for an organisation structure or reporting lines",
+      "keywords": [
+        "organisation",
+        "organization",
+        "org chart",
+        "hierarchy",
+        "structure",
+        "reporting lines",
+        "company",
+        "branches"
+      ],
+      "aliases": [
+        "tree-view",
+        "org-chart",
+        "organisation-chart",
+        "organisation"
+      ],
+      "replaces": []
+    },
+    {
       "name": "TrendDownIcon",
       "id": "trend-down",
       "category": "Analytics & reports",
@@ -6186,34 +6260,6 @@
       "replaces": []
     },
     {
-      "name": "UnlockIcon",
-      "id": "unlock",
-      "category": "Security & access",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Open padlock, for unlocked, accessible or editable items",
-      "keywords": [
-        "unlock",
-        "unlocked",
-        "open padlock",
-        "access",
-        "unsecured",
-        "release",
-        "open",
-        "permit"
-      ],
-      "aliases": [
-        "lock-open",
-        "lock-simple-open",
-        "lock-key-open",
-        "padlock-open"
-      ],
-      "replaces": []
-    },
-    {
       "name": "UploadIcon",
       "id": "upload",
       "category": "Documents & content",
@@ -6239,30 +6285,30 @@
       "replaces": []
     },
     {
-      "name": "UserAddIcon",
-      "id": "user-add",
+      "name": "UserCircleCheckIcon",
+      "id": "user-circle-check",
       "category": "User & ID",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Person silhouette with a plus, for adding or inviting a new user",
+      "description": "Person with an approval mark, for user access rights and granted permissions",
       "keywords": [
-        "user",
-        "add",
-        "new user",
-        "invite",
-        "create user",
-        "plus",
-        "register",
-        "onboard"
+        "permissions",
+        "access",
+        "rights",
+        "authorised",
+        "approved",
+        "user access",
+        "roles",
+        "privileges"
       ],
       "aliases": [
-        "user-plus",
-        "add-user",
-        "new-user",
-        "invite-user"
+        "access-rights",
+        "user-permissions",
+        "user-access",
+        "permissions"
       ],
       "replaces": []
     },
@@ -6295,34 +6341,6 @@
       "replaces": []
     },
     {
-      "name": "UserEditIcon",
-      "id": "user-edit",
-      "category": "User & ID",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Person silhouette with a pencil, for editing user details or profile",
-      "keywords": [
-        "user",
-        "edit",
-        "edit user",
-        "modify",
-        "update profile",
-        "amend",
-        "pencil",
-        "manage user"
-      ],
-      "aliases": [
-        "edit-user",
-        "user-pencil",
-        "modify-user",
-        "manage-user"
-      ],
-      "replaces": []
-    },
-    {
       "name": "UserIcon",
       "id": "user",
       "category": "User & ID",
@@ -6351,8 +6369,8 @@
       "replaces": []
     },
     {
-      "name": "UserRemoveIcon",
-      "id": "user-remove",
+      "name": "UserMinusIcon",
+      "id": "user-minus",
       "category": "User & ID",
       "weights": [
         "regular",
@@ -6371,10 +6389,66 @@
         "kick"
       ],
       "aliases": [
-        "user-minus",
         "remove-user",
         "delete-user",
-        "user-delete"
+        "user-delete",
+        "user-remove"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "UserPencilIcon",
+      "id": "user-pencil",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Person silhouette with a pencil, for editing user details or profile",
+      "keywords": [
+        "user",
+        "edit",
+        "edit user",
+        "modify",
+        "update profile",
+        "amend",
+        "pencil",
+        "manage user"
+      ],
+      "aliases": [
+        "edit-user",
+        "modify-user",
+        "manage-user",
+        "user-edit"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "UserPlusIcon",
+      "id": "user-plus",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Person silhouette with a plus, for adding or inviting a new user",
+      "keywords": [
+        "user",
+        "add",
+        "new user",
+        "invite",
+        "create user",
+        "plus",
+        "register",
+        "onboard"
+      ],
+      "aliases": [
+        "add-user",
+        "new-user",
+        "invite-user",
+        "user-add"
       ],
       "replaces": []
     },
@@ -6403,6 +6477,33 @@
         "profile-square",
         "avatar-square",
         "square-avatar"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "UsersThreeIcon",
+      "id": "users-three",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Several people side by side, for a set of users or a user group",
+      "keywords": [
+        "group",
+        "users",
+        "people",
+        "members",
+        "user group",
+        "audience",
+        "crowd"
+      ],
+      "aliases": [
+        "user-group",
+        "people-group",
+        "group-of-users",
+        "group"
       ],
       "replaces": []
     },
@@ -6457,6 +6558,33 @@
         "money-wallet",
         "payment-wallet",
         "purse"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "WarningCircleIcon",
+      "id": "warning-circle",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Circle containing an exclamation mark, for drawing attention to something that needs the user's notice",
+      "keywords": [
+        "alert",
+        "attention",
+        "exclamation",
+        "notice",
+        "notification",
+        "important",
+        "caution circle"
+      ],
+      "aliases": [
+        "alert-circle",
+        "exclamation-circle",
+        "attention-circle",
+        "alert"
       ],
       "replaces": []
     },
@@ -6517,30 +6645,113 @@
       "replaces": []
     },
     {
-      "name": "WorkflowIcon",
-      "id": "workflow",
+      "name": "WrenchIcon",
+      "id": "wrench",
+      "category": "Settings & admin",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Wrench, for maintenance, utilities or configuring system tools",
+      "keywords": [
+        "tools",
+        "wrench",
+        "spanner",
+        "maintenance",
+        "utilities",
+        "repair",
+        "fix",
+        "configure"
+      ],
+      "aliases": [
+        "spanner",
+        "maintenance-tools",
+        "utilities-wrench",
+        "tools"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "XCircleIcon",
+      "id": "x-circle",
+      "category": "Status & feedback",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Circle containing a cross, for an error, failure or something that could not be completed",
+      "keywords": [
+        "error",
+        "failed",
+        "failure",
+        "cross",
+        "invalid",
+        "problem",
+        "rejected",
+        "x"
+      ],
+      "aliases": [
+        "error-circle",
+        "failed-circle",
+        "cross-circle",
+        "error"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "XIcon",
+      "id": "x",
+      "category": "Workflow & productivity",
+      "weights": [
+        "regular"
+      ],
+      "uniformWeights": true,
+      "description": "Cross mark, for rejecting, cancelling or marking something as incorrect",
+      "keywords": [
+        "cross",
+        "x",
+        "wrong",
+        "reject",
+        "incorrect",
+        "fail",
+        "cancel",
+        "no"
+      ],
+      "aliases": [
+        "cross-mark",
+        "x-mark",
+        "multiply",
+        "cross"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "XSquareIcon",
+      "id": "x-square",
       "category": "Workflow & productivity",
       "weights": [
         "regular",
         "fill",
         "duotone"
       ],
-      "description": "Two nodes joined by a connecting line, for a workflow or a flow between steps",
+      "description": "Cross inside a square, for a failed or rejected item or a crossed-out checkbox",
       "keywords": [
-        "workflow",
-        "flow",
-        "process",
-        "steps",
-        "pipeline",
-        "connect",
-        "nodes",
-        "sequence"
+        "cross",
+        "square",
+        "x",
+        "rejected",
+        "failed",
+        "unchecked",
+        "crossed box",
+        "declined"
       ],
       "aliases": [
-        "process-flow",
-        "node-link",
-        "pipeline",
-        "step-flow"
+        "square-x",
+        "crossed-box",
+        "close-square",
+        "cross-square"
       ],
       "replaces": []
     }

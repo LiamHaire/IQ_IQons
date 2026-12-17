@@ -5,7 +5,7 @@ import type { ReactElement } from "react";
 import { fireEvent, render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import * as animated from "../src/animated.js";
-import { BellRingingAnimation } from "../src/animated.js";
+import { BellAnimation } from "../src/animated.js";
 import type { AnimatedIcon } from "../src/animated.js";
 import * as library from "../src/index.js";
 
@@ -17,13 +17,13 @@ describe("bell ringing animation", () => {
     const folders = readdirSync(join(process.cwd(), "animated"), { withFileTypes: true }).filter((d) => d.isDirectory());
     const expected = folders.map((d) => d.name.split("-").map((w) => w[0].toUpperCase() + w.slice(1)).join("") + "Animation").sort();
     expect(Object.keys(animated).sort()).toEqual(expected);
-    expect(Object.keys(library)).not.toContain("BellRingingAnimation");
-    const typed: AnimatedIcon = BellRingingAnimation;
-    expect(typed.displayName).toBe("BellRingingAnimation");
+    expect(Object.keys(library)).not.toContain("BellAnimation");
+    const typed: AnimatedIcon = BellAnimation;
+    expect(typed.displayName).toBe("BellAnimation");
   });
 
   it("renders the 24-grid root with the same prop defaults as static icons", () => {
-    const svg = svgOf(<BellRingingAnimation />);
+    const svg = svgOf(<BellAnimation />);
     expect(svg.getAttribute("xmlns")).toBe("http://www.w3.org/2000/svg");
     expect(svg.getAttribute("viewBox")).toBe("0 0 24 24");
     expect(svg.getAttribute("width")).toBe("1em");
@@ -34,7 +34,7 @@ describe("bell ringing animation", () => {
 
   it("applies size, color, alt, mirrored and forwards ref, className and data-* to the svg", () => {
     const ref = createRef<SVGSVGElement>();
-    const svg = render(<BellRingingAnimation ref={ref} size={32} color="red" alt="Notifications" mirrored className="size-icon" data-icon="x" />).container.querySelector("svg")!;
+    const svg = render(<BellAnimation ref={ref} size={32} color="red" alt="Notifications" mirrored className="size-icon" data-icon="x" />).container.querySelector("svg")!;
     expect(ref.current).toBe(svg);
     expect(svg.getAttribute("width")).toBe("32");
     expect(svg.getAttribute("color")).toBe("red");
@@ -45,30 +45,30 @@ describe("bell ringing animation", () => {
   });
 
   it("never plays unless asked: playing defaults to false and is not inherited from anything", () => {
-    expect(svgOf(<BellRingingAnimation />).getAttribute("data-playing")).toBe("false");
-    expect(svgOf(<BellRingingAnimation playing={false} />).getAttribute("data-playing")).toBe("false");
-    expect(svgOf(<BellRingingAnimation playing />).getAttribute("data-playing")).toBe("true");
+    expect(svgOf(<BellAnimation />).getAttribute("data-playing")).toBe("false");
+    expect(svgOf(<BellAnimation playing={false} />).getAttribute("data-playing")).toBe("false");
+    expect(svgOf(<BellAnimation playing />).getAttribute("data-playing")).toBe("true");
   });
 
   it("follows the playing prop, and the consuming app can wire it to hover", () => {
-    const { container, rerender } = render(<BellRingingAnimation />);
+    const { container, rerender } = render(<BellAnimation />);
     const svg = container.querySelector("svg")!;
     expect(svg.getAttribute("data-playing")).toBe("false");
-    rerender(<BellRingingAnimation playing />);
+    rerender(<BellAnimation playing />);
     expect(svg.getAttribute("data-playing")).toBe("true");
-    rerender(<BellRingingAnimation playing={false} />);
+    rerender(<BellAnimation playing={false} />);
     expect(svg.getAttribute("data-playing")).toBe("false");
   });
 
   it("passes onAnimationEnd through so the app can reset playing", () => {
     let ended = 0;
-    const svg = svgOf(<BellRingingAnimation playing onAnimationEnd={() => ended++} />);
+    const svg = svgOf(<BellAnimation playing onAnimationEnd={() => ended++} />);
     fireEvent.animationEnd(part(svg, "clapper")!);
     expect(ended).toBe(1);
   });
 
   it("keeps the animated parts: bell > body + clapper, and a mark group on each side that is hidden until animated", () => {
-    const svg = svgOf(<BellRingingAnimation />);
+    const svg = svgOf(<BellAnimation />);
     expect(part(svg, "bell")!.contains(part(svg, "body"))).toBe(true);
     expect(part(svg, "bell")!.contains(part(svg, "clapper"))).toBe(true);
     for (const side of ["marks-left", "marks-right"]) {
@@ -79,16 +79,16 @@ describe("bell ringing animation", () => {
 
   it("draws different artwork per weight and falls back to regular for weights it has none for", () => {
     const inner = (el: ReactElement) => svgOf(el).innerHTML;
-    const seen = new Set((["regular", "fill", "duotone"] as const).map((w) => inner(<BellRingingAnimation weight={w} />)));
+    const seen = new Set((["regular", "fill", "duotone"] as const).map((w) => inner(<BellAnimation weight={w} />)));
     expect(seen.size).toBe(3);
-    expect(inner(<BellRingingAnimation weight="bold" />)).toBe(inner(<BellRingingAnimation />));
-    expect(svgOf(<BellRingingAnimation weight="duotone" />).querySelector('[fill-opacity="0.2"]')).not.toBeNull();
+    expect(inner(<BellAnimation weight="bold" />)).toBe(inner(<BellAnimation />));
+    expect(svgOf(<BellAnimation weight="duotone" />).querySelector('[fill-opacity="0.2"]')).not.toBeNull();
   });
 
   it("carries its animation CSS inside the svg, scoped to itself and gated on data-playing", () => {
-    const css = svgOf(<BellRingingAnimation />).querySelector("style")!.textContent!;
-    expect(css).toContain('svg[data-iqon-animated="bell-ringing"][data-playing="true"] [data-part="bell"]{animation:');
-    expect(css).toContain("@keyframes iqon-bell-ringing-swing");
+    const css = svgOf(<BellAnimation />).querySelector("style")!.textContent!;
+    expect(css).toContain('svg[data-iqon-animated="bell"][data-playing="true"] [data-part="bell"]{animation:');
+    expect(css).toContain("@keyframes iqon-bell-swing");
     expect(css).toContain("prefers-reduced-motion");
     // Once the gated rules and the reduced-motion block are removed, nothing may declare an animation.
     const ungated = css.replace(/\[data-playing="true"\][^{]*\{animation:/g, "").replace(/@media.*$/, "");

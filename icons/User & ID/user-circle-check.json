@@ -1,0 +1,19 @@
+{
+  "description": "Person with an approval mark, for user access rights and granted permissions",
+  "keywords": [
+    "permissions",
+    "access",
+    "rights",
+    "authorised",
+    "approved",
+    "user access",
+    "roles",
+    "privileges"
+  ],
+  "aliases": [
+    "access-rights",
+    "user-permissions",
+    "user-access",
+    "permissions"
+  ]
+}

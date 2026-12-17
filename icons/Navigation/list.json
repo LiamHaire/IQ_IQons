@@ -1,15 +1,19 @@
 {
-  "description": "Bulleted list of rows",
+  "description": "Three horizontal lines, the hamburger menu",
   "keywords": [
-    "list",
-    "rows",
-    "items",
-    "bullets",
-    "list view",
-    "table"
+    "menu",
+    "hamburger",
+    "navigation",
+    "drawer",
+    "nav",
+    "options"
   ],
   "aliases": [
-    "list-view",
-    "list-bullets"
-  ]
+    "hamburger",
+    "hamburger-menu",
+    "nav-menu",
+    "bars",
+    "menu"
+  ],
+  "uniformWeights": true
 }

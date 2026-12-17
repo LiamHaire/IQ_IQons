@@ -1,0 +1,21 @@
+{
+  "description": "A left-pointing and a right-pointing chevron side by side, to expand sideways, show code or move in either direction",
+  "keywords": [
+    "chevron",
+    "left",
+    "right",
+    "horizontal",
+    "expand",
+    "brackets",
+    "angle",
+    "code",
+    "resize"
+  ],
+  "aliases": [
+    "chevron-left-right",
+    "chevrons-left-right",
+    "angle-brackets",
+    "expand-horizontal"
+  ],
+  "uniformWeights": true
+}
