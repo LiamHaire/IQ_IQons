@@ -1,0 +1,38 @@
+{
+  "note": "Naming conventions the library should follow everywhere. Each group lists the icons that already follow the convention (siblings) and the icons that break it, with the names they could take. Reviewed on the naming page with --consistency; nothing is applied until accepted.",
+  "groups": [
+    {
+      "title": "X: one word for the cross mark",
+      "blurb": "The circled version is already XCircle (and IX imports X 106 times and XCircle 20 times), but the plain mark and its square are called Cross, and the chat one Close. Pick one word. X matches Phosphor, so IX's existing imports resolve; Close would need a codemod.",
+      "siblings": ["x-circle"],
+      "items": [
+        { "id": "cross", "options": ["x", "close"] },
+        { "id": "cross-square", "options": ["x-square", "close-square"] },
+        { "id": "chat-close", "options": ["chat-x"] }
+      ]
+    },
+    {
+      "title": "Plus: not New or Add",
+      "blurb": "Every other icon that adds something says Plus. These use New or Add for the same plus-in-a-thing glyph.",
+      "siblings": ["plus", "plus-circle", "plus-square", "calendar-plus", "file-plus", "folder-plus", "user-plus"],
+      "items": [
+        { "id": "agent-new", "options": ["agent-plus"] },
+        { "id": "chat-new", "options": ["chat-plus"] },
+        { "id": "task-new", "options": ["task-plus"] },
+        { "id": "medication-add", "options": ["medication-plus"] }
+      ]
+    },
+    {
+      "title": "Pencil: not Edit",
+      "blurb": "The pencil glyph is called Pencil everywhere else.",
+      "siblings": ["pencil", "note-pencil"],
+      "items": [{ "id": "user-edit", "options": ["user-pencil"] }]
+    },
+    {
+      "title": "Compound words in PascalCase",
+      "blurb": "Two-word names are split everywhere else; Piggybank runs them together. PiggyBank is also Phosphor's name.",
+      "siblings": ["floppy-disk", "magic-wand", "shooting-star", "hard-drives"],
+      "items": [{ "id": "piggybank", "options": ["piggy-bank"] }]
+    }
+  ]
+}

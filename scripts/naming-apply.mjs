@@ -33,6 +33,13 @@ for (const [id, rec] of Object.entries(store.decisions)) {
   const sidecarPath = (x) => join(dir, `${x}.json`);
 
   // Accepting a Phosphor name the icon does not already have (and does not already replace) means rename it.
+  // A consistency rename with no Phosphor name behind it (e.g. ChatNew -> ChatPlus) is a plain rename.
+  if (rec.decision === "accept" && rec.renameTo && !rec.phosphor.length) {
+    if (rec.renameTo === id) continue;
+    if (ids.has(rec.renameTo)) { notes.push(`${id}: cannot rename to ${rec.renameTo}, that icon already exists`); continue; }
+    plan.push({ type: "rename", id, target: rec.renameTo, dir, icon, phosphorName: null, rec });
+    continue;
+  }
   const phosphorName = rec.phosphor[0];
   const needsRename = rec.decision === "accept" && rec.phosphor.length === 1 && phosphorName !== icon.name && !(icon.replaces ?? []).includes(phosphorName);
   if (needsRename) {
@@ -60,7 +67,7 @@ for (const p of plan) {
     continue;
   }
   const { id, target, dir, icon, phosphorName, rec } = p;
-  const needsReplaces = !PHOSPHOR.has(toPascal(target));
+  const needsReplaces = !!phosphorName && !PHOSPHOR.has(toPascal(target));
   console.log(`rename  ${id} -> ${target}${needsReplaces ? `  (+ replaces ${phosphorName})` : ""}`);
   if (dryRun) continue;
 
@@ -73,7 +80,8 @@ for (const p of plan) {
   if (needsReplaces) j.replaces = [...new Set([...(j.replaces ?? []), phosphorName])];
   writeFileSync(join(dir, `${target}.json`), JSON.stringify(j, null, 2) + "\n");
   unlinkSync(join(dir, `${id}.json`));
-  next.decisions[target] = { ...rec, iqons: toPascal(target), kind: needsReplaces ? "mapped" : "same-name" };
+  const { renameTo: _drop, ...kept } = rec;
+  if (phosphorName) next.decisions[target] = { ...kept, iqons: toPascal(target), kind: needsReplaces ? "mapped" : "same-name" };
   delete next.decisions[id];
 }
 

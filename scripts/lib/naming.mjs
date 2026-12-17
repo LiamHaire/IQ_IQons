@@ -1,5 +1,5 @@
 // Shared by scripts/naming.mjs (text report) and scripts/naming-visual.mjs (HTML comparison).
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -10,6 +10,9 @@ export const manifest = read("packages/iqons/manifest.json").icons;
 export const PHOSPHOR = new Set(read("coverage/phosphor-names.json").names);
 export const required = read("coverage/ix-required.json").icons;
 export const requiredByName = new Map(required.map((r) => [r.name, r]));
+
+// Visual matches found by eye (IQons id -> Phosphor names), offered as candidates on the naming page until accepted or declined.
+export const suggestions = existsSync(join(ROOT, "coverage/naming-suggestions.json")) ? read("coverage/naming-suggestions.json").suggestions : {};
 
 export const toKebab = (n) => n.replace(/Icon$/, "").replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase();
 export const toPascal = (id) => id.split(/[\s-]+/).map((s) => s[0]?.toUpperCase() + s.slice(1)).join("") + "Icon";
@@ -55,6 +58,7 @@ export function candidates(icon) {
     const prev = out.get(name);
     if (!prev || prev.score < score) out.set(name, { name, score, why });
   };
+  for (const name of suggestions[icon.id] ?? []) add(name, 110, "looks the same");
   for (const a of icon.aliases ?? []) add(toPascal(a), 100, `alias "${a}"`);
   if (icon.id.split("-").some((t) => SYNONYMS[t])) add(synonymName(icon.id), 90, "synonym swap");
   const mine = tokens(icon.id);

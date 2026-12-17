@@ -1,0 +1,111 @@
+{
+  "note": "Visual matches found by eye on 2026-12-17: IQons icon id -> Phosphor names IX imports that look the same. Read by naming-visual.mjs as candidates; nothing is applied until accepted on the page.",
+  "suggestions": {
+    "alert": [
+      "WarningCircleIcon"
+    ],
+    "checklist": [
+      "ListChecksIcon"
+    ],
+    "customise": [
+      "SlidersIcon"
+    ],
+    "dark": [
+      "MoonIcon"
+    ],
+    "light": [
+      "SunIcon"
+    ],
+    "duplicate": [
+      "CopySimpleIcon"
+    ],
+    "error": [
+      "XCircleIcon"
+    ],
+    "filter": [
+      "FunnelIcon"
+    ],
+    "find": [
+      "ListMagnifyingGlassIcon"
+    ],
+    "group": [
+      "UsersThreeIcon"
+    ],
+    "help": [
+      "QuestionIcon"
+    ],
+    "history": [
+      "ClockCounterClockwiseIcon"
+    ],
+    "id-badge": [
+      "IdentificationCardIcon",
+      "IdentificationBadgeIcon"
+    ],
+    "import": [
+      "DownloadSimpleIcon"
+    ],
+    "location": [
+      "MapPinIcon"
+    ],
+    "menu": [
+      "ListIcon"
+    ],
+    "organisation": [
+      "TreeStructureIcon"
+    ],
+    "paste": [
+      "ClipboardTextIcon"
+    ],
+    "permissions": [
+      "UserCircleCheckIcon"
+    ],
+    "print": [
+      "PrinterIcon"
+    ],
+    "privacy": [
+      "EyeSlashIcon"
+    ],
+    "script": [
+      "ScrollIcon"
+    ],
+    "search": [
+      "MagnifyingGlassIcon"
+    ],
+    "server": [
+      "HardDrivesIcon"
+    ],
+    "shield-alert": [
+      "ShieldWarningIcon"
+    ],
+    "sidebar-left": [
+      "SidebarIcon"
+    ],
+    "tools": [
+      "WrenchIcon"
+    ],
+    "unlock": [
+      "LockOpenIcon"
+    ],
+    "user-add": [
+      "UserPlusIcon"
+    ],
+    "user-remove": [
+      "UserMinusIcon"
+    ],
+    "agent": [
+      "RobotIcon"
+    ],
+    "authentication": [
+      "KeyIcon"
+    ],
+    "sound-on": [
+      "SpeakerHighIcon"
+    ],
+    "sound-off": [
+      "SpeakerSlashIcon"
+    ],
+    "dots-three-horizontal": [
+      "DotsThreeIcon"
+    ]
+  }
+}

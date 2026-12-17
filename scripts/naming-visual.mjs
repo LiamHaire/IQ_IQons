@@ -3,6 +3,8 @@
 //
 //   npm run naming:visual                              every icon
 //   npm run naming:visual -- --category "Navigation"   one category
+//   npm run naming:visual -- --consistency             only the naming-consistency proposals (coverage/naming-consistency.json)
+//   npm run naming:visual -- --suggested               only icons listed in coverage/naming-suggestions.json (visual matches to IX names)
 //   add --open to launch it in Chrome, --port 4177 to change the port, Ctrl+C to stop
 //   add --phosphor <dir>  a node_modules folder containing @phosphor-icons/react (default: auto-detect)
 //
@@ -15,11 +17,12 @@ import { createServer } from "node:http";
 import { spawn } from "node:child_process";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
-import { ROOT, manifest, PHOSPHOR, requiredByName, candidates, classify, CONCEPT_NOTES } from "./lib/naming.mjs";
+import { ROOT, manifest, PHOSPHOR, requiredByName, candidates, classify, CONCEPT_NOTES, suggestions, toPascal } from "./lib/naming.mjs";
 
 const args = process.argv.slice(2);
 const option = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 const category = option("--category") ?? null;
+const onlySuggested = args.includes("--suggested");
 const port = Number(option("--port") ?? 4177);
 
 const HOME = process.env.USERPROFILE ?? process.env.HOME ?? "";
@@ -79,6 +82,52 @@ function iqonsTile(icon) {
   </div>`;
 }
 
+const byIdAll = new Map(manifest.map((i) => [i.id, i]));
+
+// Consistency review: renames that make one word mean one thing across the library (coverage/naming-consistency.json).
+const CONSISTENCY_FILE = join(ROOT, "coverage/naming-consistency.json");
+const consistencyGroups = existsSync(CONSISTENCY_FILE) ? JSON.parse(readFileSync(CONSISTENCY_FILE, "utf8")).groups : [];
+const consistencyIds = new Set(consistencyGroups.flatMap((g) => g.items.map((i) => i.id)));
+const onlyConsistency = args.includes("--consistency");
+
+function optionTile(icon, optionId, best) {
+  const name = toPascal(optionId);
+  const isPhosphor = PHOSPHOR.has(name);
+  const ix = requiredByName.get(name);
+  return `<div class="tile ph ${best ? "best" : "alt"}">
+    ${weightHtml(iqonsSvgs(icon))}
+    <div class="nm">${esc(name)}</div>
+    <div class="meta">${isPhosphor ? (ix ? `Phosphor name · IQ uses it ${ix.uses ?? 0}x` : "Phosphor name") : "not a Phosphor name"}</div>
+    <button class="btn accept" data-id="${esc(icon.id)}" data-ph="${isPhosphor ? esc(name) : ""}" data-rename="${esc(optionId)}" title="Rename ${esc(icon.name)} to ${esc(name)}">Accept</button>
+  </div>`;
+}
+
+function siblingStrip(ids) {
+  const tiles = ids.map((id) => byIdAll.get(id)).filter(Boolean).map((i) => `<span class="sib" title="${esc(i.name)}"><span class="ico w-regular" style="display:block">${iqonsSvgs(i).regular ?? ""}</span>${esc(i.name.replace(/Icon$/, ""))}</span>`);
+  return `<div class="sibs"><span class="sub">Already follows it:</span>${tiles.join("")}</div>`;
+}
+
+function consistencyRow(icon, options, group) {
+  const left = options.map((o, n) => optionTile(icon, o, n === 0)).join("");
+  const text = `${icon.name} ${icon.id} ${options.join(" ")}`.toLowerCase();
+  return `<div class="row" data-id="${esc(icon.id)}" data-text="${esc(text)}" data-state="pending">
+    <div class="side">${left}</div>
+    <div class="arrow">&larr;</div>
+    <div class="side">${iqonsTile(icon)}</div>
+    <div class="info"><span class="badge consistency">consistency</span><span class="state"></span><div class="actions"><button class="btn decline" data-id="${esc(icon.id)}" title="Keep ${esc(icon.name)}">Keep ${esc(icon.name)}</button></div>${siblingStrip(group.siblings)}<div class="desc">${esc(icon.description ?? "")}</div></div>
+  </div>`;
+}
+
+function consistencySections() {
+  return consistencyGroups
+    .map((g, n) => {
+      const rows = g.items.map((it) => ({ icon: byIdAll.get(it.id), it })).filter((r) => r.icon && (!category || r.icon.category === category));
+      if (!rows.length) return "";
+      return `<section id="cons${n}"><h2>${esc(g.title)} <span class="count">${rows.length}</span></h2><p class="blurb">${esc(g.blurb)}</p>${rows.map((r) => consistencyRow(r.icon, r.it.options, g)).join("")}</section>`;
+    })
+    .join("");
+}
+
 // kind "decide": Accept sits on each Phosphor candidate, Decline in the info column.
 // kind "same-name"/"mapped": one Accept + Decline for the whole row, covering every Phosphor name shown.
 function row(icon, kind, names, extra = "", perTile = kind === "decide") {
@@ -97,8 +146,8 @@ function row(icon, kind, names, extra = "", perTile = kind === "decide") {
 }
 
 function buildPage() {
-  const scoped = manifest.filter((i) => !category || i.category === category);
-  const { exact, mapped, decide, spelling } = classify(scoped);
+  const scoped = manifest.filter((i) => (!category || i.category === category) && (!onlySuggested || suggestions[i.id]) && (!onlyConsistency || consistencyIds.has(i.id)));
+  const { exact, mapped, decide, spelling } = onlyConsistency ? { exact: [], mapped: [], decide: [], spelling: [] } : classify(scoped);
   const spellingIds = new Set(spelling.map(([i]) => i.id));
 
   const decideRows = decide.map((i) =>
@@ -143,6 +192,7 @@ function buildPage() {
   .nm { font-weight:600; font-size:13px; word-break:break-all; text-align:center } .meta { font-size:11px; color:var(--muted); text-align:center }
   .badge { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2ff; color:#3730a3 }
   .badge.decide { background:#fff1e6; color:#b45309 } .badge.same-name { background:#e8f7ee; color:#166534 } .badge.mapped { background:#e0f2fe; color:#075985 }
+  .badge.consistency { background:#f3e8ff; color:#6b21a8 } .sibs { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:8px } .sib { display:inline-flex; flex-direction:column; align-items:center; font-size:10px; color:var(--muted); gap:2px } .sib .ico, .sib .ico svg { width:22px; height:22px }
   .state { margin-left:8px; font-size:12px; font-weight:600 } .row[data-state=accept] .state { color:var(--ok) } .row[data-state=decline] .state { color:var(--no) }
   .actions { margin-top:8px; display:flex; gap:6px }
   .btn { height:28px; padding:0 12px; border-radius:8px; border:1px solid var(--line); background:#fff; font:inherit; font-size:12px; cursor:pointer; color:var(--ink) }
@@ -150,16 +200,17 @@ function buildPage() {
   .btn.accept.on { background:var(--ok); border-color:var(--ok); color:#fff } .btn.decline.on { background:var(--no); border-color:var(--no); color:#fff }
   .desc { color:var(--muted); font-size:12px; margin-top:6px } .warn { margin-top:4px; font-size:12px; color:var(--no) }
 </style></head><body data-w="regular">
-<header><div><h1>IQons vs Phosphor ${phosphorVersion}: naming${category ? ` · ${esc(category)}` : ""}</h1><div class="sub">${scoped.length} icons · Phosphor on the left, IQons on the right · choices save to coverage/naming-decisions.json</div></div>
+<header><div><h1>IQons vs Phosphor ${phosphorVersion}: naming${category ? ` · ${esc(category)}` : ""}${onlySuggested ? " · visual matches" : ""}${onlyConsistency ? " · consistency" : ""}</h1><div class="sub">${scoped.length} icons · Phosphor on the left, IQons on the right · choices save to coverage/naming-decisions.json</div></div>
 <div class="controls"><span id="summary"></span><span id="saved"></span>
 <label class="sub"><input type="checkbox" id="pending"> Hide decided</label>
 <input type="search" id="q" placeholder="Filter by name…">
 ${WEIGHTS.map((w) => `<button class="chip${w === "regular" ? " on" : ""}" data-w="${w}">${w === "regular" ? "Outline" : w === "fill" ? "Fill" : "Duo-tone"}</button>`).join("")}</div></header>
 <main>
-<nav><a href="#decide">Needs a decision (${decide.length})</a><a href="#same">Same name (${exact.length})</a><a href="#mapped">Mapped (${mapped.length})</a></nav>
-${section("decide", "Needs a decision", "Not Phosphor names and no <code>replaces</code>. <b>Accept</b> a Phosphor candidate to map the IQons icon to it (dark border = best guess), or <b>Decline all</b> to keep it as its own name.", decideRows)}
-${section("same", "Shares a Phosphor name", "IQ's existing imports resolve to the IQons icon automatically. <b>Accept</b> if it is the same concept, <b>Decline</b> if not.", exactRows)}
-${section("mapped", "Already mapped with <code>replaces</code>", "IQons icon stands in for the Phosphor name shown.", mappedRows)}
+<nav>${consistencyGroups.map((g, n) => `<a href="#cons${n}">${esc(g.title.split(":")[0])}</a>`).join("")}<a href="#decide">Needs a decision (${decide.length})</a><a href="#same">Same name (${exact.length})</a><a href="#mapped">Mapped (${mapped.length})</a></nav>
+${consistencySections()}
+${onlyConsistency ? "" : section("decide", "Needs a decision", "Not Phosphor names and no <code>replaces</code>. <b>Accept</b> a Phosphor candidate to map the IQons icon to it (dark border = best guess), or <b>Decline all</b> to keep it as its own name.", decideRows)}
+${onlyConsistency ? "" : section("same", "Shares a Phosphor name", "IQ's existing imports resolve to the IQons icon automatically. <b>Accept</b> if it is the same concept, <b>Decline</b> if not.", exactRows)}
+${onlyConsistency ? "" : section("mapped", "Already mapped with <code>replaces</code>", "IQons icon stands in for the Phosphor name shown.", mappedRows)}
 </main>
 <script>
   let state = {};
@@ -172,16 +223,16 @@ ${section("mapped", "Already mapped with <code>replaces</code>", "IQons icon sta
       r.dataset.state = s ? s.decision : "pending";
       r.querySelector(".state").textContent = s ? (s.decision === "accept" ? "Accepted" : "Declined") : "";
       if (s?.decision === "accept") a++; else if (s) d++;
-      r.querySelectorAll(".btn.accept").forEach((b) => b.classList.toggle("on", s?.decision === "accept" && b.dataset.ph === s.phosphor.join("|")));
+      r.querySelectorAll(".btn.accept").forEach((b) => b.classList.toggle("on", s?.decision === "accept" && (b.dataset.rename ? b.dataset.rename === s.renameTo : b.dataset.ph === s.phosphor.join("|"))));
       r.querySelectorAll(".btn.decline").forEach((b) => b.classList.toggle("on", s?.decision === "decline"));
     }
     document.getElementById("summary").innerHTML = "<b>" + a + "</b> accepted · <b>" + d + "</b> declined · <b>" + (rows.length - a - d) + "</b> pending";
   }
-  async function choose(id, decision, phosphor) {
+  async function choose(id, decision, phosphor, renameTo) {
     const cur = state[id];
-    const same = cur && cur.decision === decision && (decision === "decline" || cur.phosphor.join("|") === phosphor.join("|"));
+    const same = cur && cur.decision === decision && (decision === "decline" || (cur.phosphor.join("|") === phosphor.join("|") && (cur.renameTo ?? "") === (renameTo ?? "")));
     const res = await fetch("/api/decision", { method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify(same ? { id, decision: null } : { id, decision, phosphor }) });
+      body: JSON.stringify(same ? { id, decision: null } : { id, decision, phosphor, renameTo }) });
     if (!res.ok) { savedEl.style.color = "#b91c1c"; savedEl.textContent = "Save failed"; return; }
     const saved = await res.json();
     if (saved.record) state[id] = saved.record; else delete state[id];
@@ -191,7 +242,7 @@ ${section("mapped", "Already mapped with <code>replaces</code>", "IQons icon sta
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".btn");
     if (!b) return;
-    if (b.classList.contains("accept")) choose(b.dataset.id, "accept", b.dataset.ph.split("|"));
+    if (b.classList.contains("accept")) choose(b.dataset.id, "accept", b.dataset.ph ? b.dataset.ph.split("|") : [], b.dataset.rename);
     else choose(b.dataset.id, "decline", []);
   });
   document.querySelectorAll("button.chip").forEach((c) => c.onclick = () => {
@@ -235,14 +286,17 @@ const server = createServer((req, res) => {
       }
       if (msg.decision !== "accept" && msg.decision !== "decline") return json(res, 400, { error: "bad decision" });
       const phosphor = msg.decision === "accept" ? (Array.isArray(msg.phosphor) ? msg.phosphor : []) : [];
-      if (msg.decision === "accept" && (!phosphor.length || !phosphor.every((n) => PHOSPHOR.has(n)))) return json(res, 400, { error: "unknown Phosphor name" });
+      const renameTo = msg.decision === "accept" && typeof msg.renameTo === "string" ? msg.renameTo : undefined;
+      if (renameTo !== undefined && (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(renameTo) || (byId.has(renameTo) && renameTo !== icon.id) || !consistencyIds.has(icon.id))) return json(res, 400, { error: "bad rename" });
+      if (msg.decision === "accept" && ((!phosphor.length && renameTo === undefined) || !phosphor.every((n) => PHOSPHOR.has(n)))) return json(res, 400, { error: "unknown Phosphor name" });
       const kind = classify([icon]);
       const record = {
         decision: msg.decision,
         phosphor,
         iqons: icon.name,
         category: icon.category,
-        kind: kind.exact.length ? "same-name" : kind.mapped.length ? "mapped" : "decide",
+        kind: renameTo !== undefined ? "consistency" : kind.exact.length ? "same-name" : kind.mapped.length ? "mapped" : "decide",
+        ...(renameTo !== undefined ? { renameTo } : {}),
       };
       store.decisions[icon.id] = record;
       saveDecisions(store);
