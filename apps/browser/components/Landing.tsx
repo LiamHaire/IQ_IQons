@@ -13,9 +13,9 @@ import { ANIMATED_BUTTON_COUNT } from "./ButtonsBrowser";
 import { DemoButtonLook } from "./DemoButton";
 
 const FLAT_PREVIEW = 12;
-const PREVIEW_IDS = ["search", "bell", "calendar", "user", "gear", "lock", "chart-bar", "folder", "wallet", "shield", "envelope", "scales"];
+const PREVIEW_IDS = ["magnifying-glass", "bell", "calendar", "user", "gear", "lock", "chart-bar", "folder", "wallet", "shield", "envelope", "scales"];
 
-const SHOWCASE_IDS = ["bell-ringing", "paper-plane-sent", "bouncing-dots", "task"];
+const SHOWCASE_IDS = ["bell", "paper-plane", "bouncing-dots", "task"];
 const REPLAY_GAP = 900;
 
 function ShowcaseIcon({ icon, delay }: { icon: AnimatedIcon; delay: number }) {
@@ -150,13 +150,13 @@ export function Landing({ manifest, animated }: { manifest: ManifestIcon[]; anim
 
             <Tile
               href="/animated"
-              badge="Coming soon"
+              badge={`${animated.length} icons`}
               title="Animated icons"
               description="Loading animations in place of spinners, plus interaction states such as a ringing notification bell."
               stats={[
-                { value: "Loaders", label: "Replace spinners" },
-                { value: "Interactions", label: "Bell, refresh, copy" },
-                { value: "CSS", label: "No runtime cost" },
+                { value: animated.filter((i) => i.loop).length, label: "Loaders" },
+                { value: animated.filter((i) => !i.loop).length, label: "Interactions" },
+                { value: 3, label: "Styles" },
               ]}
             >
               <div className="flex items-center gap-12" style={{ color: "var(--icon-fill)" }}>

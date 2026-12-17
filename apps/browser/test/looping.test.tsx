@@ -78,9 +78,9 @@ describe("a looping animation in the detail dialog", () => {
 });
 
 describe("a looping animation on the compare page", () => {
-  const other: AnimatedIcon = { id: "paper-plane-sent", base: "", category: "Communications", description: "One shot", keywords: [], aliases: [] };
+  const other: AnimatedIcon = { id: "paper-plane", base: "", category: "Communications", description: "One shot", keywords: [], aliases: [] };
   // Needs a real component for each id; skip the loop-specific checks if the package ever stops exporting these.
-  const known = ["TwinklingDotsAnimation", "PaperPlaneSentAnimation"].every((n) => n in animatedIcons);
+  const known = ["TwinklingDotsAnimation", "PaperPlaneAnimation"].every((n) => n in animatedIcons);
   const panel = (id: string) => screen.getByTestId(`compare-panel-${id}`);
   const button = (id: string) => within(panel(id)).getByRole("button") as HTMLButtonElement;
 
@@ -96,10 +96,10 @@ describe("a looping animation on the compare page", () => {
     expect(glyph(panel("twinkling-dots")).getAttribute("data-playing")).toBe("false");
     expect(button("twinkling-dots").getAttribute("aria-label")).toBe("Play Twinkling Dots");
 
-    fireEvent.click(button("paper-plane-sent"));
-    expect(button("paper-plane-sent").disabled).toBe(true);
-    fireEvent.animationEnd(glyph(panel("paper-plane-sent")));
-    expect(button("paper-plane-sent").disabled).toBe(false);
+    fireEvent.click(button("paper-plane"));
+    expect(button("paper-plane").disabled).toBe(true);
+    fireEvent.animationEnd(glyph(panel("paper-plane")));
+    expect(button("paper-plane").disabled).toBe(false);
   });
 
   it.runIf(known)("Play all starts the loop too, and stays off until the loop is stopped", () => {
@@ -107,7 +107,7 @@ describe("a looping animation on the compare page", () => {
     const all = screen.getByRole("button", { name: "Play all" }) as HTMLButtonElement;
     fireEvent.click(all);
     expect(glyph(panel("twinkling-dots")).getAttribute("data-playing")).toBe("true");
-    fireEvent.animationEnd(glyph(panel("paper-plane-sent")));
+    fireEvent.animationEnd(glyph(panel("paper-plane")));
     expect(all.disabled).toBe(true);
     fireEvent.click(button("twinkling-dots"));
     expect(all.disabled).toBe(false);

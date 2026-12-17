@@ -2,11 +2,12 @@
 
 import { useMemo, useState } from "react";
 import { WEIGHT_LABELS, hasWeight } from "../lib/types";
-import type { AnimatedIcon, DisplayWeight, ManifestIcon, RequiredIcon } from "../lib/types";
+import type { AnimatedIcon, DisplayWeight, ManifestIcon, PhosphorArt, RequiredIcon } from "../lib/types";
 import { AnimatedBrowser } from "./AnimatedBrowser";
 import { ANIMATED_BUTTON_COUNT, ButtonsPanel } from "./ButtonsBrowser";
 import { IconDetail } from "./IconDetail";
 import { Coverage } from "./Coverage";
+import { ZeroState } from "./ZeroState";
 import { Chip } from "./Chip";
 import { CategoryGrid } from "./CategoryGrid";
 import type { CategoryInfo } from "./CategoryGrid";
@@ -21,7 +22,7 @@ const WEIGHTS: DisplayWeight[] = ["regular", "duotone", "fill"];
 
 export type BrowserTab = "icons" | "animated" | "buttons" | "coverage";
 
-export function Browser({ icons: manifest, required, animated = [], initialTab = "icons" }: { icons: ManifestIcon[]; required: RequiredIcon[]; animated?: AnimatedIcon[]; initialTab?: BrowserTab }) {
+export function Browser({ icons: manifest, required, phosphor = null, animated = [], initialTab = "icons" }: { icons: ManifestIcon[]; required: RequiredIcon[]; phosphor?: PhosphorArt | null; animated?: AnimatedIcon[]; initialTab?: BrowserTab }) {
   const [tab, setTab] = useState<BrowserTab>(initialTab);
   const [query, setQuery] = useState("");
   const [weight, setWeight] = useState<DisplayWeight>("regular");
@@ -65,7 +66,7 @@ export function Browser({ icons: manifest, required, animated = [], initialTab =
       <hr style={{ border: "none", borderTop: "1px solid var(--border-default)", margin: 0 }} />
 
       {tab === "coverage" ? (
-        <Coverage manifest={manifest} required={required} />
+        <Coverage manifest={manifest} required={required} phosphor={phosphor} />
       ) : tab === "buttons" ? (
         <ButtonsPanel />
       ) : tab === "animated" ? (
@@ -153,9 +154,13 @@ export function Browser({ icons: manifest, required, animated = [], initialTab =
               {showOverview ? (
                 <CategoryGrid categories={categories} weight={weight} onSelect={setCategory} />
               ) : filtered.length === 0 ? (
-                <p className="text-sm py-16 text-center" style={{ color: "var(--text-muted)" }}>
-                  {manifest.length === 0 ? "No icons yet. Add SVGs to icons/ and run npm run generate." : `No icons match “${query}”.`}
-                </p>
+                manifest.length === 0 ? (
+                  <p className="text-sm py-16 text-center" style={{ color: "var(--text-muted)" }}>
+                    No icons yet. Add SVGs to icons/ and run npm run generate.
+                  </p>
+                ) : (
+                  <ZeroState query={query} onHome={() => { setQuery(""); setCategory(null); }} />
+                )
               ) : (
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(132px, 1fr))", gap: 6 }}>
                   {filtered.map((i) => (

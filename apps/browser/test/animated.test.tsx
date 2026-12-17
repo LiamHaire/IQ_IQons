@@ -3,7 +3,7 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { AnimatedBrowser } from "../components/AnimatedBrowser";
 import type { AnimatedIcon } from "../lib/types";
 
-const bell: AnimatedIcon = { id: "bell-ringing", base: "Communications/bell", category: "Alerts", description: "Animated notification bell ringing", keywords: ["ring", "alert"], aliases: ["alert-bell", "notification-bell"] };
+const bell: AnimatedIcon = { id: "bell", base: "Communications/bell", category: "Alerts", description: "Animated notification bell ringing", keywords: ["ring", "alert"], aliases: ["alert-bell", "notification-bell"] };
 
 const onToggleTheme = vi.fn();
 const props = { icons: [bell], weight: "regular" as const, onWeightChange: () => {}, sizeSteps: [24, 32], sizeIndex: 1, onSizeIndexChange: () => {}, dark: false, onToggleTheme };
@@ -21,14 +21,14 @@ afterEach(() => {
 const glyph = (root: HTMLElement) => root.querySelector("svg[data-iqon-animated]")!;
 const openDialog = () => {
   render(<AnimatedBrowser {...props} />);
-  fireEvent.click(screen.getByTestId("animated-card-bell-ringing"));
+  fireEvent.click(screen.getByTestId("animated-card-bell"));
   return screen.getByRole("dialog");
 };
 
 describe("AnimatedBrowser", () => {
   it("lists animated icons directly, without category tiles", () => {
     render(<AnimatedBrowser {...props} />);
-    expect(screen.getByTestId("animated-card-bell-ringing")).toBeTruthy();
+    expect(screen.getByTestId("animated-card-bell")).toBeTruthy();
     expect(screen.queryByText("Alerts")).toBeNull();
   });
 
@@ -36,15 +36,15 @@ describe("AnimatedBrowser", () => {
     render(<AnimatedBrowser {...props} />);
     const input = screen.getByPlaceholderText(/Search by name/);
     fireEvent.change(input, { target: { value: "notification" } });
-    expect(screen.getByTestId("animated-card-bell-ringing")).toBeTruthy();
+    expect(screen.getByTestId("animated-card-bell")).toBeTruthy();
     fireEvent.change(input, { target: { value: "zzzz" } });
-    expect(screen.queryByTestId("animated-card-bell-ringing")).toBeNull();
+    expect(screen.queryByTestId("animated-card-bell")).toBeNull();
     expect(screen.getByText(/No icons match/)).toBeTruthy();
   });
 
   it("plays on hover, lets the animation finish after the pointer leaves, then stops", () => {
     render(<AnimatedBrowser {...props} />);
-    const card = screen.getByTestId("animated-card-bell-ringing");
+    const card = screen.getByTestId("animated-card-bell");
     const anim = glyph(card);
     expect(anim.getAttribute("data-playing")).toBe("false");
     fireEvent.mouseEnter(card);
@@ -58,7 +58,7 @@ describe("AnimatedBrowser", () => {
   it("does not play on hover when the system prefers reduced motion", () => {
     setReducedMotion(true);
     render(<AnimatedBrowser {...props} />);
-    const card = screen.getByTestId("animated-card-bell-ringing");
+    const card = screen.getByTestId("animated-card-bell");
     fireEvent.mouseEnter(card);
     expect(glyph(card).getAttribute("data-playing")).toBe("false");
   });
@@ -68,26 +68,26 @@ describe("animated icon dialog", () => {
   it("is closed until a card is clicked", () => {
     render(<AnimatedBrowser {...props} />);
     expect(screen.queryByRole("dialog")).toBeNull();
-    fireEvent.click(screen.getByTestId("animated-card-bell-ringing"));
-    expect(screen.getByRole("dialog").getAttribute("aria-label")).toBe("Bell Ringing");
+    fireEvent.click(screen.getByTestId("animated-card-bell"));
+    expect(screen.getByRole("dialog").getAttribute("aria-label")).toBe("Bell");
   });
 
   it("shows the name, aliases, tags and a larger preview, with no category/description subtitle under the name", () => {
     const dialog = openDialog();
-    expect(within(dialog).getByRole("heading", { name: "Bell Ringing" })).toBeTruthy();
-    expect(within(dialog).queryByText(/Alerts · bell-ringing/)).toBeNull();
+    expect(within(dialog).getByRole("heading", { name: "Bell" })).toBeTruthy();
+    expect(within(dialog).queryByText(/Alerts · bell/)).toBeNull();
     expect(dialog.textContent).not.toContain("Animated notification bell ringing");
     const section = (label: string) => within(dialog).getByText(label).nextElementSibling as HTMLElement;
     expect(section("Aliases").textContent).toBe("alert-bellnotification-bell");
     expect(section("Tags").textContent).toBe("ringalert");
     expect(glyph(screen.getByTestId("animated-detail-preview")).getAttribute("width")).toBe("128");
-    expect(glyph(screen.getByTestId("animated-card-bell-ringing")).getAttribute("width")).toBe("32");
+    expect(glyph(screen.getByTestId("animated-card-bell")).getAttribute("width")).toBe("32");
   });
 
   it("explains animation use: import, play on an event, and play on hover, with the app in control", () => {
     const dialog = openDialog();
     const text = dialog.textContent!;
-    expect(text).toContain('import { BellRingingAnimation } from "@iq/iqons/animated";');
+    expect(text).toContain('import { BellAnimation } from "@iq/iqons/animated";');
     expect(text).toContain("onAnimationEnd={() => setPlaying(false)}");
     expect(text).not.toContain("onMouseEnter");
     fireEvent.click(within(dialog).getByRole("tab", { name: "On hover" }));
@@ -100,9 +100,9 @@ describe("animated icon dialog", () => {
     const dialog = openDialog();
     const preview = glyph(screen.getByTestId("animated-detail-preview"));
     const regular = preview.innerHTML;
-    expect(dialog.textContent).toContain("<BellRingingAnimation\n");
+    expect(dialog.textContent).toContain("<BellAnimation\n");
     fireEvent.click(within(dialog).getByRole("button", { name: "Fill" }));
-    expect(dialog.textContent).toContain('<BellRingingAnimation weight="fill"');
+    expect(dialog.textContent).toContain('<BellAnimation weight="fill"');
     expect(glyph(screen.getByTestId("animated-detail-preview")).innerHTML).not.toBe(regular);
   });
 
@@ -133,7 +133,7 @@ describe("animated icon dialog", () => {
     expect(screen.queryByRole("dialog")).not.toBeNull();
     fireEvent.keyDown(window, { key: "Escape" });
     expect(screen.queryByRole("dialog")).toBeNull();
-    fireEvent.click(screen.getByTestId("animated-card-bell-ringing"));
+    fireEvent.click(screen.getByTestId("animated-card-bell"));
     fireEvent.click(screen.getByRole("dialog").parentElement!);
     expect(screen.queryByRole("dialog")).toBeNull();
   });
