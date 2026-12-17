@@ -1,0 +1,21 @@
+{
+  "description": "A heavy capital B, for bold text formatting",
+  "keywords": [
+    "bold",
+    "text",
+    "format",
+    "formatting",
+    "strong",
+    "heavy",
+    "editor",
+    "typography",
+    "b"
+  ],
+  "aliases": [
+    "text-bold",
+    "format-bold",
+    "strong",
+    "bold"
+  ],
+  "uniformWeights": true
+}

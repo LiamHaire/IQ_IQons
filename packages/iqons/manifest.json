@@ -1,5 +1,5 @@
 {
-  "count": 251,
+  "count": 255,
   "weights": [
     "thin",
     "light",
@@ -882,6 +882,38 @@
         "work",
         "business",
         "suitcase"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "BuildingsIcon",
+      "id": "buildings",
+      "category": "Search & discovery",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "A tall building with rows of windows beside a smaller one, for an organisation, company, office or city",
+      "keywords": [
+        "buildings",
+        "building",
+        "office",
+        "company",
+        "organisation",
+        "organization",
+        "business",
+        "city",
+        "headquarters",
+        "tower",
+        "workplace"
+      ],
+      "aliases": [
+        "building",
+        "company",
+        "office-building",
+        "organisation",
+        "city"
       ],
       "replaces": []
     },
@@ -4298,7 +4330,9 @@
         "rename",
         "edit"
       ],
-      "replaces": []
+      "replaces": [
+        "PencilSimpleIcon"
+      ]
     },
     {
       "name": "PersonSimpleCircleIcon",
@@ -4512,6 +4546,37 @@
         "policy-gavel",
         "rules-gavel",
         "compliance-gavel"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "PresentationChartIcon",
+      "id": "presentation-chart",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "A presentation board on an easel showing a rising trend arrow, for a presentation, slide deck or performance report",
+      "keywords": [
+        "presentation",
+        "chart",
+        "slides",
+        "deck",
+        "board",
+        "easel",
+        "growth",
+        "trend",
+        "report",
+        "meeting",
+        "pitch"
+      ],
+      "aliases": [
+        "presentation-board",
+        "slide-deck",
+        "chart-presentation",
+        "whiteboard-chart"
       ],
       "replaces": []
     },
@@ -5875,6 +5940,62 @@
         "staff-group",
         "workgroup",
         "department-team"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TextBIcon",
+      "id": "text-b",
+      "category": "Documents & content",
+      "weights": [
+        "regular"
+      ],
+      "uniformWeights": true,
+      "description": "A heavy capital B, for bold text formatting",
+      "keywords": [
+        "bold",
+        "text",
+        "format",
+        "formatting",
+        "strong",
+        "heavy",
+        "editor",
+        "typography",
+        "b"
+      ],
+      "aliases": [
+        "text-bold",
+        "format-bold",
+        "strong",
+        "bold"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "TextItalicIcon",
+      "id": "text-italic",
+      "category": "Documents & content",
+      "weights": [
+        "regular"
+      ],
+      "uniformWeights": true,
+      "description": "A slanted serif capital I, for italic text formatting",
+      "keywords": [
+        "italic",
+        "text",
+        "format",
+        "formatting",
+        "slanted",
+        "oblique",
+        "emphasis",
+        "editor",
+        "typography"
+      ],
+      "aliases": [
+        "format-italic",
+        "emphasis",
+        "oblique",
+        "italic"
       ],
       "replaces": []
     },

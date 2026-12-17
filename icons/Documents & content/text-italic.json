@@ -1,0 +1,21 @@
+{
+  "description": "A slanted serif capital I, for italic text formatting",
+  "keywords": [
+    "italic",
+    "text",
+    "format",
+    "formatting",
+    "slanted",
+    "oblique",
+    "emphasis",
+    "editor",
+    "typography"
+  ],
+  "aliases": [
+    "format-italic",
+    "emphasis",
+    "oblique",
+    "italic"
+  ],
+  "uniformWeights": true
+}

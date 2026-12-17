@@ -406,15 +406,6 @@
       "category": "Data Actions",
       "kind": "same-name"
     },
-    "pencil": {
-      "decision": "accept",
-      "phosphor": [
-        "PencilIcon"
-      ],
-      "iqons": "PencilIcon",
-      "category": "Data Actions",
-      "kind": "same-name"
-    },
     "arrow-counter-clockwise": {
       "decision": "accept",
       "phosphor": [
@@ -2014,6 +2005,42 @@
       ],
       "iqons": "FlowArrowIcon",
       "category": "Workflow & productivity",
+      "kind": "same-name"
+    },
+    "pencil": {
+      "decision": "accept",
+      "phosphor": [
+        "PencilSimpleIcon"
+      ],
+      "iqons": "PencilIcon",
+      "category": "Data Actions",
+      "kind": "mapped"
+    },
+    "presentation-chart": {
+      "decision": "accept",
+      "phosphor": [
+        "PresentationChartIcon"
+      ],
+      "iqons": "PresentationChartIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "text-b": {
+      "decision": "accept",
+      "phosphor": [
+        "TextBIcon"
+      ],
+      "iqons": "TextBIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "text-italic": {
+      "decision": "accept",
+      "phosphor": [
+        "TextItalicIcon"
+      ],
+      "iqons": "TextItalicIcon",
+      "category": "Documents & content",
       "kind": "same-name"
     }
   }
