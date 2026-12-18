@@ -43,9 +43,9 @@ const at = (stops: Stop[], t: number): number[] => {
   return stops[stops.length - 1].v;
 };
 
-const HALF = 4.125;
+const HALF = 4.25;
 const RADIUS = 2; // tighter than the real corner, so the check is conservative
-const slots: Record<string, number[]> = { tl: [7.125, 7.125], tr: [16.875, 7.125], bl: [7.125, 16.875], br: [16.875, 16.875] };
+const slots: Record<string, number[]> = { tl: [6.75, 6.75], tr: [17.25, 6.75], bl: [6.75, 17.25], br: [17.25, 17.25] };
 const axis: Record<string, number> = { tl: -45, br: -45, bl: 45, tr: 45 };
 const shape = ([cx, cy]: number[]) => {
   const pts: number[][] = [];

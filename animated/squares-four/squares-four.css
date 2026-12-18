@@ -5,7 +5,7 @@
    (spin -90, pop 1, stretch 1, bodies faded to the rest pattern), so the second pass starts seamlessly with its own wind-up.
    The pass is cut at 660ms, right after the last motion settles (the spin is within 0.4 degrees of rest at 600 and reaches it at 660), so the
    pause between the two spins is only about 60ms.
-   - Why a rotation. Sliding each tile along the grid into its neighbour's place cannot avoid overlap: the 1.5 gap is smaller than the tile,
+   - Why a rotation. Sliding each tile along the grid into its neighbour's place cannot avoid overlap: the 2 gap is smaller than the tile,
      so two tiles that cross at a corner collide, stretched or not. A rotation about the icon centre moves the four tiles together as one
      rigid body. Four tiles on a 2x2 grid map onto themselves after 90 degrees, so the tile that lands in each place is the next one round,
      and the end frame is the rest frame.
@@ -14,7 +14,7 @@
      spinning frame: top-left and bottom-right along -45deg, bottom-left and top-right along +45deg.
    - Timeline (ms):  0 > 80     wind up: turns 9 degrees the wrong way (clockwise) and shrinks to 0.9
                      80 > 300   swings counter-clockwise, to 101 degrees (11 past the stop), stretching to 1.16 along its travel (peak 190)
-                     190 > 300  pop: size 0.97 > 1.12 as it arrives, tiles squash 0.93 along, 1.09 across
+                     190 > 300  pop: size 0.97 > 1.06 as it arrives (1.12 on the old 18px tiles; the 19px tiles keep the same peak size and stay inside the frame), tiles squash 0.93 along, 1.09 across
                      300 > 660  spring: back to 86.5, over to 91.5, 89.6, rest at 90; size dips to 0.985 and rests by 600
    - Checked numerically (every 2ms, against the same keyframes and easing): no two tiles overlap or touch, and every tile stays inside the
      24x24 frame. The corner radius used in the check (2) is tighter than the real one, so the check is conservative.
@@ -77,7 +77,7 @@ svg[data-iqon-animated="squares-four"][data-playing="true"] [data-part="sq-tr"] 
   0% { scale: 1; animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1); }
   12.121% { scale: 0.9; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
   28.788% { scale: 0.97; animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1); }
-  45.454% { scale: 1.12; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
+  45.454% { scale: 1.06; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
   68.182% { scale: 0.985; animation-timing-function: cubic-bezier(0.37, 0, 0.63, 1); }
   90.909% { scale: 1; }
   100% { scale: 1; }

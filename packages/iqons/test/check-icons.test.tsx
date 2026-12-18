@@ -18,7 +18,7 @@ const kinds = {
 // each animation is built from the static icon of the same name, and the shape is this far from the centre to its side (the circle's radius)
 const statics = {
   "check-circle": { dir: "Status & feedback", reach: 10 },
-  "check-square": { dir: "Workflow & productivity", reach: 9 },
+  "check-square": { dir: "Workflow & productivity", reach: 9.5 },
 } as const;
 const staticD = (id: keyof typeof statics, weight: string) =>
   [...readFileSync(resolve(__dirname, `../../../icons/${statics[id].dir}/${id}-${weight}.svg`), "utf8").matchAll(/ d="([^"]*)"/g)].map((m) => m[1]);

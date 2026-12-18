@@ -4,8 +4,8 @@
                      253 > 368  it dips back to 0.97
                      368 > 460  it settles on 1
                      190 > 470  the tick draws in, left to right, sine in and out (the tick is not scaled: only the square pops)
-   - [data-part="shape"] holds everything but the tick: the square, and in duotone its 20% tint. It scales about (12, 12): 1.14 of 9 units is
-     10.3, so the square stays inside the 24 frame.
+   - [data-part="shape"] holds everything but the tick: the square, and in duotone its 20% tint. It scales about (12, 12): 1.14 of 9.5 units is
+     10.8, so the square stays inside the 24 frame.
    - The tick is the static check-square icon's tick, unchanged, drawn with a clip-path wipe along its length (a left arm, a point, a long arm:
      x only increases), as in the Task icon.
    - Fill weight: the tick is a hole in the square, which cannot be drawn. A cover of the same colour and shape (data-part="tick-cover") sits
