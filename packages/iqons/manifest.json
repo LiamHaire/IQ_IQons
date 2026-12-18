@@ -1,5 +1,5 @@
 {
-  "count": 268,
+  "count": 269,
   "weights": [
     "thin",
     "light",
@@ -32,32 +32,6 @@
         "borderline-substances",
         "acbs-item",
         "acbs-product"
-      ],
-      "replaces": []
-    },
-    {
-      "name": "AddressBookIcon",
-      "id": "address-book",
-      "category": "User & ID",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Address book with an index tab, for a directory of saved contacts and their details",
-      "keywords": [
-        "address",
-        "book",
-        "contacts",
-        "directory",
-        "phonebook",
-        "contact list",
-        "people"
-      ],
-      "aliases": [
-        "contact-book",
-        "phonebook",
-        "contacts-directory"
       ],
       "replaces": []
     },
@@ -856,6 +830,37 @@
         "board-room"
       ],
       "replaces": []
+    },
+    {
+      "name": "BookIcon",
+      "id": "book",
+      "category": "User & ID",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Closed book with a rounded cover and a strip of pages along the bottom, for a directory, guide, contacts or reading",
+      "keywords": [
+        "book",
+        "cover",
+        "pages",
+        "guide",
+        "manual",
+        "directory",
+        "contacts",
+        "address book",
+        "reading"
+      ],
+      "aliases": [
+        "address-book",
+        "contact-book",
+        "phonebook",
+        "directory"
+      ],
+      "replaces": [
+        "AddressBookIcon"
+      ]
     },
     {
       "name": "BookmarkIcon",
@@ -4306,6 +4311,33 @@
       "replaces": []
     },
     {
+      "name": "MusicNoteIcon",
+      "id": "music-note",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two music notes joined by a beam, for music, a song or audio",
+      "keywords": [
+        "music",
+        "note",
+        "notes",
+        "song",
+        "melody",
+        "tune",
+        "audio",
+        "sound"
+      ],
+      "aliases": [
+        "music-notes",
+        "music",
+        "song"
+      ],
+      "replaces": []
+    },
+    {
       "name": "NewspaperIcon",
       "id": "newspaper",
       "category": "Communications",
@@ -5670,8 +5702,8 @@
       "replaces": []
     },
     {
-      "name": "SlidersIcon",
-      "id": "sliders",
+      "name": "SlidersVerticalIcon",
+      "id": "sliders-vertical",
       "category": "Settings & admin",
       "weights": [
         "regular",
@@ -5690,12 +5722,15 @@
         "tune"
       ],
       "aliases": [
+        "sliders",
         "adjust-settings",
         "preferences-sliders",
         "tune",
         "customise"
       ],
-      "replaces": []
+      "replaces": [
+        "SlidersIcon"
+      ]
     },
     {
       "name": "SlsIcon",

@@ -11,9 +11,13 @@
     "tune"
   ],
   "aliases": [
+    "sliders",
     "adjust-settings",
     "preferences-sliders",
     "tune",
     "customise"
+  ],
+  "replaces": [
+    "SlidersIcon"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "base": "Settings & admin/sliders",
+  "base": "Settings & admin/sliders-vertical",
   "category": "Settings & admin",
   "description": "Animated customise sliders: the left knob slides up, the middle down, then the right up, then they return in reverse order",
   "keywords": [

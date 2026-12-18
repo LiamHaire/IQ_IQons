@@ -1,32 +1,32 @@
 import { describe, expect, it } from "vitest";
 import { render } from "@testing-library/react";
-import { SlidersAnimation } from "../src/animated.js";
+import { SlidersVerticalAnimation } from "../src/animated.js";
 
-type Props = Parameters<typeof SlidersAnimation>[0];
-const svg = (props: Props = {}) => render(<SlidersAnimation {...props} />).container.querySelector("svg")!;
+type Props = Parameters<typeof SlidersVerticalAnimation>[0];
+const svg = (props: Props = {}) => render(<SlidersVerticalAnimation {...props} />).container.querySelector("svg")!;
 const css = () => svg().querySelector("style")!.textContent!;
 const lines = (props: Props = {}) => [...svg(props).querySelectorAll("line")];
 const knobs = (props: Props = {}) => [...svg(props).querySelectorAll('[data-part^="knob-"]')];
 const keyframes = (name: string) => css().match(new RegExp(`@keyframes ${name}\\{(.*?)\\}\\}`))?.[1] ?? "";
 
 const REST = [13, 7, 16];
-const knobMoves = (i: number) => [...keyframes(`iqon-sliders-${i}-knob`).matchAll(/([\d.]+)%\{translate: 0 (-?[\d.]+)px;/g)].map((m) => ({ at: Number(m[1]), dy: Number(m[2]) }));
-const lineDashes = (i: number) => [...keyframes(`iqon-sliders-${i}-line`).matchAll(/([\d.]+)%\{stroke-dasharray: ([\d.]+) 4\.5 ([\d.]+) 100;/g)].map((m) => ({ at: Number(m[1]), a: Number(m[2]), b: Number(m[3]) }));
+const knobMoves = (i: number) => [...keyframes(`iqon-sliders-vertical-${i}-knob`).matchAll(/([\d.]+)%\{translate: 0 (-?[\d.]+)px;/g)].map((m) => ({ at: Number(m[1]), dy: Number(m[2]) }));
+const lineDashes = (i: number) => [...keyframes(`iqon-sliders-vertical-${i}-line`).matchAll(/([\d.]+)%\{stroke-dasharray: ([\d.]+) 4\.5 ([\d.]+) 100;/g)].map((m) => ({ at: Number(m[1]), a: Number(m[2]), b: Number(m[3]) }));
 
 describe("customise sliding animation", () => {
-  it("is the three sliders of the Customise icon: lines at x 6, 12, 18 spanning y 3 to 21, ring knobs resting at y 13, 7, 16", () => {
+  it("is the three sliders of the Customise icon: lines at x 5.5, 12, 18.5 spanning y 2.5 to 21.5, ring knobs resting at y 13, 7, 16", () => {
     const l = lines();
-    expect(l.map((e) => Number(e.getAttribute("x1")))).toEqual([6, 12, 18]);
-    expect(l.every((e) => e.getAttribute("y1") === "3.75" && e.getAttribute("y2") === "20.25" && e.getAttribute("stroke-width") === "1.5" && e.getAttribute("stroke-linecap") === "round" && e.getAttribute("stroke") === "currentColor")).toBe(true);
+    expect(l.map((e) => Number(e.getAttribute("x1")))).toEqual([5.5, 12, 18.5]);
+    expect(l.every((e) => e.getAttribute("y1") === "3.25" && e.getAttribute("y2") === "20.75" && e.getAttribute("stroke-width") === "1.5" && e.getAttribute("stroke-linecap") === "round" && e.getAttribute("stroke") === "currentColor")).toBe(true);
     const rings = knobs().map((k) => k.querySelector("circle")!);
     expect(rings.map((c) => [c.getAttribute("cx"), c.getAttribute("cy"), c.getAttribute("r"), c.getAttribute("stroke-width"), c.getAttribute("fill")])).toEqual([
-      ["6", "13", "2.25", "1.5", "none"], ["12", "7", "2.25", "1.5", "none"], ["18", "16", "2.25", "1.5", "none"],
+      ["5.5", "13", "2.25", "1.5", "none"], ["12", "7", "2.25", "1.5", "none"], ["18.5", "16", "2.25", "1.5", "none"],
     ]);
     expect(svg().getAttribute("viewBox")).toBe("0 0 24 24");
   });
 
-  it("draws each line as dashes with a 4.5 gap centred on the knob, so the ring's hole stays empty: a = y - 6, b = 18 - y", () => {
-    expect(lines().map((e) => e.getAttribute("stroke-dasharray"))).toEqual(["7 4.5 5 100", "1 4.5 11 100", "10 4.5 2 100"]);
+  it("draws each line as dashes with a 4.5 gap centred on the knob, so the ring's hole stays empty: a = y - 5.5, b = 18.5 - y", () => {
+    expect(lines().map((e) => e.getAttribute("stroke-dasharray"))).toEqual(["7.5 4.5 5.5 100", "1.5 4.5 11.5 100", "10.5 4.5 2.5 100"]);
   });
 
   it("has fill and duotone weights: a solid knob, or a ring over a 20% disc, on the same lines", () => {
@@ -37,7 +37,7 @@ describe("customise sliding animation", () => {
     expect(lines({ weight: "fill" }).map((e) => e.getAttribute("stroke-dasharray"))).toEqual(lines().map((e) => e.getAttribute("stroke-dasharray")));
   });
 
-  it("keeps every knob between y 6 and 18 (the ring then spans y 3 to 21, the 18x18 content square), with the line gap following it exactly", () => {
+  it("keeps every knob between y 6 and 18 (the ring then spans y 3 to 21, inside the 19x19 content square), with the line gap following it exactly", () => {
     for (let i = 0; i < 3; i++) {
       const m = knobMoves(i), d = lineDashes(i);
       expect(m.length).toBeGreaterThanOrEqual(4);
@@ -46,8 +46,8 @@ describe("customise sliding animation", () => {
         const y = REST[i] + p.dy;
         expect(y).toBeGreaterThanOrEqual(6 - 0.001);
         expect(y).toBeLessThanOrEqual(18 + 0.001);
-        expect(d[k].a).toBeCloseTo(y - 6, 2);
-        expect(d[k].b).toBeCloseTo(18 - y, 2);
+        expect(d[k].a).toBeCloseTo(y - 5.5, 2);
+        expect(d[k].b).toBeCloseTo(18.5 - y, 2);
       });
     }
   });

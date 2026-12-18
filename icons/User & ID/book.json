@@ -1,0 +1,23 @@
+{
+  "description": "Closed book with a rounded cover and a strip of pages along the bottom, for a directory, guide, contacts or reading",
+  "keywords": [
+    "book",
+    "cover",
+    "pages",
+    "guide",
+    "manual",
+    "directory",
+    "contacts",
+    "address book",
+    "reading"
+  ],
+  "aliases": [
+    "address-book",
+    "contact-book",
+    "phonebook",
+    "directory"
+  ],
+  "replaces": [
+    "AddressBookIcon"
+  ]
+}

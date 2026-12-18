@@ -1836,14 +1836,14 @@
       "category": "Settings & admin",
       "kind": "same-name"
     },
-    "sliders": {
+    "sliders-vertical": {
       "decision": "accept",
       "phosphor": [
         "SlidersIcon"
       ],
-      "iqons": "SlidersIcon",
+      "iqons": "SlidersVerticalIcon",
       "category": "Settings & admin",
-      "kind": "same-name"
+      "kind": "mapped"
     },
     "sun": {
       "decision": "accept",
