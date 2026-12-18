@@ -8,8 +8,18 @@ export function loadManifest(): ManifestIcon[] {
   return JSON.parse(readFileSync(join(repoRoot, "packages/iqons/manifest.json"), "utf8")).icons;
 }
 
+// Names marked "None of these" on the IX pick page (scripts/naming-visual.mjs --pick): no IQons icon stands in for them, so they count as Missing.
+function loadNoMatch(): Set<string> {
+  const file = join(repoRoot, "coverage/ix-picks.json");
+  if (!existsSync(file)) return new Set();
+  const picks: Record<string, { decision: string }> = JSON.parse(readFileSync(file, "utf8")).picks;
+  return new Set(Object.entries(picks).filter(([, p]) => p.decision === "none").map(([name]) => name));
+}
+
 export function loadRequired(): RequiredIcon[] {
-  return JSON.parse(readFileSync(join(repoRoot, "coverage/ix-required.json"), "utf8")).icons;
+  const noMatch = loadNoMatch();
+  const icons: RequiredIcon[] = JSON.parse(readFileSync(join(repoRoot, "coverage/ix-required.json"), "utf8")).icons;
+  return icons.map((r) => (noMatch.has(r.name) ? { ...r, noMatch: true } : r));
 }
 
 // Animated icons live in animated/<id>/, outside the flat icon pipeline. This reads only the <id>.json metadata;

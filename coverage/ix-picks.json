@@ -1,0 +1,281 @@
+{
+  "phosphorVersion": "2.1.10",
+  "picks": {
+    "DotsThreeIcon": {
+      "decision": "use",
+      "id": "dots-three-horizontal",
+      "iqons": "DotsThreeHorizontalIcon",
+      "category": "Navigation",
+      "via": "alias",
+      "phosphor": "DotsThreeIcon",
+      "uses": 30
+    },
+    "ImageIcon": {
+      "decision": "use",
+      "id": "file-image",
+      "iqons": "FileImageIcon",
+      "category": "Documents & content",
+      "via": "keyword",
+      "phosphor": "ImageIcon",
+      "uses": 22
+    },
+    "UploadSimpleIcon": {
+      "decision": "use",
+      "id": "upload",
+      "iqons": "UploadIcon",
+      "category": "Documents & content",
+      "via": "id",
+      "phosphor": "UploadSimpleIcon",
+      "uses": 17
+    },
+    "VideoIcon": {
+      "decision": "use",
+      "id": "file-video",
+      "iqons": "FileVideoIcon",
+      "category": "Documents & content",
+      "via": "keyword",
+      "phosphor": "VideoIcon",
+      "uses": 14
+    },
+    "ArrowsClockwiseIcon": {
+      "decision": "none",
+      "phosphor": "ArrowsClockwiseIcon",
+      "uses": 13
+    },
+    "CalendarBlankIcon": {
+      "decision": "use",
+      "id": "calendar",
+      "iqons": "CalendarIcon",
+      "category": "Calendar & scheduling",
+      "via": "id",
+      "phosphor": "CalendarBlankIcon",
+      "uses": 11
+    },
+    "UsersIcon": {
+      "decision": "use",
+      "id": "users-three",
+      "iqons": "UsersThreeIcon",
+      "category": "User & ID",
+      "via": "keyword",
+      "phosphor": "UsersIcon",
+      "uses": 11
+    },
+    "LockSimpleIcon": {
+      "decision": "use",
+      "id": "lock",
+      "iqons": "LockIcon",
+      "category": "Security & access",
+      "via": "id",
+      "phosphor": "LockSimpleIcon",
+      "uses": 10
+    },
+    "ChatCircleIcon": {
+      "decision": "use",
+      "id": "chat",
+      "iqons": "ChatIcon",
+      "category": "Communications",
+      "via": "alias",
+      "phosphor": "ChatCircleIcon",
+      "uses": 9
+    },
+    "EnvelopeSimpleIcon": {
+      "decision": "use",
+      "id": "envelope",
+      "iqons": "EnvelopeIcon",
+      "category": "Communications",
+      "via": "id",
+      "phosphor": "EnvelopeSimpleIcon",
+      "uses": 8
+    },
+    "CircleIcon": {
+      "decision": "none",
+      "phosphor": "CircleIcon",
+      "uses": 7
+    },
+    "ClipboardTextIcon": {
+      "decision": "use",
+      "id": "paste",
+      "iqons": "PasteIcon",
+      "category": "Data Actions",
+      "via": "alias",
+      "phosphor": "ClipboardTextIcon",
+      "uses": 7
+    },
+    "FilesIcon": {
+      "decision": "use",
+      "id": "copy",
+      "iqons": "CopyIcon",
+      "category": "Data Actions",
+      "via": "alias",
+      "phosphor": "FilesIcon",
+      "uses": 6
+    },
+    "RowsIcon": {
+      "decision": "none",
+      "phosphor": "RowsIcon",
+      "uses": 4
+    },
+    "SidebarIcon": {
+      "decision": "use",
+      "id": "sidebar-left",
+      "iqons": "SidebarLeftIcon",
+      "category": "Navigation",
+      "via": "alias",
+      "phosphor": "SidebarIcon",
+      "uses": 4
+    },
+    "StackIcon": {
+      "decision": "none",
+      "phosphor": "StackIcon",
+      "uses": 4
+    },
+    "ChatsTeardropIcon": {
+      "decision": "use",
+      "id": "meeting",
+      "iqons": "MeetingIcon",
+      "category": "Calendar & scheduling",
+      "via": "alias",
+      "phosphor": "ChatsTeardropIcon",
+      "uses": 3
+    },
+    "CodeIcon": {
+      "decision": "use",
+      "id": "code-block",
+      "iqons": "CodeBlockIcon",
+      "category": "Systems & utility",
+      "via": "keyword",
+      "phosphor": "CodeIcon",
+      "uses": 3
+    },
+    "FunnelIcon": {
+      "decision": "use",
+      "id": "funnel-simple",
+      "iqons": "FunnelSimpleIcon",
+      "category": "Search & discovery",
+      "via": "alias",
+      "phosphor": "FunnelIcon",
+      "uses": 3
+    },
+    "RobotIcon": {
+      "decision": "use",
+      "id": "agent",
+      "iqons": "AgentIcon",
+      "category": "AI",
+      "via": "keyword",
+      "phosphor": "RobotIcon",
+      "uses": 3
+    },
+    "SpinnerIcon": {
+      "decision": "none",
+      "phosphor": "SpinnerIcon",
+      "uses": 3
+    },
+    "TrayIcon": {
+      "decision": "none",
+      "phosphor": "TrayIcon",
+      "uses": 3
+    },
+    "ChatCircleTextIcon": {
+      "decision": "use",
+      "id": "chat-text",
+      "iqons": "ChatTextIcon",
+      "category": "Communications",
+      "via": "alias",
+      "phosphor": "ChatCircleTextIcon",
+      "uses": 2
+    },
+    "CrosshairIcon": {
+      "decision": "use",
+      "id": "target",
+      "iqons": "TargetIcon",
+      "category": "Search & discovery",
+      "via": "alias",
+      "phosphor": "CrosshairIcon",
+      "uses": 2
+    },
+    "CrosshairSimpleIcon": {
+      "decision": "use",
+      "id": "target",
+      "iqons": "TargetIcon",
+      "category": "Search & discovery",
+      "via": "alias",
+      "phosphor": "CrosshairSimpleIcon",
+      "uses": 2
+    },
+    "SignInIcon": {
+      "decision": "use",
+      "id": "password",
+      "iqons": "PasswordIcon",
+      "category": "Security & access",
+      "via": "keyword",
+      "phosphor": "SignInIcon",
+      "uses": 2
+    },
+    "BookIcon": {
+      "decision": "none",
+      "phosphor": "BookIcon",
+      "uses": 1
+    },
+    "BookmarkSimpleIcon": {
+      "decision": "use",
+      "id": "bookmark",
+      "iqons": "BookmarkIcon",
+      "category": "Search & discovery",
+      "via": "id",
+      "phosphor": "BookmarkSimpleIcon",
+      "uses": 1
+    },
+    "CaretCircleUpIcon": {
+      "decision": "none",
+      "phosphor": "CaretCircleUpIcon",
+      "uses": 1
+    },
+    "FileMagnifyingGlassIcon": {
+      "decision": "use",
+      "id": "audit",
+      "iqons": "AuditIcon",
+      "category": "Security & access",
+      "via": "alias",
+      "phosphor": "FileMagnifyingGlassIcon",
+      "uses": 1
+    },
+    "LinkSimpleIcon": {
+      "decision": "use",
+      "id": "link",
+      "iqons": "LinkIcon",
+      "category": "Sharing",
+      "via": "id",
+      "phosphor": "LinkSimpleIcon",
+      "uses": 1
+    },
+    "PhoneIcon": {
+      "decision": "use",
+      "id": "device-mobile",
+      "iqons": "DeviceMobileIcon",
+      "category": "Communications",
+      "via": "alias",
+      "phosphor": "PhoneIcon",
+      "uses": 1
+    },
+    "PowerIcon": {
+      "decision": "none",
+      "phosphor": "PowerIcon",
+      "uses": 1
+    },
+    "SquareIcon": {
+      "decision": "none",
+      "phosphor": "SquareIcon",
+      "uses": 1
+    },
+    "StackSimpleIcon": {
+      "decision": "none",
+      "phosphor": "StackSimpleIcon",
+      "uses": 1
+    },
+    "ArrowClockwiseIcon": {
+      "decision": "none",
+      "phosphor": "ArrowClockwiseIcon",
+      "uses": 19
+    }
+  }
+}

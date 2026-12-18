@@ -40,7 +40,9 @@ export function Coverage({ manifest, required, phosphor = null }: { manifest: Ma
       required
         .filter((r) => !productOnly || r.scope === "product")
         .map((r) => {
-          const { exact, suggested } = matchRequired(r, manifest);
+          const match = matchRequired(r, manifest);
+          const exact = match.exact;
+          const suggested = r.noMatch ? [] : match.suggested;
           const status: "built" | "suggested" | "missing" = exact ? "built" : suggested.length ? "suggested" : "missing";
           const shownIcons = exact ? [exact.icon] : suggested.map((m) => m.icon);
           const builtAs = exact && exact.icon.name !== r.name ? exact.icon.name : null;

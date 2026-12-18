@@ -14,7 +14,7 @@ export type ManifestIcon = {
 export const hasWeight = (icon: Pick<ManifestIcon, "weights" | "uniformWeights">, weight: string) =>
   icon.uniformWeights === true || icon.weights.includes(weight);
 
-export type RequiredIcon = { name: string; phosphor: string; uses: number; scope: string };
+export type RequiredIcon = { name: string; phosphor: string; uses: number; scope: string; noMatch?: boolean };
 
 /** Phosphor artwork rendered as SVG markup, keyed by Phosphor component name then weight. */
 export type PhosphorArt = { version: string; icons: Record<string, Record<string, string>> };

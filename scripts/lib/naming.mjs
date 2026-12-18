@@ -24,6 +24,24 @@ for (const i of manifest) {
   for (const r of i.replaces ?? []) coveredBy.set(r, i);
 }
 
+// IX Phosphor imports with no exact IQons icon, and the IQons icons built under another name that might be the same
+// thing. Same matching as apps/browser/lib/coverage-match.ts (id, then alias, then keyword) but returns every match.
+const PLAIN_MODIFIERS = new Set(["simple", "blank", "fill", "bold", "light", "thin", "duotone"]);
+const slug = (s) => s.trim().toLowerCase().replace(/\s+/g, "-");
+export function otherNameMatches(req) {
+  if (coveredBy.has(req.name)) return [];
+  const full = toKebab(req.name);
+  const plain = full.split("-").filter((t) => !PLAIN_MODIFIERS.has(t)).join("-") || full;
+  const wanted = new Set([full, plain]);
+  const found = [];
+  for (const i of manifest) {
+    if (wanted.has(i.id)) found.push({ icon: i, via: "id", rank: 0 });
+    else if ((i.aliases ?? []).some((a) => wanted.has(slug(a)))) found.push({ icon: i, via: "alias", rank: 1 });
+    else if ((i.keywords ?? []).some((k) => wanted.has(slug(k)))) found.push({ icon: i, via: "keyword", rank: 2 });
+  }
+  return found.sort((a, b) => a.rank - b.rank || a.icon.id.length - b.icon.id.length);
+}
+
 // Phosphor words that IQons designers tend to spell differently.
 export const SYNONYMS = { chevron: "caret", home: "house", ellipsis: "dots-three", minimise: "minus", minimize: "minus" };
 export const AMERICAN = [[/ise$/, "ize"], [/isation$/, "ization"], [/^colour/, "color"], [/^grey/, "gray"], [/^centre/, "center"], [/^favourite/, "favorite"]];

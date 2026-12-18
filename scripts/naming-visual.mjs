@@ -5,6 +5,7 @@
 //   npm run naming:visual -- --category "Navigation"   one category
 //   npm run naming:visual -- --consistency             only the naming-consistency proposals (coverage/naming-consistency.json)
 //   npm run naming:visual -- --suggested               only icons listed in coverage/naming-suggestions.json (visual matches to IX names)
+//   npm run naming:visual -- --pick                    the IX coverage "Other name" list: pick which IQons icon stands in for each Phosphor name (saves to coverage/ix-picks.json; nothing is applied)
 //   add --open to launch it in Chrome, --port 4177 to change the port, Ctrl+C to stop
 //   add --phosphor <dir>  a node_modules folder containing @phosphor-icons/react (default: auto-detect)
 //
@@ -17,9 +18,10 @@ import { createServer } from "node:http";
 import { spawn } from "node:child_process";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
-import { ROOT, manifest, PHOSPHOR, requiredByName, candidates, classify, CONCEPT_NOTES, suggestions, toPascal } from "./lib/naming.mjs";
+import { ROOT, manifest, PHOSPHOR, required, requiredByName, candidates, classify, CONCEPT_NOTES, suggestions, toPascal, otherNameMatches } from "./lib/naming.mjs";
 
 const args = process.argv.slice(2);
+const pickMode = args.includes("--pick");
 const option = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 const category = option("--category") ?? null;
 const onlySuggested = args.includes("--suggested");
@@ -257,6 +259,134 @@ ${onlyConsistency ? "" : section("mapped", "Already mapped with <code>replaces</
 </script></body></html>`;
 }
 
+// IX pick review: one row per Phosphor name IX imports that has no exact IQons icon but has look-alike candidates.
+// Choices save to coverage/ix-picks.json and are not applied to any icon.
+const PICKS_FILE = join(ROOT, "coverage/ix-picks.json");
+const loadPicks = () => (existsSync(PICKS_FILE) ? JSON.parse(readFileSync(PICKS_FILE, "utf8")) : { phosphorVersion, picks: {} });
+const savePicks = (p) => writeFileSync(PICKS_FILE, JSON.stringify({ ...p, phosphorVersion }, null, 2) + "\n");
+const MAX_CANDIDATES = 4;
+const pickRows = pickMode
+  ? required
+      .filter((r) => r.scope === "product")
+      .map((r) => ({ req: r, matches: otherNameMatches(r) }))
+      .filter((r) => r.matches.length)
+      .sort((a, b) => (b.req.uses ?? 0) - (a.req.uses ?? 0))
+  : [];
+const pickRowByName = new Map(pickRows.map((r) => [r.req.name, r]));
+
+function pickRow({ req, matches }) {
+  const phosphor = req.phosphor ?? req.name.replace(/Icon$/, "");
+  const svgs = phosphorSvgs(req.name);
+  const left = `<div class="tile ph">
+    ${svgs ? weightHtml(svgs) : `<span class="ico none">?</span>`}
+    <div class="nm">${esc(req.name)}</div>
+    <div class="meta">IQ uses it ${req.uses ?? 0}x</div>
+  </div>`;
+  const options = matches.slice(0, MAX_CANDIDATES).map(({ icon, via }, n) => `<div class="tile iq opt${n === 0 ? " first" : ""}" data-icon="${esc(icon.id)}">
+    ${weightHtml(iqonsSvgs(icon))}
+    <div class="nm">${esc(icon.name)}</div>
+    <div class="meta">${esc(icon.category)} · matched by ${via}</div>
+    <button class="btn accept" data-name="${esc(req.name)}" data-icon="${esc(icon.id)}" data-via="${via}" title="Use ${esc(icon.name)} for ${esc(req.name)}">Use this</button>
+  </div>`).join("");
+  const more = matches.length > MAX_CANDIDATES ? `<div class="sub">+${matches.length - MAX_CANDIDATES} weaker matches not shown</div>` : "";
+  const text = `${req.name} ${phosphor} ${matches.map((m) => m.icon.name + " " + m.icon.id).join(" ")}`.toLowerCase();
+  return `<div class="row prow" data-id="${esc(req.name)}" data-text="${esc(text)}" data-state="pending">
+    <div class="side">${left}</div>
+    <div class="arrow">&rarr;</div>
+    <div class="side opts">${options}</div>
+    <div class="info"><span class="state"></span><div class="actions"><button class="btn decline" data-name="${esc(req.name)}" title="None of these is the same icon">None of these</button></div>
+      <div class="other"><input list="allicons" class="otherin" data-name="${esc(req.name)}" placeholder="Other icon id…"><button class="btn setother" data-name="${esc(req.name)}">Use</button></div>${more}</div>
+  </div>`;
+}
+
+function buildPickPage() {
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>IX: pick the icon to use</title>
+<style>
+  :root { --ink:#17181c; --muted:#6b7280; --line:#e5e7eb; --bg:#fafafa; --card:#fff; --accent:#f15d22; --ok:#166534; --no:#b91c1c; }
+  * { box-sizing:border-box } body { margin:0; font:14px/1.45 Inter,system-ui,sans-serif; color:var(--ink); background:var(--bg) }
+  header { position:sticky; top:0; z-index:5; background:rgba(250,250,250,.94); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); padding:14px 32px; display:flex; gap:20px; align-items:center; flex-wrap:wrap }
+  h1 { font-size:16px; margin:0 } .sub { color:var(--muted); font-size:12px }
+  .controls { display:flex; gap:8px; align-items:center; margin-left:auto }
+  button.chip { height:30px; padding:0 14px; border-radius:999px; border:1px solid var(--line); background:transparent; cursor:pointer; font:inherit; color:var(--muted) }
+  button.chip.on { background:var(--ink); color:#fff; border-color:var(--ink) }
+  input[type=search] { height:30px; width:200px; border-radius:8px; border:1px solid var(--line); padding:0 10px; font:inherit }
+  #summary { font-size:12px; color:var(--muted); white-space:nowrap } #summary b { color:var(--ink) } #saved { font-size:12px; color:var(--ok); min-width:60px }
+  main { max-width:1280px; margin:0 auto; padding:8px 32px 80px }
+  .blurb { color:var(--muted); margin:16px 0; max-width:820px }
+  .row { display:grid; grid-template-columns:170px 28px minmax(0,1fr) 210px; gap:14px; align-items:center; background:var(--card); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:12px; padding:10px 14px; margin-bottom:8px }
+  .row[data-state=use] { border-left-color:var(--ok) } .row[data-state=none] { border-left-color:var(--no) }
+  body.hide-decided .row:not([data-state=pending]) { display:none } .row.hide { display:none }
+  .side { display:flex; gap:8px; flex-wrap:wrap } .arrow { color:var(--muted); font-size:18px; text-align:center }
+  .tile { display:flex; flex-direction:column; align-items:center; gap:4px; padding:10px 12px; border-radius:10px; border:1px solid var(--line); min-width:150px; background:#fff }
+  .tile.iq { border-color:#d1d5db } .tile.iq.first { border-color:var(--accent); background:#fff8f4 } .tile.iq.chosen { outline:2px solid var(--ok); outline-offset:1px }
+  .ico { display:none; height:40px; width:40px; color:var(--ink) } .ico svg { width:40px; height:40px; display:block }
+  .ico.none { display:flex; align-items:center; justify-content:center; font-size:22px; color:var(--muted) } .ico.missing { opacity:.4 }
+  body[data-w=regular] .w-regular, body[data-w=fill] .w-fill, body[data-w=duotone] .w-duotone { display:block }
+  .nm { font-weight:600; font-size:13px; word-break:break-all; text-align:center } .meta { font-size:11px; color:var(--muted); text-align:center }
+  .state { font-size:12px; font-weight:600 } .row[data-state=use] .state { color:var(--ok) } .row[data-state=none] .state { color:var(--no) }
+  .actions { margin-top:8px; display:flex; gap:6px } .other { margin-top:8px; display:flex; gap:6px } .otherin { height:28px; width:130px; border:1px solid var(--line); border-radius:8px; padding:0 8px; font:inherit; font-size:12px }
+  .btn { height:28px; padding:0 12px; border-radius:8px; border:1px solid var(--line); background:#fff; font:inherit; font-size:12px; cursor:pointer; color:var(--ink) }
+  .tile .btn { margin-top:6px; width:100% } .btn:hover { border-color:#9ca3af }
+  .btn.accept.on { background:var(--ok); border-color:var(--ok); color:#fff } .btn.decline.on { background:var(--no); border-color:var(--no); color:#fff }
+</style></head><body data-w="regular">
+<header><div><h1>IX Phosphor names with no exact IQons icon: pick the one to use</h1><div class="sub">${pickRows.length} names · Phosphor on the left, IQons candidates on the right · choices save to coverage/ix-picks.json and are not applied</div></div>
+<div class="controls"><span id="summary"></span><span id="saved"></span>
+<label class="sub"><input type="checkbox" id="pending"> Hide decided</label>
+<input type="search" id="q" placeholder="Filter by name…">
+${WEIGHTS.map((w) => `<button class="chip${w === "regular" ? " on" : ""}" data-w="${w}">${w === "regular" ? "Outline" : w === "fill" ? "Fill" : "Duo-tone"}</button>`).join("")}</div></header>
+<main>
+<p class="blurb">Each row is a Phosphor icon IX imports. Pick the IQons icon IX should use instead (orange border = the closest match by id, then alias, then keyword), choose <b>None of these</b> if nothing fits, or type another icon id. Most-used names come first. Click a chosen button again to clear it.</p>
+${pickRows.map(pickRow).join("")}
+<datalist id="allicons">${manifest.map((i) => `<option value="${esc(i.id)}">${esc(i.name)}</option>`).join("")}</datalist>
+</main>
+<script>
+  let state = {};
+  const rows = [...document.querySelectorAll(".row")];
+  const savedEl = document.getElementById("saved");
+  function render() {
+    let u = 0, n = 0;
+    for (const r of rows) {
+      const s = state[r.dataset.id];
+      r.dataset.state = s ? s.decision : "pending";
+      const known = [...r.querySelectorAll(".opt")].some((t) => s && t.dataset.icon === s.id);
+      r.querySelector(".state").textContent = !s ? "" : s.decision === "none" ? "None of these" : known ? "Using " + s.iqons : "Using " + s.iqons + " (other)";
+      if (s?.decision === "use") u++; else if (s) n++;
+      r.querySelectorAll(".opt").forEach((t) => { const on = s?.decision === "use" && s.id === t.dataset.icon; t.classList.toggle("chosen", on); t.querySelector(".btn").classList.toggle("on", on); });
+      r.querySelector(".btn.decline").classList.toggle("on", s?.decision === "none");
+    }
+    document.getElementById("summary").innerHTML = "<b>" + u + "</b> chosen · <b>" + n + "</b> none · <b>" + (rows.length - u - n) + "</b> pending";
+  }
+  async function save(name, body) {
+    const res = await fetch("/api/pick", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ name, ...body }) });
+    if (!res.ok) { savedEl.style.color = "#b91c1c"; savedEl.textContent = (await res.json().catch(() => ({}))).error || "Save failed"; return; }
+    const saved = await res.json();
+    if (saved.record) state[name] = saved.record; else delete state[name];
+    savedEl.style.color = ""; savedEl.textContent = "Saved"; setTimeout(() => (savedEl.textContent = ""), 1200);
+    render();
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".btn");
+    if (!b) return;
+    const name = b.dataset.name, cur = state[name];
+    if (b.classList.contains("decline")) return save(name, cur?.decision === "none" ? { clear: true } : { none: true });
+    if (b.classList.contains("setother")) {
+      const id = b.parentElement.querySelector(".otherin").value.trim();
+      return id ? save(name, { icon: id, via: "other" }) : undefined;
+    }
+    save(name, cur?.decision === "use" && cur.id === b.dataset.icon ? { clear: true } : { icon: b.dataset.icon, via: b.dataset.via });
+  });
+  document.querySelectorAll("button.chip").forEach((c) => c.onclick = () => {
+    document.body.dataset.w = c.dataset.w; document.querySelectorAll("button.chip").forEach((x) => x.classList.toggle("on", x === c));
+  });
+  document.getElementById("pending").onchange = (e) => document.body.classList.toggle("hide-decided", e.target.checked);
+  document.getElementById("q").oninput = (e) => {
+    const q = e.target.value.trim().toLowerCase();
+    rows.forEach((r) => r.classList.toggle("hide", !!q && !r.dataset.text.includes(q)));
+  };
+  fetch("/api/picks").then((r) => r.json()).then((d) => { state = d.picks; render(); });
+</script></body></html>`;
+}
+
 const byId = new Map(manifest.map((i) => [i.id, i]));
 const json = (res, code, body) => { res.writeHead(code, { "content-type": "application/json" }); res.end(JSON.stringify(body)); };
 
@@ -267,7 +397,36 @@ const server = createServer((req, res) => {
 
   if (req.method === "GET" && pathname === "/") {
     res.writeHead(200, { "content-type": "text/html; charset=utf-8" });
-    res.end(buildPage());
+    res.end(pickMode ? buildPickPage() : buildPage());
+  } else if (pickMode && req.method === "GET" && pathname === "/api/picks") {
+    json(res, 200, loadPicks());
+  } else if (pickMode && req.method === "POST" && pathname === "/api/pick") {
+    let body = "";
+    req.on("data", (c) => { body += c; if (body.length > 10_000) req.destroy(); });
+    req.on("end", () => {
+      let msg;
+      try { msg = JSON.parse(body); } catch { return json(res, 400, { error: "bad json" }); }
+      const row = pickRowByName.get(msg.name);
+      if (!row) return json(res, 400, { error: "unknown Phosphor name" });
+      const store = loadPicks();
+      if (msg.clear === true) {
+        delete store.picks[msg.name];
+        savePicks(store);
+        return json(res, 200, { record: null });
+      }
+      const base = { phosphor: msg.name, uses: row.req.uses ?? 0 };
+      let record;
+      if (msg.none === true) record = { decision: "none", ...base };
+      else {
+        const icon = byId.get(msg.icon);
+        if (!icon) return json(res, 400, { error: `no IQons icon with id "${String(msg.icon).slice(0, 60)}"` });
+        const shown = row.matches.find((m) => m.icon.id === icon.id);
+        record = { decision: "use", id: icon.id, iqons: icon.name, category: icon.category, via: shown?.via ?? "other", ...base };
+      }
+      store.picks[msg.name] = record;
+      savePicks(store);
+      json(res, 200, { record });
+    });
   } else if (req.method === "GET" && pathname === "/api/decisions") {
     json(res, 200, loadDecisions());
   } else if (req.method === "POST" && pathname === "/api/decision") {
@@ -313,6 +472,6 @@ server.on("error", (e) => {
 });
 server.listen(port, "127.0.0.1", () => {
   const url = `http://localhost:${port}/`;
-  console.log(`Naming review running at ${url}\nChoices save to coverage/naming-decisions.json. Ctrl+C to stop.`);
+  console.log(`${pickMode ? "IX pick review" : "Naming review"} running at ${url}\nChoices save to ${pickMode ? "coverage/ix-picks.json" : "coverage/naming-decisions.json"}. Ctrl+C to stop.`);
   if (args.includes("--open")) spawn("cmd", ["/c", "start", "", "chrome", url], { detached: true, stdio: "ignore" }).unref();
 });
