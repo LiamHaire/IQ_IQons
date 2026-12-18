@@ -1,0 +1,18 @@
+{
+  "description": "Bank card with a stripe across the top and two lines of text, for card payments and payment methods",
+  "keywords": [
+    "card",
+    "credit",
+    "debit",
+    "payment",
+    "bank",
+    "pay",
+    "checkout",
+    "billing"
+  ],
+  "aliases": [
+    "payment-card",
+    "bank-card",
+    "debit-card"
+  ]
+}

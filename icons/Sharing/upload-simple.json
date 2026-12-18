@@ -10,8 +10,8 @@
   ],
   "aliases": [
     "upload",
-    "upload-simple",
     "send-out",
-    "tray-arrow-up"
+    "tray-arrow-up",
+    "export"
   ]
 }

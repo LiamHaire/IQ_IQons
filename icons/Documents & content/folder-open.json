@@ -1,0 +1,16 @@
+{
+  "description": "An open folder with its front flap tilted forward, for an opened folder or its contents",
+  "keywords": [
+    "folder",
+    "open",
+    "directory",
+    "documents",
+    "files",
+    "contents",
+    "browse"
+  ],
+  "aliases": [
+    "open-folder",
+    "folder-opened"
+  ]
+}

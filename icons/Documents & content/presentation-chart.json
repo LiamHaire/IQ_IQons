@@ -1,5 +1,5 @@
 {
-  "description": "A presentation board on an easel showing a rising trend arrow, for a presentation, slide deck or performance report",
+  "description": "A presentation board on an easel showing a bar chart, for a presentation, slide deck or performance report",
   "keywords": [
     "presentation",
     "chart",
@@ -8,10 +8,12 @@
     "board",
     "easel",
     "growth",
-    "trend",
     "report",
     "meeting",
-    "pitch"
+    "pitch",
+    "bar chart",
+    "bars",
+    "stats"
   ],
   "aliases": [
     "presentation-board",

@@ -101,20 +101,6 @@
       "category": "Navigation",
       "kind": "decide"
     },
-    "meeting": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "MeetingIcon",
-      "category": "Calendar & scheduling",
-      "kind": "decide"
-    },
-    "holiday": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "HolidayIcon",
-      "category": "Calendar & scheduling",
-      "kind": "decide"
-    },
     "calendar-dot": {
       "decision": "accept",
       "phosphor": [
@@ -412,7 +398,7 @@
         "ArrowCounterClockwiseIcon"
       ],
       "iqons": "ArrowCounterClockwiseIcon",
-      "category": "Data Actions",
+      "category": "Navigation",
       "kind": "same-name"
     },
     "floppy-disk": {
@@ -458,15 +444,6 @@
       "category": "Sharing",
       "kind": "decide"
     },
-    "export": {
-      "decision": "accept",
-      "phosphor": [
-        "ExportIcon"
-      ],
-      "iqons": "ExportIcon",
-      "category": "Sharing",
-      "kind": "same-name"
-    },
     "link": {
       "decision": "accept",
       "phosphor": [
@@ -476,22 +453,13 @@
       "category": "Sharing",
       "kind": "same-name"
     },
-    "share": {
-      "decision": "accept",
-      "phosphor": [
-        "ShareIcon"
-      ],
-      "iqons": "ShareIcon",
-      "category": "Sharing",
-      "kind": "same-name"
-    },
     "arrows-counter-clockwise": {
       "decision": "accept",
       "phosphor": [
         "ArrowsCounterClockwiseIcon"
       ],
       "iqons": "ArrowsCounterClockwiseIcon",
-      "category": "Sharing",
+      "category": "Navigation",
       "kind": "same-name"
     },
     "link-break": {
@@ -651,13 +619,6 @@
       "category": "Status & feedback",
       "kind": "same-name"
     },
-    "audit": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "AuditIcon",
-      "category": "Security & access",
-      "kind": "decide"
-    },
     "incognito": {
       "decision": "decline",
       "phosphor": [],
@@ -709,13 +670,6 @@
       "iqons": "ShieldIcon",
       "category": "Security & access",
       "kind": "same-name"
-    },
-    "analytics": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "AnalyticsIcon",
-      "category": "Analytics & reports",
-      "kind": "decide"
     },
     "forecast": {
       "decision": "decline",
@@ -873,13 +827,6 @@
       "category": "Systems & utility",
       "kind": "decide"
     },
-    "theme": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "ThemeIcon",
-      "category": "Systems & utility",
-      "kind": "decide"
-    },
     "calculator": {
       "decision": "accept",
       "phosphor": [
@@ -916,24 +863,10 @@
       "category": "Systems & utility",
       "kind": "same-name"
     },
-    "deploy": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "DeployIcon",
-      "category": "Settings & admin",
-      "kind": "decide"
-    },
     "logs": {
       "decision": "decline",
       "phosphor": [],
       "iqons": "LogsIcon",
-      "category": "Settings & admin",
-      "kind": "decide"
-    },
-    "policy": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "PolicyIcon",
       "category": "Settings & admin",
       "kind": "decide"
     },
@@ -1091,13 +1024,6 @@
       "decision": "decline",
       "phosphor": [],
       "iqons": "AllergiesNoneIcon",
-      "category": "Health",
-      "kind": "decide"
-    },
-    "consultation": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "ConsultationIcon",
       "category": "Health",
       "kind": "decide"
     },
@@ -1668,13 +1594,6 @@
       "category": "Navigation",
       "kind": "same-name"
     },
-    "caret-left-right": {
-      "decision": "decline",
-      "phosphor": [],
-      "iqons": "CaretLeftRightIcon",
-      "category": "Navigation",
-      "kind": "decide"
-    },
     "agent": {
       "decision": "decline",
       "phosphor": [],
@@ -2010,11 +1929,11 @@
     "pencil": {
       "decision": "accept",
       "phosphor": [
-        "PencilSimpleIcon"
+        "PencilIcon"
       ],
       "iqons": "PencilIcon",
       "category": "Data Actions",
-      "kind": "mapped"
+      "kind": "same-name"
     },
     "presentation-chart": {
       "decision": "accept",
@@ -2041,6 +1960,246 @@
       ],
       "iqons": "TextItalicIcon",
       "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-doc": {
+      "decision": "accept",
+      "phosphor": [
+        "FileDocIcon"
+      ],
+      "iqons": "FileDocIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-pdf": {
+      "decision": "accept",
+      "phosphor": [
+        "FilePdfIcon"
+      ],
+      "iqons": "FilePdfIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-ppt": {
+      "decision": "accept",
+      "phosphor": [
+        "FilePptIcon"
+      ],
+      "iqons": "FilePptIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "file-txt": {
+      "decision": "accept",
+      "phosphor": [
+        "FileTxtIcon"
+      ],
+      "iqons": "FileTxtIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "agent-plus": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AgentPlusIcon",
+      "category": "AI",
+      "kind": "decide"
+    },
+    "boardroom": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "BoardroomIcon",
+      "category": "Calendar & scheduling",
+      "kind": "decide"
+    },
+    "chat-history": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ChatHistoryIcon",
+      "category": "Communications",
+      "kind": "decide"
+    },
+    "chat-plus": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ChatPlusIcon",
+      "category": "Communications",
+      "kind": "decide"
+    },
+    "chat-x": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ChatXIcon",
+      "category": "Communications",
+      "kind": "decide"
+    },
+    "folder-open": {
+      "decision": "accept",
+      "phosphor": [
+        "FolderOpenIcon"
+      ],
+      "iqons": "FolderOpenIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "headset": {
+      "decision": "accept",
+      "phosphor": [
+        "HeadsetIcon"
+      ],
+      "iqons": "HeadsetIcon",
+      "category": "Systems & utility",
+      "kind": "same-name"
+    },
+    "shield-check": {
+      "decision": "accept",
+      "phosphor": [
+        "ShieldCheckIcon"
+      ],
+      "iqons": "ShieldCheckIcon",
+      "category": "Security & access",
+      "kind": "same-name"
+    },
+    "sliders-horizontal": {
+      "decision": "accept",
+      "phosphor": [
+        "SlidersHorizontalIcon"
+      ],
+      "iqons": "SlidersHorizontalIcon",
+      "category": "Settings & admin",
+      "kind": "same-name"
+    },
+    "text-underline": {
+      "decision": "accept",
+      "phosphor": [
+        "TextUnderlineIcon"
+      ],
+      "iqons": "TextUnderlineIcon",
+      "category": "Documents & content",
+      "kind": "same-name"
+    },
+    "meeting": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "MeetingIcon",
+      "category": "Calendar & scheduling",
+      "kind": "decide"
+    },
+    "holiday": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "HolidayIcon",
+      "category": "Calendar & scheduling",
+      "kind": "decide"
+    },
+    "share": {
+      "decision": "accept",
+      "phosphor": [
+        "ShareIcon"
+      ],
+      "iqons": "ShareIcon",
+      "category": "Sharing",
+      "kind": "same-name"
+    },
+    "audit": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AuditIcon",
+      "category": "Security & access",
+      "kind": "decide"
+    },
+    "analytics": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "AnalyticsIcon",
+      "category": "Analytics & reports",
+      "kind": "decide"
+    },
+    "theme": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ThemeIcon",
+      "category": "Systems & utility",
+      "kind": "decide"
+    },
+    "deploy": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "DeployIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "policy": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "PolicyIcon",
+      "category": "Settings & admin",
+      "kind": "decide"
+    },
+    "consultation": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "ConsultationIcon",
+      "category": "Health",
+      "kind": "decide"
+    },
+    "upload-simple": {
+      "decision": "accept",
+      "phosphor": [
+        "UploadSimpleIcon"
+      ],
+      "iqons": "UploadSimpleIcon",
+      "category": "Sharing",
+      "kind": "same-name"
+    },
+    "caret-left-right": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "CaretLeftRightIcon",
+      "category": "Navigation",
+      "kind": "decide"
+    },
+    "sidebar-left": {
+      "decision": "decline",
+      "phosphor": [],
+      "iqons": "SidebarLeftIcon",
+      "category": "Navigation",
+      "kind": "decide"
+    },
+    "arrow-clockwise": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowClockwiseIcon"
+      ],
+      "iqons": "ArrowClockwiseIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "arrows-clockwise": {
+      "decision": "accept",
+      "phosphor": [
+        "ArrowsClockwiseIcon"
+      ],
+      "iqons": "ArrowsClockwiseIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "caret-double-left": {
+      "decision": "accept",
+      "phosphor": [
+        "CaretDoubleLeftIcon"
+      ],
+      "iqons": "CaretDoubleLeftIcon",
+      "category": "Navigation",
+      "kind": "same-name"
+    },
+    "caret-double-right": {
+      "decision": "accept",
+      "phosphor": [
+        "CaretDoubleRightIcon"
+      ],
+      "iqons": "CaretDoubleRightIcon",
+      "category": "Navigation",
       "kind": "same-name"
     }
   }

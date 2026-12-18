@@ -1,0 +1,19 @@
+{
+  "description": "Two chevrons pointing left, for skipping back to the start, collapsing a panel or jumping to the first item",
+  "keywords": [
+    "chevron",
+    "caret",
+    "double",
+    "left",
+    "skip",
+    "first",
+    "rewind",
+    "collapse"
+  ],
+  "aliases": [
+    "chevrons-left",
+    "double-caret-left",
+    "double-chevron-left"
+  ],
+  "uniformWeights": true
+}

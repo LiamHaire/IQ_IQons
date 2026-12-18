@@ -1,0 +1,18 @@
+{
+  "description": "Document page with a folded corner and a PDF label, for a PDF file or portable document",
+  "keywords": [
+    "pdf",
+    "acrobat",
+    "portable",
+    "document",
+    "file",
+    "page",
+    "export",
+    "print"
+  ],
+  "aliases": [
+    "pdf-file",
+    "pdf-document",
+    "file-type-pdf"
+  ]
+}

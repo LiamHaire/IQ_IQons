@@ -1,0 +1,19 @@
+{
+  "description": "Document page with a folded corner and a DOC label, for a Word document or word processor file",
+  "keywords": [
+    "doc",
+    "docx",
+    "word",
+    "document",
+    "file",
+    "page",
+    "text",
+    "microsoft"
+  ],
+  "aliases": [
+    "word-file",
+    "doc-file",
+    "word-document",
+    "file-type-doc"
+  ]
+}

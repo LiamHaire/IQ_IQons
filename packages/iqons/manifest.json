@@ -1,5 +1,5 @@
 {
-  "count": 255,
+  "count": 268,
   "weights": [
     "thin",
     "light",
@@ -369,9 +369,35 @@
       "replaces": []
     },
     {
+      "name": "ArrowClockwiseIcon",
+      "id": "arrow-clockwise",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Circular arrow turning clockwise, to refresh or reload",
+      "keywords": [
+        "refresh",
+        "reload",
+        "retry",
+        "update",
+        "redo",
+        "clockwise",
+        "circular arrow"
+      ],
+      "aliases": [
+        "refresh",
+        "reload",
+        "redo"
+      ],
+      "replaces": []
+    },
+    {
       "name": "ArrowCounterClockwiseIcon",
       "id": "arrow-counter-clockwise",
-      "category": "Data Actions",
+      "category": "Navigation",
       "weights": [
         "regular",
         "fill",
@@ -514,9 +540,36 @@
       "replaces": []
     },
     {
+      "name": "ArrowsClockwiseIcon",
+      "id": "arrows-clockwise",
+      "category": "Navigation",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Two circular arrows chasing each other clockwise, to refresh or synchronise",
+      "keywords": [
+        "sync",
+        "synchronise",
+        "synchronize",
+        "refresh",
+        "reload",
+        "update",
+        "cycle",
+        "clockwise"
+      ],
+      "aliases": [
+        "refresh",
+        "reload",
+        "sync"
+      ],
+      "replaces": []
+    },
+    {
       "name": "ArrowsCounterClockwiseIcon",
       "id": "arrows-counter-clockwise",
-      "category": "Sharing",
+      "category": "Navigation",
       "weights": [
         "regular",
         "fill",
@@ -533,7 +586,6 @@
         "keep in step"
       ],
       "aliases": [
-        "arrows-clockwise",
         "synchronise",
         "update",
         "sync"
@@ -1076,6 +1128,58 @@
         "special-event",
         "occasion",
         "event"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CaretDoubleLeftIcon",
+      "id": "caret-double-left",
+      "category": "Navigation",
+      "weights": [
+        "regular"
+      ],
+      "uniformWeights": true,
+      "description": "Two chevrons pointing left, for skipping back to the start, collapsing a panel or jumping to the first item",
+      "keywords": [
+        "chevron",
+        "caret",
+        "double",
+        "left",
+        "skip",
+        "first",
+        "rewind",
+        "collapse"
+      ],
+      "aliases": [
+        "chevrons-left",
+        "double-caret-left",
+        "double-chevron-left"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "CaretDoubleRightIcon",
+      "id": "caret-double-right",
+      "category": "Navigation",
+      "weights": [
+        "regular"
+      ],
+      "uniformWeights": true,
+      "description": "Two chevrons pointing right, for skipping forward to the end, expanding a panel or jumping to the last item",
+      "keywords": [
+        "chevron",
+        "caret",
+        "double",
+        "right",
+        "skip",
+        "last",
+        "fast forward",
+        "expand"
+      ],
+      "aliases": [
+        "chevrons-right",
+        "double-caret-right",
+        "double-chevron-right"
       ],
       "replaces": []
     },
@@ -1959,6 +2063,33 @@
       "replaces": []
     },
     {
+      "name": "CreditCardIcon",
+      "id": "credit-card",
+      "category": "Finance",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Bank card with a stripe across the top and two lines of text, for card payments and payment methods",
+      "keywords": [
+        "card",
+        "credit",
+        "debit",
+        "payment",
+        "bank",
+        "pay",
+        "checkout",
+        "billing"
+      ],
+      "aliases": [
+        "payment-card",
+        "bank-card",
+        "debit-card"
+      ],
+      "replaces": []
+    },
+    {
       "name": "DashboardIcon",
       "id": "dashboard",
       "category": "Navigation",
@@ -2300,32 +2431,6 @@
       "replaces": []
     },
     {
-      "name": "ExportIcon",
-      "id": "export",
-      "category": "Sharing",
-      "weights": [
-        "regular",
-        "fill",
-        "duotone"
-      ],
-      "description": "Tray with an upward arrow, to export or send data out",
-      "keywords": [
-        "export",
-        "upload",
-        "send out",
-        "output",
-        "share out",
-        "tray"
-      ],
-      "aliases": [
-        "upload",
-        "upload-simple",
-        "send-out",
-        "tray-arrow-up"
-      ],
-      "replaces": []
-    },
-    {
       "name": "EyeIcon",
       "id": "eye",
       "category": "Security & access",
@@ -2408,6 +2513,34 @@
       "replaces": []
     },
     {
+      "name": "FileDocIcon",
+      "id": "file-doc",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Document page with a folded corner and a DOC label, for a Word document or word processor file",
+      "keywords": [
+        "doc",
+        "docx",
+        "word",
+        "document",
+        "file",
+        "page",
+        "text",
+        "microsoft"
+      ],
+      "aliases": [
+        "word-file",
+        "doc-file",
+        "word-document",
+        "file-type-doc"
+      ],
+      "replaces": []
+    },
+    {
       "name": "FileIcon",
       "id": "file",
       "category": "Documents & content",
@@ -2460,6 +2593,33 @@
       "replaces": []
     },
     {
+      "name": "FilePdfIcon",
+      "id": "file-pdf",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Document page with a folded corner and a PDF label, for a PDF file or portable document",
+      "keywords": [
+        "pdf",
+        "acrobat",
+        "portable",
+        "document",
+        "file",
+        "page",
+        "export",
+        "print"
+      ],
+      "aliases": [
+        "pdf-file",
+        "pdf-document",
+        "file-type-pdf"
+      ],
+      "replaces": []
+    },
+    {
       "name": "FilePlusIcon",
       "id": "file-plus",
       "category": "Documents & content",
@@ -2482,6 +2642,34 @@
         "new-document",
         "new-file",
         "document-new"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FilePptIcon",
+      "id": "file-ppt",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Document page with a folded corner and a PPT label, for a PowerPoint presentation or slide deck file",
+      "keywords": [
+        "ppt",
+        "pptx",
+        "powerpoint",
+        "presentation",
+        "slides",
+        "deck",
+        "file",
+        "page"
+      ],
+      "aliases": [
+        "powerpoint-file",
+        "ppt-file",
+        "slides-file",
+        "file-type-ppt"
       ],
       "replaces": []
     },
@@ -2511,6 +2699,32 @@
         "text-document",
         "document-lines",
         "document-text"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "FileTxtIcon",
+      "id": "file-txt",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Document page with a folded corner and a TXT label, for a plain text file",
+      "keywords": [
+        "txt",
+        "plain",
+        "text",
+        "file",
+        "page",
+        "document",
+        "notepad"
+      ],
+      "aliases": [
+        "txt-file",
+        "plain-text-file",
+        "file-type-txt"
       ],
       "replaces": []
     },
@@ -2650,6 +2864,31 @@
       "replaces": []
     },
     {
+      "name": "FolderOpenIcon",
+      "id": "folder-open",
+      "category": "Documents & content",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "An open folder with its front flap tilted forward, for an opened folder or its contents",
+      "keywords": [
+        "folder",
+        "open",
+        "directory",
+        "documents",
+        "files",
+        "contents",
+        "browse"
+      ],
+      "aliases": [
+        "open-folder",
+        "folder-opened"
+      ],
+      "replaces": []
+    },
+    {
       "name": "FolderPlusIcon",
       "id": "folder-plus",
       "category": "Documents & content",
@@ -2755,7 +2994,9 @@
         "cogwheel",
         "configuration"
       ],
-      "replaces": []
+      "replaces": [
+        "GearSixIcon"
+      ]
     },
     {
       "name": "GlobeIcon",
@@ -2864,6 +3105,33 @@
         "host-server",
         "data-centre",
         "server"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "HeadsetIcon",
+      "id": "headset",
+      "category": "Systems & utility",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Headphones with a microphone boom, for a headset, voice calls or support",
+      "keywords": [
+        "headset",
+        "headphones",
+        "microphone",
+        "audio",
+        "call",
+        "voice",
+        "support",
+        "dictation"
+      ],
+      "aliases": [
+        "headset-mic",
+        "call-headset",
+        "support-headset"
       ],
       "replaces": []
     },
@@ -4558,7 +4826,7 @@
         "fill",
         "duotone"
       ],
-      "description": "A presentation board on an easel showing a rising trend arrow, for a presentation, slide deck or performance report",
+      "description": "A presentation board on an easel showing a bar chart, for a presentation, slide deck or performance report",
       "keywords": [
         "presentation",
         "chart",
@@ -4567,10 +4835,12 @@
         "board",
         "easel",
         "growth",
-        "trend",
         "report",
         "meeting",
-        "pitch"
+        "pitch",
+        "bar chart",
+        "bars",
+        "stats"
       ],
       "aliases": [
         "presentation-board",
@@ -6000,6 +6270,31 @@
       "replaces": []
     },
     {
+      "name": "TextUnderlineIcon",
+      "id": "text-underline",
+      "category": "Documents & content",
+      "weights": [
+        "regular"
+      ],
+      "uniformWeights": true,
+      "description": "A lowercase u with a line beneath it, for underlined text formatting",
+      "keywords": [
+        "underline",
+        "text",
+        "format",
+        "formatting",
+        "editor",
+        "typography",
+        "u"
+      ],
+      "aliases": [
+        "format-underline",
+        "underlined",
+        "underline"
+      ],
+      "replaces": []
+    },
+    {
       "name": "ThemeIcon",
       "id": "theme",
       "category": "Systems & utility",
@@ -6301,6 +6596,32 @@
       "replaces": []
     },
     {
+      "name": "TrayIcon",
+      "id": "tray",
+      "category": "Communications",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Empty rounded tray with a band along the bottom, for an inbox, tray or holding area",
+      "keywords": [
+        "tray",
+        "inbox",
+        "box",
+        "holding",
+        "queue",
+        "pending",
+        "container",
+        "empty"
+      ],
+      "aliases": [
+        "inbox",
+        "empty-tray"
+      ],
+      "replaces": []
+    },
+    {
       "name": "TreeStructureIcon",
       "id": "tree-structure",
       "category": "User & ID",
@@ -6402,6 +6723,32 @@
         "upload-file",
         "file-upload",
         "send-up"
+      ],
+      "replaces": []
+    },
+    {
+      "name": "UploadSimpleIcon",
+      "id": "upload-simple",
+      "category": "Sharing",
+      "weights": [
+        "regular",
+        "fill",
+        "duotone"
+      ],
+      "description": "Tray with an upward arrow, to export or send data out",
+      "keywords": [
+        "export",
+        "upload",
+        "send out",
+        "output",
+        "share out",
+        "tray"
+      ],
+      "aliases": [
+        "upload",
+        "send-out",
+        "tray-arrow-up",
+        "export"
       ],
       "replaces": []
     },

@@ -1,0 +1,19 @@
+{
+  "description": "Two chevrons pointing right, for skipping forward to the end, expanding a panel or jumping to the last item",
+  "keywords": [
+    "chevron",
+    "caret",
+    "double",
+    "right",
+    "skip",
+    "last",
+    "fast forward",
+    "expand"
+  ],
+  "aliases": [
+    "chevrons-right",
+    "double-caret-right",
+    "double-chevron-right"
+  ],
+  "uniformWeights": true
+}

@@ -1,0 +1,19 @@
+{
+  "description": "Document page with a folded corner and a PPT label, for a PowerPoint presentation or slide deck file",
+  "keywords": [
+    "ppt",
+    "pptx",
+    "powerpoint",
+    "presentation",
+    "slides",
+    "deck",
+    "file",
+    "page"
+  ],
+  "aliases": [
+    "powerpoint-file",
+    "ppt-file",
+    "slides-file",
+    "file-type-ppt"
+  ]
+}
